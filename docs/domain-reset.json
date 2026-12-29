@@ -1,0 +1,491 @@
+{
+  "model_sha256": "70146a834c9a76c0ee9fcfb56020082a31b233b2cda52bb4bce348bc5a0c6883",
+  "sites": {
+    "risk": {
+      "rarity": {
+        "n": 400,
+        "scored": 400,
+        "flags": 0,
+        "marked": 9,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.14940450025121757,
+        "recall95": [
+          0.0,
+          0.2991527535509594
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.0,
+            "flips": 0,
+            "latent_rms": 0.0
+          },
+          "device": {
+            "delta": 0.0,
+            "flips": 0,
+            "latent_rms": 0.0
+          },
+          "both": {
+            "delta": 0.0,
+            "flips": 0,
+            "latent_rms": 0.0
+          }
+        }
+      },
+      "erm": {
+        "n": 400,
+        "scored": 400,
+        "flags": 0,
+        "marked": 9,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.1301968561328623,
+        "recall95": [
+          0.0,
+          0.2991527535509594
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.017933906987309456,
+            "flips": 0,
+            "latent_rms": 0.12046214193105698
+          },
+          "device": {
+            "delta": 0.21040339767932892,
+            "flips": 0,
+            "latent_rms": 0.27526992559432983
+          },
+          "both": {
+            "delta": 0.20151519775390625,
+            "flips": 0,
+            "latent_rms": 0.2875659763813019
+          }
+        }
+      },
+      "dro": {
+        "n": 400,
+        "scored": 400,
+        "flags": 0,
+        "marked": 9,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.13287267063426078,
+        "recall95": [
+          0.0,
+          0.2991527535509594
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.008291427977383137,
+            "flips": 0,
+            "latent_rms": 0.11895830929279327
+          },
+          "device": {
+            "delta": 0.20882005989551544,
+            "flips": 0,
+            "latent_rms": 0.28319111466407776
+          },
+          "both": {
+            "delta": 0.1890016496181488,
+            "flips": 0,
+            "latent_rms": 0.2906460165977478
+          }
+        }
+      },
+      "paired": {
+        "n": 400,
+        "scored": 400,
+        "flags": 0,
+        "marked": 9,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.017881443172516637,
+        "recall95": [
+          0.0,
+          0.2991527535509594
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.0008618737920187414,
+            "flips": 0,
+            "latent_rms": 0.0016822717152535915
+          },
+          "device": {
+            "delta": 0.03603794053196907,
+            "flips": 0,
+            "latent_rms": 0.03325245901942253
+          },
+          "both": {
+            "delta": 0.03524412214756012,
+            "flips": 0,
+            "latent_rms": 0.0328047052025795
+          }
+        }
+      },
+      "joint": {
+        "n": 400,
+        "scored": 400,
+        "flags": 0,
+        "marked": 9,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.017839113940997103,
+        "recall95": [
+          0.0,
+          0.2991527535509594
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.000979007687419653,
+            "flips": 0,
+            "latent_rms": 0.0014999351697042584
+          },
+          "device": {
+            "delta": 0.026797210797667503,
+            "flips": 0,
+            "latent_rms": 0.030222278088331223
+          },
+          "both": {
+            "delta": 0.02586537040770054,
+            "flips": 0,
+            "latent_rms": 0.02978553995490074
+          }
+        }
+      }
+    },
+    "ato": {
+      "rarity": {
+        "n": 2501,
+        "scored": 2501,
+        "flags": 0,
+        "marked": 3,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.0531093851144685,
+        "recall95": [
+          0.0,
+          0.5615060804490177
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.0,
+            "flips": 0,
+            "latent_rms": 0.0
+          },
+          "device": {
+            "delta": 0.0,
+            "flips": 0,
+            "latent_rms": 0.0
+          },
+          "both": {
+            "delta": 0.0,
+            "flips": 0,
+            "latent_rms": 0.0
+          }
+        }
+      },
+      "erm": {
+        "n": 2501,
+        "scored": 2501,
+        "flags": 0,
+        "marked": 3,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.0008158103716563291,
+        "recall95": [
+          0.0,
+          0.5615060804490177
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.01112024299800396,
+            "flips": 0,
+            "latent_rms": 0.10301143676042557
+          },
+          "device": {
+            "delta": 0.1938251256942749,
+            "flips": 0,
+            "latent_rms": 0.25700709223747253
+          },
+          "both": {
+            "delta": 0.19776339828968048,
+            "flips": 0,
+            "latent_rms": 0.27643492817878723
+          }
+        }
+      },
+      "dro": {
+        "n": 2501,
+        "scored": 2501,
+        "flags": 0,
+        "marked": 3,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.0008178473293643431,
+        "recall95": [
+          0.0,
+          0.5615060804490177
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.005720948334783316,
+            "flips": 0,
+            "latent_rms": 0.10224666446447372
+          },
+          "device": {
+            "delta": 0.18814124166965485,
+            "flips": 0,
+            "latent_rms": 0.261778324842453
+          },
+          "both": {
+            "delta": 0.1943831592798233,
+            "flips": 0,
+            "latent_rms": 0.2820843756198883
+          }
+        }
+      },
+      "paired": {
+        "n": 2501,
+        "scored": 2501,
+        "flags": 0,
+        "marked": 3,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.0008180673542705821,
+        "recall95": [
+          0.0,
+          0.5615060804490177
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.0006418818957172334,
+            "flips": 0,
+            "latent_rms": 0.0014382204972207546
+          },
+          "device": {
+            "delta": 0.03498554974794388,
+            "flips": 0,
+            "latent_rms": 0.0316774845123291
+          },
+          "both": {
+            "delta": 0.035070620477199554,
+            "flips": 0,
+            "latent_rms": 0.03183041885495186
+          }
+        }
+      },
+      "joint": {
+        "n": 2501,
+        "scored": 2501,
+        "flags": 0,
+        "marked": 3,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.0008180673542705821,
+        "recall95": [
+          0.0,
+          0.5615060804490177
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.0007273114169947803,
+            "flips": 0,
+            "latent_rms": 0.0013021014165133238
+          },
+          "device": {
+            "delta": 0.025913337245583534,
+            "flips": 0,
+            "latent_rms": 0.028721055015921593
+          },
+          "both": {
+            "delta": 0.026002850383520126,
+            "flips": 0,
+            "latent_rms": 0.02886001206934452
+          }
+        }
+      }
+    },
+    "intrux": {
+      "rarity": {
+        "n": 50,
+        "scored": 50,
+        "flags": 0,
+        "marked": 2,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.8333333432674408,
+        "recall95": [
+          0.0,
+          0.6576280471103807
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.0,
+            "flips": 0,
+            "latent_rms": 0.0
+          },
+          "device": {
+            "delta": 0.0,
+            "flips": 0,
+            "latent_rms": 0.0
+          },
+          "both": {
+            "delta": 0.0,
+            "flips": 0,
+            "latent_rms": 0.0
+          }
+        }
+      },
+      "erm": {
+        "n": 50,
+        "scored": 50,
+        "flags": 0,
+        "marked": 2,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.05380200780928135,
+        "recall95": [
+          0.0,
+          0.6576280471103807
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.010816630907356739,
+            "flips": 0,
+            "latent_rms": 0.10085058212280273
+          },
+          "device": {
+            "delta": 0.18221893906593323,
+            "flips": 0,
+            "latent_rms": 0.24137267470359802
+          },
+          "both": {
+            "delta": 0.18230301141738892,
+            "flips": 0,
+            "latent_rms": 0.260959267616272
+          }
+        }
+      },
+      "dro": {
+        "n": 50,
+        "scored": 50,
+        "flags": 0,
+        "marked": 2,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.08689024299383163,
+        "recall95": [
+          0.0,
+          0.6576280471103807
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.004374871030449867,
+            "flips": 0,
+            "latent_rms": 0.09975221753120422
+          },
+          "device": {
+            "delta": 0.1738838404417038,
+            "flips": 0,
+            "latent_rms": 0.2455911785364151
+          },
+          "both": {
+            "delta": 0.17186836898326874,
+            "flips": 0,
+            "latent_rms": 0.2637229859828949
+          }
+        }
+      },
+      "paired": {
+        "n": 50,
+        "scored": 50,
+        "flags": 0,
+        "marked": 2,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.035252644680440426,
+        "recall95": [
+          0.0,
+          0.6576280471103807
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.0005593171808868647,
+            "flips": 0,
+            "latent_rms": 0.0014445733977481723
+          },
+          "device": {
+            "delta": 0.034042440354824066,
+            "flips": 0,
+            "latent_rms": 0.029720032587647438
+          },
+          "both": {
+            "delta": 0.033775415271520615,
+            "flips": 0,
+            "latent_rms": 0.029672864824533463
+          }
+        }
+      },
+      "joint": {
+        "n": 50,
+        "scored": 50,
+        "flags": 0,
+        "marked": 2,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.03489702567458153,
+        "recall95": [
+          0.0,
+          0.6576280471103807
+        ],
+        "changes": {
+          "clock": {
+            "delta": 0.0006475549889728427,
+            "flips": 0,
+            "latent_rms": 0.001276461873203516
+          },
+          "device": {
+            "delta": 0.02496255934238434,
+            "flips": 0,
+            "latent_rms": 0.026755202561616898
+          },
+          "both": {
+            "delta": 0.02459915727376938,
+            "flips": 0,
+            "latent_rms": 0.026695607230067253
+          }
+        }
+      }
+    }
+  }
+}

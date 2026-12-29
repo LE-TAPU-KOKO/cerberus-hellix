@@ -1,0 +1,622 @@
+{
+  "managed": [
+    {
+      "full": {
+        "n": 2000,
+        "scored": 1862,
+        "flags": 137,
+        "marked": 169,
+        "tp": 122,
+        "recall": 0.7218934911242604,
+        "precision": 0.8905109489051095,
+        "background_per_100k": 819.2244675040961,
+        "recall95": [
+          0.6499802132077308,
+          0.7839431015498275
+        ],
+        "undecided": 138,
+        "undecided_marks": 33,
+        "supported_marks": 14,
+        "reasons": {
+          "active binding and direct grant": 1634,
+          "no grant and no established binding": 65,
+          "recovery within 24 hours": 55,
+          "no current grant": 30,
+          "relationships stale": 25,
+          "enrollment revoked": 34,
+          "active binding and team grant": 91,
+          "negative device appraisal": 38,
+          "incomplete or inconsistent history": 28
+        }
+      },
+      "oracle": {
+        "cells": 11,
+        "mixed_marks": 112,
+        "optimistic_recall": 0.9011113969642398
+      },
+      "behavior": {
+        "n": 2000,
+        "scored": 2000,
+        "flags": 47,
+        "marked": 169,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "background_per_100k": 2566.9033315128345,
+        "ap": 0.07786044041005531,
+        "recall95": [
+          0.0,
+          0.022226130746301816
+        ],
+        "undecided": 0
+      }
+    },
+    {
+      "full": {
+        "n": 2000,
+        "scored": 1876,
+        "flags": 129,
+        "marked": 148,
+        "tp": 113,
+        "recall": 0.7635135135135135,
+        "precision": 0.875968992248062,
+        "background_per_100k": 863.9308855291576,
+        "recall95": [
+          0.6889301859828062,
+          0.8247630311592681
+        ],
+        "undecided": 124,
+        "undecided_marks": 29,
+        "supported_marks": 6,
+        "reasons": {
+          "active binding and direct grant": 1672,
+          "no grant and no established binding": 64,
+          "enrollment revoked": 30,
+          "no current grant": 26,
+          "active binding and team grant": 75,
+          "recovery within 24 hours": 61,
+          "incomplete or inconsistent history": 20,
+          "negative device appraisal": 35,
+          "relationships stale": 17
+        }
+      },
+      "oracle": {
+        "cells": 11,
+        "mixed_marks": 95,
+        "optimistic_recall": 0.9414594594594595
+      },
+      "behavior": {
+        "n": 2000,
+        "scored": 2000,
+        "flags": 45,
+        "marked": 148,
+        "tp": 4,
+        "recall": 0.02702702702702703,
+        "precision": 0.08888888888888889,
+        "background_per_100k": 2213.8228941684665,
+        "ap": 0.07277873962986992,
+        "recall95": [
+          0.010559214292546876,
+          0.06742731904219143
+        ],
+        "undecided": 0
+      }
+    },
+    {
+      "full": {
+        "n": 2000,
+        "scored": 1872,
+        "flags": 133,
+        "marked": 161,
+        "tp": 111,
+        "recall": 0.6894409937888198,
+        "precision": 0.8345864661654135,
+        "background_per_100k": 1196.3023382272975,
+        "recall95": [
+          0.6142494864937664,
+          0.7558027333342381
+        ],
+        "undecided": 128,
+        "undecided_marks": 40,
+        "supported_marks": 10,
+        "reasons": {
+          "active binding and direct grant": 1652,
+          "recovery within 24 hours": 58,
+          "enrollment revoked": 26,
+          "incomplete or inconsistent history": 13,
+          "no grant and no established binding": 76,
+          "no current grant": 36,
+          "relationships stale": 21,
+          "active binding and team grant": 87,
+          "negative device appraisal": 31
+        }
+      },
+      "oracle": {
+        "cells": 11,
+        "mixed_marks": 92,
+        "optimistic_recall": 0.8390496894409937
+      },
+      "behavior": {
+        "n": 2000,
+        "scored": 2000,
+        "flags": 44,
+        "marked": 161,
+        "tp": 6,
+        "recall": 0.037267080745341616,
+        "precision": 0.13636363636363635,
+        "background_per_100k": 2066.3404023926046,
+        "ap": 0.0715755903504916,
+        "recall95": [
+          0.017189550872652393,
+          0.07891240397369707
+        ],
+        "undecided": 0
+      }
+    }
+  ],
+  "workshop": [
+    {
+      "full": {
+        "n": 2000,
+        "scored": 1832,
+        "flags": 123,
+        "marked": 158,
+        "tp": 103,
+        "recall": 0.6518987341772152,
+        "precision": 0.8373983739837398,
+        "background_per_100k": 1085.7763300760043,
+        "recall95": [
+          0.5748117648593858,
+          0.721774526922208
+        ],
+        "undecided": 168,
+        "undecided_marks": 34,
+        "supported_marks": 21,
+        "reasons": {
+          "active binding and team grant": 1270,
+          "no current grant": 24,
+          "no grant and no established binding": 60,
+          "active binding and direct grant": 439,
+          "negative device appraisal": 29,
+          "relationships stale": 41,
+          "recovery within 24 hours": 60,
+          "incomplete or inconsistent history": 43,
+          "enrollment revoked": 34
+        }
+      },
+      "oracle": {
+        "cells": 11,
+        "mixed_marks": 109,
+        "optimistic_recall": 0.7749085794655416
+      },
+      "behavior": {
+        "n": 2000,
+        "scored": 2000,
+        "flags": 95,
+        "marked": 158,
+        "tp": 3,
+        "recall": 0.0189873417721519,
+        "precision": 0.031578947368421054,
+        "background_per_100k": 4994.57111834962,
+        "ap": 0.06350935656343162,
+        "recall95": [
+          0.006477966396770545,
+          0.054332109628182246
+        ],
+        "undecided": 0
+      }
+    },
+    {
+      "full": {
+        "n": 2000,
+        "scored": 1831,
+        "flags": 120,
+        "marked": 177,
+        "tp": 109,
+        "recall": 0.615819209039548,
+        "precision": 0.9083333333333333,
+        "background_per_100k": 603.4009873834339,
+        "recall95": [
+          0.5424235218714597,
+          0.684294224487785
+        ],
+        "undecided": 169,
+        "undecided_marks": 38,
+        "supported_marks": 30,
+        "reasons": {
+          "active binding and team grant": 1301,
+          "active binding and direct grant": 410,
+          "relationships stale": 38,
+          "incomplete or inconsistent history": 47,
+          "enrollment revoked": 32,
+          "negative device appraisal": 27,
+          "recovery within 24 hours": 57,
+          "no grant and no established binding": 61,
+          "no current grant": 27
+        }
+      },
+      "oracle": {
+        "cells": 11,
+        "mixed_marks": 123,
+        "optimistic_recall": 0.7792542372881356
+      },
+      "behavior": {
+        "n": 2000,
+        "scored": 2000,
+        "flags": 91,
+        "marked": 177,
+        "tp": 8,
+        "recall": 0.04519774011299435,
+        "precision": 0.08791208791208792,
+        "background_per_100k": 4552.934722984092,
+        "ap": 0.07963438076500022,
+        "recall95": [
+          0.023077359919198355,
+          0.08664075803596241
+        ],
+        "undecided": 0
+      }
+    },
+    {
+      "full": {
+        "n": 2000,
+        "scored": 1827,
+        "flags": 102,
+        "marked": 144,
+        "tp": 91,
+        "recall": 0.6319444444444444,
+        "precision": 0.8921568627450981,
+        "background_per_100k": 592.6724137931035,
+        "recall95": [
+          0.5506986874223871,
+          0.7063331628822633
+        ],
+        "undecided": 173,
+        "undecided_marks": 30,
+        "supported_marks": 23,
+        "reasons": {
+          "active binding and direct grant": 478,
+          "active binding and team grant": 1247,
+          "relationships stale": 48,
+          "recovery within 24 hours": 52,
+          "no current grant": 24,
+          "no grant and no established binding": 47,
+          "enrollment revoked": 26,
+          "incomplete or inconsistent history": 49,
+          "negative device appraisal": 29
+        }
+      },
+      "oracle": {
+        "cells": 11,
+        "mixed_marks": 102,
+        "optimistic_recall": 0.8021111111111111
+      },
+      "behavior": {
+        "n": 2000,
+        "scored": 2000,
+        "flags": 103,
+        "marked": 144,
+        "tp": 9,
+        "recall": 0.0625,
+        "precision": 0.08737864077669903,
+        "background_per_100k": 5064.6551724137935,
+        "ap": 0.06778359914107383,
+        "recall95": [
+          0.03322627105031893,
+          0.11451022530794559
+        ],
+        "undecided": 0
+      }
+    }
+  ],
+  "interrupted": [
+    {
+      "full": {
+        "n": 2000,
+        "scored": 965,
+        "flags": 57,
+        "marked": 155,
+        "tp": 51,
+        "recall": 0.32903225806451614,
+        "precision": 0.8947368421052632,
+        "background_per_100k": 325.2032520325203,
+        "recall95": [
+          0.25997940922290036,
+          0.4063548508198089
+        ],
+        "undecided": 1035,
+        "undecided_marks": 93,
+        "supported_marks": 11,
+        "reasons": {
+          "incomplete or inconsistent history": 480,
+          "active binding and team grant": 340,
+          "active binding and direct grant": 568,
+          "relationships stale": 501,
+          "negative device appraisal": 9,
+          "recovery within 24 hours": 36,
+          "enrollment revoked": 18,
+          "no grant and no established binding": 30,
+          "no current grant": 18
+        }
+      },
+      "oracle": {
+        "cells": 11,
+        "mixed_marks": 126,
+        "optimistic_recall": 0.45266294364023807
+      },
+      "behavior": {
+        "n": 2000,
+        "scored": 2000,
+        "flags": 71,
+        "marked": 155,
+        "tp": 3,
+        "recall": 0.01935483870967742,
+        "precision": 0.04225352112676056,
+        "background_per_100k": 3685.6368563685637,
+        "ap": 0.07466742998398995,
+        "recall95": [
+          0.006603757117780051,
+          0.05535482300228925
+        ],
+        "undecided": 0
+      }
+    },
+    {
+      "full": {
+        "n": 2000,
+        "scored": 1012,
+        "flags": 44,
+        "marked": 124,
+        "tp": 39,
+        "recall": 0.31451612903225806,
+        "precision": 0.8863636363636364,
+        "background_per_100k": 266.52452025586354,
+        "recall95": [
+          0.23940745486046952,
+          0.4007722675460085
+        ],
+        "undecided": 988,
+        "undecided_marks": 74,
+        "supported_marks": 11,
+        "reasons": {
+          "active binding and direct grant": 611,
+          "relationships stale": 479,
+          "incomplete or inconsistent history": 465,
+          "no grant and no established binding": 22,
+          "active binding and team grant": 357,
+          "enrollment revoked": 11,
+          "negative device appraisal": 11,
+          "recovery within 24 hours": 31,
+          "no current grant": 13
+        }
+      },
+      "oracle": {
+        "cells": 11,
+        "mixed_marks": 98,
+        "optimistic_recall": 0.42729883813235187
+      },
+      "behavior": {
+        "n": 2000,
+        "scored": 2000,
+        "flags": 68,
+        "marked": 124,
+        "tp": 2,
+        "recall": 0.016129032258064516,
+        "precision": 0.029411764705882353,
+        "background_per_100k": 3518.1236673773988,
+        "ap": 0.0620921079957998,
+        "recall95": [
+          0.004434271544444236,
+          0.0569041347333245
+        ],
+        "undecided": 0
+      }
+    },
+    {
+      "full": {
+        "n": 2000,
+        "scored": 1020,
+        "flags": 71,
+        "marked": 162,
+        "tp": 64,
+        "recall": 0.3950617283950617,
+        "precision": 0.9014084507042254,
+        "background_per_100k": 380.8487486398259,
+        "recall95": [
+          0.32304866845075947,
+          0.47193642575961964
+        ],
+        "undecided": 980,
+        "undecided_marks": 81,
+        "supported_marks": 17,
+        "reasons": {
+          "relationships stale": 472,
+          "incomplete or inconsistent history": 454,
+          "active binding and direct grant": 644,
+          "active binding and team grant": 305,
+          "no current grant": 15,
+          "negative device appraisal": 14,
+          "no grant and no established binding": 38,
+          "recovery within 24 hours": 39,
+          "enrollment revoked": 19
+        }
+      },
+      "oracle": {
+        "cells": 11,
+        "mixed_marks": 126,
+        "optimistic_recall": 0.49380497240712296
+      },
+      "behavior": {
+        "n": 2000,
+        "scored": 2000,
+        "flags": 64,
+        "marked": 162,
+        "tp": 4,
+        "recall": 0.024691358024691357,
+        "precision": 0.0625,
+        "background_per_100k": 3264.417845484222,
+        "ap": 0.07661699129246627,
+        "recall95": [
+          0.009642776775314478,
+          0.06176029700110832
+        ],
+        "undecided": 0
+      }
+    }
+  ],
+  "valid": [
+    {
+      "full": {
+        "n": 2000,
+        "scored": 1886,
+        "flags": 37,
+        "marked": 160,
+        "tp": 25,
+        "recall": 0.15625,
+        "precision": 0.6756756756756757,
+        "background_per_100k": 652.1739130434783,
+        "recall95": [
+          0.10813052449253299,
+          0.22048931320436452
+        ],
+        "undecided": 114,
+        "undecided_marks": 10,
+        "supported_marks": 125,
+        "reasons": {
+          "active binding and direct grant": 1569,
+          "active binding and team grant": 280,
+          "recovery within 24 hours": 66,
+          "relationships stale": 16,
+          "no grant and no established binding": 17,
+          "enrollment revoked": 11,
+          "incomplete or inconsistent history": 25,
+          "negative device appraisal": 9,
+          "no current grant": 7
+        }
+      },
+      "oracle": {
+        "cells": 11,
+        "mixed_marks": 150,
+        "optimistic_recall": 0.2034782608695652
+      },
+      "behavior": {
+        "n": 2000,
+        "scored": 2000,
+        "flags": 51,
+        "marked": 160,
+        "tp": 2,
+        "recall": 0.0125,
+        "precision": 0.0392156862745098,
+        "background_per_100k": 2663.0434782608695,
+        "ap": 0.0802212885869848,
+        "recall95": [
+          0.003434599156101177,
+          0.04442626157768072
+        ],
+        "undecided": 0
+      }
+    },
+    {
+      "full": {
+        "n": 2000,
+        "scored": 1913,
+        "flags": 32,
+        "marked": 158,
+        "tp": 18,
+        "recall": 0.11392405063291139,
+        "precision": 0.5625,
+        "background_per_100k": 760.043431053203,
+        "recall95": [
+          0.07328763748268796,
+          0.172888870905761
+        ],
+        "undecided": 87,
+        "undecided_marks": 7,
+        "supported_marks": 133,
+        "reasons": {
+          "active binding and direct grant": 1625,
+          "active binding and team grant": 256,
+          "no grant and no established binding": 15,
+          "recovery within 24 hours": 43,
+          "no current grant": 5,
+          "negative device appraisal": 12,
+          "relationships stale": 17,
+          "enrollment revoked": 5,
+          "incomplete or inconsistent history": 22
+        }
+      },
+      "oracle": {
+        "cells": 11,
+        "mixed_marks": 148,
+        "optimistic_recall": 0.14929957805907174
+      },
+      "behavior": {
+        "n": 2000,
+        "scored": 2000,
+        "flags": 48,
+        "marked": 158,
+        "tp": 4,
+        "recall": 0.02531645569620253,
+        "precision": 0.08333333333333333,
+        "background_per_100k": 2388.7079261672097,
+        "ap": 0.07699249239194611,
+        "recall95": [
+          0.009887970714336336,
+          0.06327986746818287
+        ],
+        "undecided": 0
+      }
+    },
+    {
+      "full": {
+        "n": 2000,
+        "scored": 1896,
+        "flags": 29,
+        "marked": 159,
+        "tp": 17,
+        "recall": 0.1069182389937107,
+        "precision": 0.5862068965517241,
+        "background_per_100k": 651.8196632265074,
+        "recall95": [
+          0.06783213976385666,
+          0.1645507402864499
+        ],
+        "undecided": 104,
+        "undecided_marks": 6,
+        "supported_marks": 136,
+        "reasons": {
+          "active binding and direct grant": 1597,
+          "recovery within 24 hours": 53,
+          "active binding and team grant": 270,
+          "relationships stale": 27,
+          "no grant and no established binding": 15,
+          "incomplete or inconsistent history": 19,
+          "enrollment revoked": 7,
+          "no current grant": 5,
+          "negative device appraisal": 7
+        }
+      },
+      "oracle": {
+        "cells": 11,
+        "mixed_marks": 153,
+        "optimistic_recall": 0.1418821493394116
+      },
+      "behavior": {
+        "n": 2000,
+        "scored": 2000,
+        "flags": 55,
+        "marked": 159,
+        "tp": 2,
+        "recall": 0.012578616352201259,
+        "precision": 0.03636363636363636,
+        "background_per_100k": 2878.8701792504075,
+        "ap": 0.07096999521591944,
+        "recall95": [
+          0.003456243113924534,
+          0.044698528148455596
+        ],
+        "undecided": 0
+      }
+    }
+  ]
+}

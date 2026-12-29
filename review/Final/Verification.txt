@@ -1,0 +1,58 @@
+CERBERUS HELLIX  /  REVIEW I    |    Verification record
+
+Run on this Windows workstation using an extracted portable build and
+Chromium. All requests below were handled by the local training service.
+The recording uses real browser interaction driven by Playwright, an
+added cursor, cuts to closer views, corrected timing, captions, synthetic
+clicks and a new ElevenLabs narration. No screenshots replaced the live
+sequence. The portal is fictional. It contains no private records.
+
+Recorded session
+  WEB-01   My timetable      HTTP 200   allowed
+  WEB-02   Grade editor      HTTP 403   first distinct staff page
+  WEB-03   Grade editor      HTTP 403   retry, still one
+  WEB-04   Exam papers       HTTP 403   second distinct staff page
+  WEB-05   Student records   HTTP 403   third page, IDS-01 triggered
+
+The monitor showed 11.6 seconds from the retained Grade editor retry to
+the final refusal. This measures the span of evidence, not latency.
+The UI reported Suspected unauthorized access. Protect and Studio
+returned Attempted. Cited responses were WEB-03, WEB-04 and WEB-05.
+The path score of 0.655 in Studio is an advisory model output on a local
+route. It is not a probability of compromise. IDS-01 generated the alert.
+
+Additional controls
+  Three attempts on Grade editor alone produced no alert.
+  After Stop, a session below threshold gave Inconclusive.
+  Changing the order made Exam papers the final cited event in a second
+  automated test. Reload, export, citations and Studio were verified.
+  Tests cover a 60-second inclusive boundary and expiry, different
+  actors and services, successful replies, retries and invalid input.
+  522 automated tests passed across the project. These are functional
+  checks. No real-world detection rate has been established.
+
+Scope
+  Only the built-in portal uses this new application rule. The general
+  network monitor still checks ports and volume. This exercise does not
+  show a live packet classifier, a successful hack or prevention by IDS.
+  No external school, independent network or second laptop was tested.
+  The stored session is unsigned. Signed outcome-verification examples
+  remain separately available in Range.
+
+Assistant
+  Offline question classification and evidence-based answers are the
+  tested default. Settings also supports optional cloud question routing.
+  The OpenAI option reads HELLIX_ALLOW_CLOUD=1, HELLIX_CLOUD_MODEL and
+  HELLIX_CLOUD_KEY from the server environment. Use a separately billed
+  API account and a compatible structured-output model. Never bundle a
+  key. An optional local Ollama model uses HELLIX_OLLAMA_MODEL.
+  These integrations select topics or checks. The local verifier owns
+  the decision. No paid provider or hosted model was tested in this run.
+
+Reproduction from the repository
+  Run pytest on tests/test_campus.py. Start an isolated, clean app on
+  127.0.0.1 port 8733. Run python lab/campus_smoke.py from the repo.
+  This creates local training history. Never use someone else's history.
+  See hellix/campus.py, hellix/protect.py and hellix/companion.py.
+  See docs/research.md, docs/generalization.md, docs/behavior.md and
+  docs/pipeline-025-results.json for the separate research claims.

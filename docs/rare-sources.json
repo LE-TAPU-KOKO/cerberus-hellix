@@ -1,0 +1,32 @@
+{
+  "sdn": {
+    "url": "https://api.kaggle.com/v1/datasets/download/dhoogla/insdn-dataset/InSDN.parquet",
+    "file": "sdn.parquet",
+    "bytes": 21280539,
+    "sha256": "ee92b756a305edb34a5b551ed9808e0c006354b69c6cc4daa3b2f183a7bea1f5"
+  },
+  "iot": {
+    "url": "https://api.kaggle.com/v1/datasets/download/kitapetoko/iotid20",
+    "file": "iot.zip",
+    "bytes": 50509513,
+    "sha256": "4eb150adcbab77dbd873265c2c2cc1ab33509e1af3590ef6e1ed4916f6a3f327"
+  },
+  "lab": {
+    "url": "https://api.kaggle.com/v1/datasets/download/sulimankhan0056/labflow-nids-flow-based-network-intrusion-dataset",
+    "file": "lab.zip",
+    "bytes": 43743086,
+    "sha256": "1dab6cc50d12714c09fd7f0e93daae2aedc8ecd29229c02792dde23740f3acfd"
+  },
+  "lu": {
+    "url": "https://api.kaggle.com/v1/datasets/download/dhoogla/luflow/LUFlow-2022.parquet",
+    "file": "lu.zip",
+    "bytes": 11569737,
+    "sha256": "80d14870709f1e00a8ef0fc1d35a07948278170ed98c3f57239b6cb5e848a7e7"
+  },
+  "lit": {
+    "url": "https://api.kaggle.com/v1/datasets/download/dhoogla/litnet2020/LITNET-2020.parquet",
+    "file": "lit.parquet",
+    "bytes": 50582365,
+    "sha256": "dc46a96816b6add922bb3347a9762993b26c8a3e2b1e999eeb41bf2009a742ab"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "sample-E-100": {
+    "domain": "Authorization",
+    "source": "Authorization",
+    "service": "payments.api",
+    "public_key": "XcankuDlTBt596j0EUaXET07fkjGkgksxuU9Bc2XoKM="
+  },
+  "sample-E-103": {
+    "domain": "Application",
+    "source": "Application",
+    "service": "payments.api",
+    "public_key": "06RnWbrUx2ZlomJnTTMenv5sPlylLARaFJ+/AHyIatU="
+  },
+  "sample-E-105": {
+    "domain": "Audit",
+    "source": "Audit",
+    "service": "payments.api",
+    "public_key": "aL9FcZW112rXIYRjxnjJRi2jZL/F2IbXKNSYcq2NBCg="
+  },
+  "sample-E-203": {
+    "domain": "Gateway",
+    "source": "Gateway",
+    "service": "identity.api",
+    "public_key": "FK3d/XrTGTLxUort2c6dt3ssM37ty9hmrcj6OvgkNxg="
+  },
+  "sample-E-400": {
+    "domain": "Authorization",
+    "source": "Authorization",
+    "service": "billing.worker",
+    "public_key": "VAjES71APgtH6Ww9PSlnZNqLhwgxKA7l/pj6E3MozQE="
+  },
+  "sample-E-401": {
+    "domain": "Audit",
+    "source": "Audit",
+    "service": "billing.worker",
+    "public_key": "vUlz6XQju7pFK50C1wn2H7z3sMtoraXMDh0kOSSaXII="
+  },
+  "sample-E-503": {
+    "domain": "Review",
+    "source": "Review",
+    "service": "catalog.api",
+    "public_key": "WnwfYYtaHnI8hnaNSvjy1YCftXMs0hTYI6E8ij9+e6s="
+  },
+  "sample-E-602": {
+    "domain": "Gateway",
+    "source": "Gateway",
+    "service": "profile.api",
+    "public_key": "p5Emo6uNQr+callYtliy8iK3I5HEcA6DBCe7dcF7m/0="
+  },
+  "sample-E-603": {
+    "domain": "Application",
+    "source": "Application",
+    "service": "profile.api",
+    "public_key": "ydxEiLuP9mUl9FC7e6MviLR5tpu7j0PKdeJgEjk3fDE="
+  },
+  "sample-E-803": {
+    "domain": "Application",
+    "source": "Application",
+    "service": "orders.api",
+    "public_key": "lgBysnpZvgT9MoGkinf7UhQvjrmlFco5TXcjJYqw76A="
+  },
+  "sample-identity": {
+    "domain": "Authorization",
+    "source": "Authorization",
+    "service": "access.demo",
+    "public_key": "WG+3VjyLju63h1PmfVz0s7Gutnc8XXoc7y7/ndalLac="
+  },
+  "preview-directory": {
+    "domain": "Directory",
+    "service": "identity.preview",
+    "source": "Directory",
+    "public_key": "bYRs+FfrfHug6qKuWifUK/6KZSyUZRd8YVQzIs1a1xs="
+  },
+  "preview-device": {
+    "domain": "Device",
+    "service": "identity.preview",
+    "source": "Device",
+    "public_key": "msPXhyN/EaA5LYXbTqJYd7IbaMYeYYPIZUxRBUn7hRQ="
+  },
+  "preview-authorization": {
+    "domain": "Authorization",
+    "service": "identity.preview",
+    "source": "Authorization",
+    "public_key": "op22KMwTjrRuBL04qwkk6fgWY/RKd6Z0eo1PF/7Wdjw="
+  },
+  "select-Directory": {
+    "domain": "Directory",
+    "service": "verify.preview",
+    "source": "Directory",
+    "public_key": "xdL1ntXtRb5dMdbkzYRoYqliWzLLmGzfFMMHSot1KrE="
+  },
+  "select-Device": {
+    "domain": "Device",
+    "service": "verify.preview",
+    "source": "Device",
+    "public_key": "G26p9CeKhgE5MH49BiGy/hclHVOLvyW7sxB9nxMLclo="
+  },
+  "select-Verification": {
+    "domain": "Verification",
+    "service": "verify.preview",
+    "source": "Verification",
+    "public_key": "GFlnPg+gm6PrBXYjSazZcs95xdzTKTaepO4Br5XOsYA="
+  },
+  "select-Authorization": {
+    "domain": "Authorization",
+    "service": "verify.preview",
+    "source": "Authorization",
+    "public_key": "60LEoXCrTCGprS2fgo4SgM0RfdeShlorLhWYZzhPKh0="
+  },
+  "FC-Provenance": {
+    "source": "Provenance",
+    "service": "assembly.demo",
+    "domain": "FC-Provenance",
+    "public_key": "ReXmCDypzDzNdReB12nF3qHWW3/3dQKVHLRrCMLhHP8="
+  },
+  "FC-Enrollment": {
+    "source": "Enrollment",
+    "service": "assembly.demo",
+    "domain": "FC-Enrollment",
+    "public_key": "hc4imrxWxMuLiR1dKAjXwiW+Ksmrf1GrnRyYm2FisjY="
+  },
+  "FC-Relationships": {
+    "source": "Relationships",
+    "service": "assembly.demo",
+    "domain": "FC-Relationships",
+    "public_key": "ruFoPOcWU6/1beH2kTS+xiiw2t/0gaRP8XAbWZgS2ds="
+  },
+  "FC-Authorization": {
+    "source": "Authorization",
+    "service": "assembly.demo",
+    "domain": "FC-Authorization",
+    "public_key": "16I0oGWVX3b+GoCb3gVMxm4RLARUKmM71dVCo909ekg="
+  }
+}

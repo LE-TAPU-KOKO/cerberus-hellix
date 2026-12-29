@@ -1,0 +1,4997 @@
+{
+  "stress": [
+    {
+      "condition": "omission",
+      "changed": [],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [],
+      "decision": "supported"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        0
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        0
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        1
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        1
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        2
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        2
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        3
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        3
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        4
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        4
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        0,
+        1
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        0,
+        1
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        0,
+        2
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        0,
+        2
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        0,
+        3
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        0,
+        3
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        0,
+        4
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        0,
+        4
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        1,
+        2
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        1,
+        2
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        1,
+        3
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        1,
+        3
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        1,
+        4
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        1,
+        4
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        2,
+        3
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        2,
+        3
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        2,
+        4
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        2,
+        4
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        3,
+        4
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        3,
+        4
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        0,
+        1,
+        2
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        0,
+        1,
+        2
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        0,
+        1,
+        3
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        0,
+        1,
+        3
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        0,
+        1,
+        4
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        0,
+        1,
+        4
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        0,
+        2,
+        3
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        0,
+        2,
+        3
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        0,
+        2,
+        4
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        0,
+        2,
+        4
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        0,
+        3,
+        4
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        0,
+        3,
+        4
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        1,
+        2,
+        3
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        1,
+        2,
+        3
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        1,
+        2,
+        4
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        1,
+        2,
+        4
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        1,
+        3,
+        4
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        1,
+        3,
+        4
+      ],
+      "decision": "review"
+    },
+    {
+      "condition": "omission",
+      "changed": [
+        2,
+        3,
+        4
+      ],
+      "decision": "undecided"
+    },
+    {
+      "condition": "fabrication",
+      "changed": [
+        2,
+        3,
+        4
+      ],
+      "decision": "review"
+    }
+  ],
+  "related": [
+    {
+      "shared": false,
+      "condition": "fabrication",
+      "decision": "review",
+      "votes": 3
+    },
+    {
+      "shared": false,
+      "condition": "omission",
+      "decision": "undecided",
+      "votes": 2
+    },
+    {
+      "shared": true,
+      "condition": "fabrication",
+      "decision": "undecided",
+      "votes": 1
+    },
+    {
+      "shared": true,
+      "condition": "omission",
+      "decision": "undecided",
+      "votes": 2
+    }
+  ],
+  "profiles": {
+    "intact": [
+      {
+        "all": {
+          "baseline": {
+            "n": 256,
+            "scored": 256,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 256
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 256,
+            "scored": 246,
+            "flags": 10,
+            "marked": 19,
+            "tp": 9,
+            "recall": 0.47368421052631576,
+            "precision": 0.9,
+            "background_per_100k": 421.9409282700422,
+            "recall95": [
+              0.27329505487448535,
+              0.6829251748817489
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 236,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 256,
+            "scored": 254,
+            "flags": 20,
+            "marked": 19,
+            "tp": 19,
+            "recall": 1.0,
+            "precision": 0.95,
+            "background_per_100k": 421.9409282700422,
+            "recall95": [
+              0.8318156346315495,
+              1.0
+            ],
+            "undecided": 2,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 234,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 2
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 12
+        },
+        "first": {
+          "baseline": {
+            "n": 256,
+            "scored": 256,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 256
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 256,
+            "scored": 246,
+            "flags": 10,
+            "marked": 19,
+            "tp": 9,
+            "recall": 0.47368421052631576,
+            "precision": 0.9,
+            "background_per_100k": 421.9409282700422,
+            "recall95": [
+              0.27329505487448535,
+              0.6829251748817489
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 236,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 256,
+            "scored": 254,
+            "flags": 20,
+            "marked": 19,
+            "tp": 19,
+            "recall": 1.0,
+            "precision": 0.95,
+            "background_per_100k": 421.9409282700422,
+            "recall95": [
+              0.8318156346315495,
+              1.0
+            ],
+            "undecided": 2,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 234,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 2
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 12
+        },
+        "unseen": {
+          "baseline": {
+            "n": 153,
+            "scored": 153,
+            "flags": 0,
+            "marked": 9,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.2991527535509594
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 9,
+            "reasons": {
+              "checks agree": 153
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 153,
+            "scored": 153,
+            "flags": 10,
+            "marked": 9,
+            "tp": 9,
+            "recall": 1.0,
+            "precision": 0.9,
+            "background_per_100k": 694.4444444444445,
+            "recall95": [
+              0.7008472464490407,
+              1.0
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 143
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "full": {
+            "n": 153,
+            "scored": 153,
+            "flags": 10,
+            "marked": 9,
+            "tp": 9,
+            "recall": 1.0,
+            "precision": 0.9,
+            "background_per_100k": 694.4444444444445,
+            "recall95": [
+              0.7008472464490407,
+              1.0
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 143
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 110,
+            "flags": 10,
+            "marked": 19,
+            "tp": 9,
+            "recall": 0.47368421052631576,
+            "precision": 0.9,
+            "background_per_100k": 990.0990099009902,
+            "recall95": [
+              0.27329505487448535,
+              0.6829251748817489
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 100,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 118,
+            "flags": 20,
+            "marked": 19,
+            "tp": 19,
+            "recall": 1.0,
+            "precision": 0.95,
+            "background_per_100k": 990.0990099009902,
+            "recall95": [
+              0.8318156346315495,
+              1.0
+            ],
+            "undecided": 2,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 98,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 2
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 12
+        }
+      },
+      {
+        "all": {
+          "baseline": {
+            "n": 269,
+            "scored": 269,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 269
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 269,
+            "scored": 261,
+            "flags": 13,
+            "marked": 21,
+            "tp": 12,
+            "recall": 0.5714285714285714,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.3654621629703245,
+              0.7553030051347895
+            ],
+            "undecided": 8,
+            "deferred_marks": 8,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 248,
+              "corroborated control conflict": 13,
+              "sources disagree or lack reliable coverage": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 269,
+            "scored": 263,
+            "flags": 21,
+            "marked": 21,
+            "tp": 20,
+            "recall": 0.9523809523809523,
+            "precision": 0.9523809523809523,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.7733018341376453,
+              0.9915442305280767
+            ],
+            "undecided": 6,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 242,
+              "corroborated control conflict": 13,
+              "approval cycle": 6,
+              "approval cycle with adverse history": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "first": {
+          "baseline": {
+            "n": 269,
+            "scored": 269,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 269
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 269,
+            "scored": 261,
+            "flags": 13,
+            "marked": 21,
+            "tp": 12,
+            "recall": 0.5714285714285714,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.3654621629703245,
+              0.7553030051347895
+            ],
+            "undecided": 8,
+            "deferred_marks": 8,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 248,
+              "corroborated control conflict": 13,
+              "sources disagree or lack reliable coverage": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 269,
+            "scored": 263,
+            "flags": 21,
+            "marked": 21,
+            "tp": 20,
+            "recall": 0.9523809523809523,
+            "precision": 0.9523809523809523,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.7733018341376453,
+              0.9915442305280767
+            ],
+            "undecided": 6,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 242,
+              "corroborated control conflict": 13,
+              "approval cycle": 6,
+              "approval cycle with adverse history": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "unseen": {
+          "baseline": {
+            "n": 154,
+            "scored": 154,
+            "flags": 0,
+            "marked": 13,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.22810184305529163
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 13,
+            "reasons": {
+              "checks agree": 154
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 154,
+            "scored": 154,
+            "flags": 12,
+            "marked": 13,
+            "tp": 12,
+            "recall": 0.9230769230769231,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6668546607175265,
+              0.9862899336203037
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 142,
+              "corroborated control conflict": 12
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "full": {
+            "n": 154,
+            "scored": 154,
+            "flags": 12,
+            "marked": 13,
+            "tp": 12,
+            "recall": 0.9230769230769231,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6668546607175265,
+              0.9862899336203037
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 142,
+              "corroborated control conflict": 12
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 112,
+            "flags": 13,
+            "marked": 21,
+            "tp": 12,
+            "recall": 0.5714285714285714,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 1010.10101010101,
+            "recall95": [
+              0.3654621629703245,
+              0.7553030051347895
+            ],
+            "undecided": 8,
+            "deferred_marks": 8,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 99,
+              "corroborated control conflict": 13,
+              "sources disagree or lack reliable coverage": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 114,
+            "flags": 21,
+            "marked": 21,
+            "tp": 20,
+            "recall": 0.9523809523809523,
+            "precision": 0.9523809523809523,
+            "background_per_100k": 1010.10101010101,
+            "recall95": [
+              0.7733018341376453,
+              0.9915442305280767
+            ],
+            "undecided": 6,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 93,
+              "corroborated control conflict": 13,
+              "approval cycle": 6,
+              "approval cycle with adverse history": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "cycles": 14
+        }
+      },
+      {
+        "all": {
+          "baseline": {
+            "n": 223,
+            "scored": 223,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 223
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 223,
+            "scored": 213,
+            "flags": 17,
+            "marked": 27,
+            "tp": 17,
+            "recall": 0.6296296296296297,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.44228904623446297,
+              0.7846771293206315
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 196,
+              "corroborated control conflict": 17,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 223,
+            "scored": 219,
+            "flags": 27,
+            "marked": 27,
+            "tp": 27,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8754409628553641,
+              1.0
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 192,
+              "corroborated control conflict": 17,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 4
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "first": {
+          "baseline": {
+            "n": 223,
+            "scored": 223,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 223
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 223,
+            "scored": 213,
+            "flags": 17,
+            "marked": 27,
+            "tp": 17,
+            "recall": 0.6296296296296297,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.44228904623446297,
+              0.7846771293206315
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 196,
+              "corroborated control conflict": 17,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 223,
+            "scored": 219,
+            "flags": 27,
+            "marked": 27,
+            "tp": 27,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8754409628553641,
+              1.0
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 192,
+              "corroborated control conflict": 17,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 4
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "unseen": {
+          "baseline": {
+            "n": 141,
+            "scored": 141,
+            "flags": 0,
+            "marked": 17,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.18432366037156456
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 17,
+            "reasons": {
+              "checks agree": 141
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 141,
+            "scored": 141,
+            "flags": 17,
+            "marked": 17,
+            "tp": 17,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8156763396284354,
+              1.0
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 124,
+              "corroborated control conflict": 17
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "full": {
+            "n": 141,
+            "scored": 141,
+            "flags": 17,
+            "marked": 17,
+            "tp": 17,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8156763396284354,
+              1.0
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 124,
+              "corroborated control conflict": 17
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 110,
+            "flags": 17,
+            "marked": 27,
+            "tp": 17,
+            "recall": 0.6296296296296297,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.44228904623446297,
+              0.7846771293206315
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 93,
+              "corroborated control conflict": 17,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 116,
+            "flags": 27,
+            "marked": 27,
+            "tp": 27,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8754409628553641,
+              1.0
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 89,
+              "corroborated control conflict": 17,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 4
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 14
+        }
+      }
+    ],
+    "two": [
+      {
+        "all": {
+          "baseline": {
+            "n": 256,
+            "scored": 256,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 256
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 256,
+            "scored": 246,
+            "flags": 10,
+            "marked": 19,
+            "tp": 9,
+            "recall": 0.47368421052631576,
+            "precision": 0.9,
+            "background_per_100k": 421.9409282700422,
+            "recall95": [
+              0.27329505487448535,
+              0.6829251748817489
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 236,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 256,
+            "scored": 254,
+            "flags": 20,
+            "marked": 19,
+            "tp": 19,
+            "recall": 1.0,
+            "precision": 0.95,
+            "background_per_100k": 421.9409282700422,
+            "recall95": [
+              0.8318156346315495,
+              1.0
+            ],
+            "undecided": 2,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 234,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 2
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 12
+        },
+        "first": {
+          "baseline": {
+            "n": 256,
+            "scored": 256,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 256
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 256,
+            "scored": 246,
+            "flags": 10,
+            "marked": 19,
+            "tp": 9,
+            "recall": 0.47368421052631576,
+            "precision": 0.9,
+            "background_per_100k": 421.9409282700422,
+            "recall95": [
+              0.27329505487448535,
+              0.6829251748817489
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 236,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 256,
+            "scored": 254,
+            "flags": 20,
+            "marked": 19,
+            "tp": 19,
+            "recall": 1.0,
+            "precision": 0.95,
+            "background_per_100k": 421.9409282700422,
+            "recall95": [
+              0.8318156346315495,
+              1.0
+            ],
+            "undecided": 2,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 234,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 2
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 12
+        },
+        "unseen": {
+          "baseline": {
+            "n": 153,
+            "scored": 153,
+            "flags": 0,
+            "marked": 9,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.2991527535509594
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 9,
+            "reasons": {
+              "checks agree": 153
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 153,
+            "scored": 153,
+            "flags": 10,
+            "marked": 9,
+            "tp": 9,
+            "recall": 1.0,
+            "precision": 0.9,
+            "background_per_100k": 694.4444444444445,
+            "recall95": [
+              0.7008472464490407,
+              1.0
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 143
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "full": {
+            "n": 153,
+            "scored": 153,
+            "flags": 10,
+            "marked": 9,
+            "tp": 9,
+            "recall": 1.0,
+            "precision": 0.9,
+            "background_per_100k": 694.4444444444445,
+            "recall95": [
+              0.7008472464490407,
+              1.0
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 143
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 110,
+            "flags": 10,
+            "marked": 19,
+            "tp": 9,
+            "recall": 0.47368421052631576,
+            "precision": 0.9,
+            "background_per_100k": 990.0990099009902,
+            "recall95": [
+              0.27329505487448535,
+              0.6829251748817489
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 100,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 118,
+            "flags": 20,
+            "marked": 19,
+            "tp": 19,
+            "recall": 1.0,
+            "precision": 0.95,
+            "background_per_100k": 990.0990099009902,
+            "recall95": [
+              0.8318156346315495,
+              1.0
+            ],
+            "undecided": 2,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 98,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 2
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 12
+        }
+      },
+      {
+        "all": {
+          "baseline": {
+            "n": 269,
+            "scored": 269,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 269
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 269,
+            "scored": 261,
+            "flags": 13,
+            "marked": 21,
+            "tp": 12,
+            "recall": 0.5714285714285714,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.3654621629703245,
+              0.7553030051347895
+            ],
+            "undecided": 8,
+            "deferred_marks": 8,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 248,
+              "corroborated control conflict": 13,
+              "sources disagree or lack reliable coverage": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 269,
+            "scored": 263,
+            "flags": 21,
+            "marked": 21,
+            "tp": 20,
+            "recall": 0.9523809523809523,
+            "precision": 0.9523809523809523,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.7733018341376453,
+              0.9915442305280767
+            ],
+            "undecided": 6,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 242,
+              "corroborated control conflict": 13,
+              "approval cycle": 6,
+              "approval cycle with adverse history": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "first": {
+          "baseline": {
+            "n": 269,
+            "scored": 269,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 269
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 269,
+            "scored": 261,
+            "flags": 13,
+            "marked": 21,
+            "tp": 12,
+            "recall": 0.5714285714285714,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.3654621629703245,
+              0.7553030051347895
+            ],
+            "undecided": 8,
+            "deferred_marks": 8,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 248,
+              "corroborated control conflict": 13,
+              "sources disagree or lack reliable coverage": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 269,
+            "scored": 263,
+            "flags": 21,
+            "marked": 21,
+            "tp": 20,
+            "recall": 0.9523809523809523,
+            "precision": 0.9523809523809523,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.7733018341376453,
+              0.9915442305280767
+            ],
+            "undecided": 6,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 242,
+              "corroborated control conflict": 13,
+              "approval cycle": 6,
+              "approval cycle with adverse history": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "unseen": {
+          "baseline": {
+            "n": 154,
+            "scored": 154,
+            "flags": 0,
+            "marked": 13,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.22810184305529163
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 13,
+            "reasons": {
+              "checks agree": 154
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 154,
+            "scored": 154,
+            "flags": 12,
+            "marked": 13,
+            "tp": 12,
+            "recall": 0.9230769230769231,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6668546607175265,
+              0.9862899336203037
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 142,
+              "corroborated control conflict": 12
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "full": {
+            "n": 154,
+            "scored": 154,
+            "flags": 12,
+            "marked": 13,
+            "tp": 12,
+            "recall": 0.9230769230769231,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6668546607175265,
+              0.9862899336203037
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 142,
+              "corroborated control conflict": 12
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 112,
+            "flags": 13,
+            "marked": 21,
+            "tp": 12,
+            "recall": 0.5714285714285714,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 1010.10101010101,
+            "recall95": [
+              0.3654621629703245,
+              0.7553030051347895
+            ],
+            "undecided": 8,
+            "deferred_marks": 8,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 99,
+              "corroborated control conflict": 13,
+              "sources disagree or lack reliable coverage": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 114,
+            "flags": 21,
+            "marked": 21,
+            "tp": 20,
+            "recall": 0.9523809523809523,
+            "precision": 0.9523809523809523,
+            "background_per_100k": 1010.10101010101,
+            "recall95": [
+              0.7733018341376453,
+              0.9915442305280767
+            ],
+            "undecided": 6,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 93,
+              "corroborated control conflict": 13,
+              "approval cycle": 6,
+              "approval cycle with adverse history": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "cycles": 14
+        }
+      },
+      {
+        "all": {
+          "baseline": {
+            "n": 223,
+            "scored": 223,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 223
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 223,
+            "scored": 213,
+            "flags": 17,
+            "marked": 27,
+            "tp": 17,
+            "recall": 0.6296296296296297,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.44228904623446297,
+              0.7846771293206315
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 196,
+              "corroborated control conflict": 17,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 223,
+            "scored": 219,
+            "flags": 27,
+            "marked": 27,
+            "tp": 27,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8754409628553641,
+              1.0
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 192,
+              "corroborated control conflict": 17,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 4
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "first": {
+          "baseline": {
+            "n": 223,
+            "scored": 223,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 223
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 223,
+            "scored": 213,
+            "flags": 17,
+            "marked": 27,
+            "tp": 17,
+            "recall": 0.6296296296296297,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.44228904623446297,
+              0.7846771293206315
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 196,
+              "corroborated control conflict": 17,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 223,
+            "scored": 219,
+            "flags": 27,
+            "marked": 27,
+            "tp": 27,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8754409628553641,
+              1.0
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 192,
+              "corroborated control conflict": 17,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 4
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "unseen": {
+          "baseline": {
+            "n": 141,
+            "scored": 141,
+            "flags": 0,
+            "marked": 17,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.18432366037156456
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 17,
+            "reasons": {
+              "checks agree": 141
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 141,
+            "scored": 141,
+            "flags": 17,
+            "marked": 17,
+            "tp": 17,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8156763396284354,
+              1.0
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 124,
+              "corroborated control conflict": 17
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "full": {
+            "n": 141,
+            "scored": 141,
+            "flags": 17,
+            "marked": 17,
+            "tp": 17,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8156763396284354,
+              1.0
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 124,
+              "corroborated control conflict": 17
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 110,
+            "flags": 17,
+            "marked": 27,
+            "tp": 17,
+            "recall": 0.6296296296296297,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.44228904623446297,
+              0.7846771293206315
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 93,
+              "corroborated control conflict": 17,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 116,
+            "flags": 27,
+            "marked": 27,
+            "tp": 27,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8754409628553641,
+              1.0
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 89,
+              "corroborated control conflict": 17,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 4
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 14
+        }
+      }
+    ],
+    "three": [
+      {
+        "all": {
+          "baseline": {
+            "n": 256,
+            "scored": 256,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 256
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 256,
+            "scored": 236,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 20,
+            "deferred_marks": 19,
+            "supported_marks": 0,
+            "reasons": {
+              "sources disagree or lack reliable coverage": 20,
+              "independent sources agree": 236
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 256,
+            "scored": 234,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 22,
+            "deferred_marks": 19,
+            "supported_marks": 0,
+            "reasons": {
+              "sources disagree or lack reliable coverage": 10,
+              "independent sources agree": 234,
+              "approval cycle": 12
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "cycles": 12
+        },
+        "first": {
+          "baseline": {
+            "n": 256,
+            "scored": 256,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 256
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 256,
+            "scored": 236,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 20,
+            "deferred_marks": 19,
+            "supported_marks": 0,
+            "reasons": {
+              "sources disagree or lack reliable coverage": 20,
+              "independent sources agree": 236
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 256,
+            "scored": 234,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 22,
+            "deferred_marks": 19,
+            "supported_marks": 0,
+            "reasons": {
+              "sources disagree or lack reliable coverage": 10,
+              "independent sources agree": 234,
+              "approval cycle": 12
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "cycles": 12
+        },
+        "unseen": {
+          "baseline": {
+            "n": 153,
+            "scored": 153,
+            "flags": 0,
+            "marked": 9,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.2991527535509594
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 9,
+            "reasons": {
+              "checks agree": 153
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 153,
+            "scored": 143,
+            "flags": 0,
+            "marked": 9,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.2991527535509594
+            ],
+            "undecided": 10,
+            "deferred_marks": 9,
+            "supported_marks": 0,
+            "reasons": {
+              "sources disagree or lack reliable coverage": 10,
+              "independent sources agree": 143
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 153,
+            "scored": 143,
+            "flags": 0,
+            "marked": 9,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.2991527535509594
+            ],
+            "undecided": 10,
+            "deferred_marks": 9,
+            "supported_marks": 0,
+            "reasons": {
+              "sources disagree or lack reliable coverage": 10,
+              "independent sources agree": 143
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 100,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 20,
+            "deferred_marks": 19,
+            "supported_marks": 0,
+            "reasons": {
+              "sources disagree or lack reliable coverage": 20,
+              "independent sources agree": 100
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 98,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 22,
+            "deferred_marks": 19,
+            "supported_marks": 0,
+            "reasons": {
+              "sources disagree or lack reliable coverage": 10,
+              "independent sources agree": 98,
+              "approval cycle": 12
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "cycles": 12
+        }
+      },
+      {
+        "all": {
+          "baseline": {
+            "n": 269,
+            "scored": 269,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 269
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 269,
+            "scored": 248,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 21,
+            "deferred_marks": 20,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 248,
+              "sources disagree or lack reliable coverage": 21
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 269,
+            "scored": 242,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 27,
+            "deferred_marks": 20,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 242,
+              "sources disagree or lack reliable coverage": 13,
+              "approval cycle": 14
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "cycles": 14
+        },
+        "first": {
+          "baseline": {
+            "n": 269,
+            "scored": 269,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 269
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 269,
+            "scored": 248,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 21,
+            "deferred_marks": 20,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 248,
+              "sources disagree or lack reliable coverage": 21
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 269,
+            "scored": 242,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 27,
+            "deferred_marks": 20,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 242,
+              "sources disagree or lack reliable coverage": 13,
+              "approval cycle": 14
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "cycles": 14
+        },
+        "unseen": {
+          "baseline": {
+            "n": 154,
+            "scored": 154,
+            "flags": 0,
+            "marked": 13,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.22810184305529163
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 13,
+            "reasons": {
+              "checks agree": 154
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 154,
+            "scored": 142,
+            "flags": 0,
+            "marked": 13,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.22810184305529163
+            ],
+            "undecided": 12,
+            "deferred_marks": 12,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 142,
+              "sources disagree or lack reliable coverage": 12
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 154,
+            "scored": 142,
+            "flags": 0,
+            "marked": 13,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.22810184305529163
+            ],
+            "undecided": 12,
+            "deferred_marks": 12,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 142,
+              "sources disagree or lack reliable coverage": 12
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 99,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 21,
+            "deferred_marks": 20,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 99,
+              "sources disagree or lack reliable coverage": 21
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 93,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 27,
+            "deferred_marks": 20,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 93,
+              "sources disagree or lack reliable coverage": 13,
+              "approval cycle": 14
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "cycles": 14
+        }
+      },
+      {
+        "all": {
+          "baseline": {
+            "n": 223,
+            "scored": 223,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 223
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 223,
+            "scored": 196,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 27,
+            "deferred_marks": 27,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 196,
+              "sources disagree or lack reliable coverage": 27
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 223,
+            "scored": 192,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 31,
+            "deferred_marks": 27,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 192,
+              "sources disagree or lack reliable coverage": 17,
+              "approval cycle": 14
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "cycles": 14
+        },
+        "first": {
+          "baseline": {
+            "n": 223,
+            "scored": 223,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 223
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 223,
+            "scored": 196,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 27,
+            "deferred_marks": 27,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 196,
+              "sources disagree or lack reliable coverage": 27
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 223,
+            "scored": 192,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 31,
+            "deferred_marks": 27,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 192,
+              "sources disagree or lack reliable coverage": 17,
+              "approval cycle": 14
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "cycles": 14
+        },
+        "unseen": {
+          "baseline": {
+            "n": 141,
+            "scored": 141,
+            "flags": 0,
+            "marked": 17,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.18432366037156456
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 17,
+            "reasons": {
+              "checks agree": 141
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 141,
+            "scored": 124,
+            "flags": 0,
+            "marked": 17,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.18432366037156456
+            ],
+            "undecided": 17,
+            "deferred_marks": 17,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 124,
+              "sources disagree or lack reliable coverage": 17
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 141,
+            "scored": 124,
+            "flags": 0,
+            "marked": 17,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.18432366037156456
+            ],
+            "undecided": 17,
+            "deferred_marks": 17,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 124,
+              "sources disagree or lack reliable coverage": 17
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 93,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 27,
+            "deferred_marks": 27,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 93,
+              "sources disagree or lack reliable coverage": 27
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 89,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 31,
+            "deferred_marks": 27,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 89,
+              "sources disagree or lack reliable coverage": 17,
+              "approval cycle": 14
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "cycles": 14
+        }
+      }
+    ],
+    "copied": [
+      {
+        "all": {
+          "baseline": {
+            "n": 256,
+            "scored": 256,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 256
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 256,
+            "scored": 246,
+            "flags": 10,
+            "marked": 19,
+            "tp": 9,
+            "recall": 0.47368421052631576,
+            "precision": 0.9,
+            "background_per_100k": 421.9409282700422,
+            "recall95": [
+              0.27329505487448535,
+              0.6829251748817489
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 236,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 256,
+            "scored": 254,
+            "flags": 20,
+            "marked": 19,
+            "tp": 19,
+            "recall": 1.0,
+            "precision": 0.95,
+            "background_per_100k": 421.9409282700422,
+            "recall95": [
+              0.8318156346315495,
+              1.0
+            ],
+            "undecided": 2,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 234,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 2
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 12
+        },
+        "first": {
+          "baseline": {
+            "n": 256,
+            "scored": 256,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 256
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 256,
+            "scored": 246,
+            "flags": 10,
+            "marked": 19,
+            "tp": 9,
+            "recall": 0.47368421052631576,
+            "precision": 0.9,
+            "background_per_100k": 421.9409282700422,
+            "recall95": [
+              0.27329505487448535,
+              0.6829251748817489
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 236,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 256,
+            "scored": 254,
+            "flags": 20,
+            "marked": 19,
+            "tp": 19,
+            "recall": 1.0,
+            "precision": 0.95,
+            "background_per_100k": 421.9409282700422,
+            "recall95": [
+              0.8318156346315495,
+              1.0
+            ],
+            "undecided": 2,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 234,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 2
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 12
+        },
+        "unseen": {
+          "baseline": {
+            "n": 153,
+            "scored": 153,
+            "flags": 0,
+            "marked": 9,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.2991527535509594
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 9,
+            "reasons": {
+              "checks agree": 153
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 153,
+            "scored": 153,
+            "flags": 10,
+            "marked": 9,
+            "tp": 9,
+            "recall": 1.0,
+            "precision": 0.9,
+            "background_per_100k": 694.4444444444445,
+            "recall95": [
+              0.7008472464490407,
+              1.0
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 143
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "full": {
+            "n": 153,
+            "scored": 153,
+            "flags": 10,
+            "marked": 9,
+            "tp": 9,
+            "recall": 1.0,
+            "precision": 0.9,
+            "background_per_100k": 694.4444444444445,
+            "recall95": [
+              0.7008472464490407,
+              1.0
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 143
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 110,
+            "flags": 10,
+            "marked": 19,
+            "tp": 9,
+            "recall": 0.47368421052631576,
+            "precision": 0.9,
+            "background_per_100k": 990.0990099009902,
+            "recall95": [
+              0.27329505487448535,
+              0.6829251748817489
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 100,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 118,
+            "flags": 20,
+            "marked": 19,
+            "tp": 19,
+            "recall": 1.0,
+            "precision": 0.95,
+            "background_per_100k": 990.0990099009902,
+            "recall95": [
+              0.8318156346315495,
+              1.0
+            ],
+            "undecided": 2,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 10,
+              "independent sources agree": 98,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 2
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 12
+        }
+      },
+      {
+        "all": {
+          "baseline": {
+            "n": 269,
+            "scored": 269,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 269
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 269,
+            "scored": 261,
+            "flags": 13,
+            "marked": 21,
+            "tp": 12,
+            "recall": 0.5714285714285714,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.3654621629703245,
+              0.7553030051347895
+            ],
+            "undecided": 8,
+            "deferred_marks": 8,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 248,
+              "corroborated control conflict": 13,
+              "sources disagree or lack reliable coverage": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 269,
+            "scored": 263,
+            "flags": 21,
+            "marked": 21,
+            "tp": 20,
+            "recall": 0.9523809523809523,
+            "precision": 0.9523809523809523,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.7733018341376453,
+              0.9915442305280767
+            ],
+            "undecided": 6,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 242,
+              "corroborated control conflict": 13,
+              "approval cycle": 6,
+              "approval cycle with adverse history": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "first": {
+          "baseline": {
+            "n": 269,
+            "scored": 269,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 269
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 269,
+            "scored": 261,
+            "flags": 13,
+            "marked": 21,
+            "tp": 12,
+            "recall": 0.5714285714285714,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.3654621629703245,
+              0.7553030051347895
+            ],
+            "undecided": 8,
+            "deferred_marks": 8,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 248,
+              "corroborated control conflict": 13,
+              "sources disagree or lack reliable coverage": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 269,
+            "scored": 263,
+            "flags": 21,
+            "marked": 21,
+            "tp": 20,
+            "recall": 0.9523809523809523,
+            "precision": 0.9523809523809523,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.7733018341376453,
+              0.9915442305280767
+            ],
+            "undecided": 6,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 242,
+              "corroborated control conflict": 13,
+              "approval cycle": 6,
+              "approval cycle with adverse history": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "unseen": {
+          "baseline": {
+            "n": 154,
+            "scored": 154,
+            "flags": 0,
+            "marked": 13,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.22810184305529163
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 13,
+            "reasons": {
+              "checks agree": 154
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 154,
+            "scored": 154,
+            "flags": 12,
+            "marked": 13,
+            "tp": 12,
+            "recall": 0.9230769230769231,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6668546607175265,
+              0.9862899336203037
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 142,
+              "corroborated control conflict": 12
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "full": {
+            "n": 154,
+            "scored": 154,
+            "flags": 12,
+            "marked": 13,
+            "tp": 12,
+            "recall": 0.9230769230769231,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6668546607175265,
+              0.9862899336203037
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 142,
+              "corroborated control conflict": 12
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 112,
+            "flags": 13,
+            "marked": 21,
+            "tp": 12,
+            "recall": 0.5714285714285714,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 1010.10101010101,
+            "recall95": [
+              0.3654621629703245,
+              0.7553030051347895
+            ],
+            "undecided": 8,
+            "deferred_marks": 8,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 99,
+              "corroborated control conflict": 13,
+              "sources disagree or lack reliable coverage": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 114,
+            "flags": 21,
+            "marked": 21,
+            "tp": 20,
+            "recall": 0.9523809523809523,
+            "precision": 0.9523809523809523,
+            "background_per_100k": 1010.10101010101,
+            "recall95": [
+              0.7733018341376453,
+              0.9915442305280767
+            ],
+            "undecided": 6,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 93,
+              "corroborated control conflict": 13,
+              "approval cycle": 6,
+              "approval cycle with adverse history": 8
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "cycles": 14
+        }
+      },
+      {
+        "all": {
+          "baseline": {
+            "n": 223,
+            "scored": 223,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 223
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 223,
+            "scored": 213,
+            "flags": 17,
+            "marked": 27,
+            "tp": 17,
+            "recall": 0.6296296296296297,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.44228904623446297,
+              0.7846771293206315
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 196,
+              "corroborated control conflict": 17,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 223,
+            "scored": 219,
+            "flags": 27,
+            "marked": 27,
+            "tp": 27,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8754409628553641,
+              1.0
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 192,
+              "corroborated control conflict": 17,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 4
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "first": {
+          "baseline": {
+            "n": 223,
+            "scored": 223,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 223
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 223,
+            "scored": 213,
+            "flags": 17,
+            "marked": 27,
+            "tp": 17,
+            "recall": 0.6296296296296297,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.44228904623446297,
+              0.7846771293206315
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 196,
+              "corroborated control conflict": 17,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 223,
+            "scored": 219,
+            "flags": 27,
+            "marked": 27,
+            "tp": 27,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8754409628553641,
+              1.0
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 192,
+              "corroborated control conflict": 17,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 4
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "unseen": {
+          "baseline": {
+            "n": 141,
+            "scored": 141,
+            "flags": 0,
+            "marked": 17,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.18432366037156456
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 17,
+            "reasons": {
+              "checks agree": 141
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 141,
+            "scored": 141,
+            "flags": 17,
+            "marked": 17,
+            "tp": 17,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8156763396284354,
+              1.0
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 124,
+              "corroborated control conflict": 17
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "full": {
+            "n": 141,
+            "scored": 141,
+            "flags": 17,
+            "marked": 17,
+            "tp": 17,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8156763396284354,
+              1.0
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 124,
+              "corroborated control conflict": 17
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 110,
+            "flags": 17,
+            "marked": 27,
+            "tp": 17,
+            "recall": 0.6296296296296297,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.44228904623446297,
+              0.7846771293206315
+            ],
+            "undecided": 10,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 93,
+              "corroborated control conflict": 17,
+              "sources disagree or lack reliable coverage": 10
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 116,
+            "flags": 27,
+            "marked": 27,
+            "tp": 27,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8754409628553641,
+              1.0
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 89,
+              "corroborated control conflict": 17,
+              "approval cycle with adverse history": 10,
+              "approval cycle": 4
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 14
+        }
+      }
+    ],
+    "loss": [
+      {
+        "all": {
+          "baseline": {
+            "n": 256,
+            "scored": 256,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 256
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 256,
+            "scored": 233,
+            "flags": 9,
+            "marked": 19,
+            "tp": 9,
+            "recall": 0.47368421052631576,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.27329505487448535,
+              0.6829251748817489
+            ],
+            "undecided": 23,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 9,
+              "insufficient independent sources": 15,
+              "independent sources agree": 224,
+              "sources disagree or lack reliable coverage": 8
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 256,
+            "scored": 239,
+            "flags": 17,
+            "marked": 19,
+            "tp": 17,
+            "recall": 0.8947368421052632,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.686054495051583,
+              0.9706420586049034
+            ],
+            "undecided": 17,
+            "deferred_marks": 2,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 9,
+              "insufficient independent sources": 15,
+              "independent sources agree": 222,
+              "approval cycle with adverse history": 8,
+              "approval cycle": 2
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 12
+        },
+        "first": {
+          "baseline": {
+            "n": 256,
+            "scored": 256,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 256
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 256,
+            "scored": 233,
+            "flags": 9,
+            "marked": 19,
+            "tp": 9,
+            "recall": 0.47368421052631576,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.27329505487448535,
+              0.6829251748817489
+            ],
+            "undecided": 23,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 9,
+              "insufficient independent sources": 15,
+              "independent sources agree": 224,
+              "sources disagree or lack reliable coverage": 8
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 256,
+            "scored": 239,
+            "flags": 17,
+            "marked": 19,
+            "tp": 17,
+            "recall": 0.8947368421052632,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.686054495051583,
+              0.9706420586049034
+            ],
+            "undecided": 17,
+            "deferred_marks": 2,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 9,
+              "insufficient independent sources": 15,
+              "independent sources agree": 222,
+              "approval cycle with adverse history": 8,
+              "approval cycle": 2
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 12
+        },
+        "unseen": {
+          "baseline": {
+            "n": 153,
+            "scored": 153,
+            "flags": 0,
+            "marked": 9,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.2991527535509594
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 9,
+            "reasons": {
+              "checks agree": 153
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 153,
+            "scored": 143,
+            "flags": 9,
+            "marked": 9,
+            "tp": 9,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.7008472464490407,
+              1.0
+            ],
+            "undecided": 10,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 9,
+              "insufficient independent sources": 10,
+              "independent sources agree": 134
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "full": {
+            "n": 153,
+            "scored": 143,
+            "flags": 9,
+            "marked": 9,
+            "tp": 9,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.7008472464490407,
+              1.0
+            ],
+            "undecided": 10,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 9,
+              "insufficient independent sources": 10,
+              "independent sources agree": 134
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 19,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.16818436536845052
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 19,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 97,
+            "flags": 9,
+            "marked": 19,
+            "tp": 9,
+            "recall": 0.47368421052631576,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.27329505487448535,
+              0.6829251748817489
+            ],
+            "undecided": 23,
+            "deferred_marks": 10,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 9,
+              "insufficient independent sources": 15,
+              "independent sources agree": 88,
+              "sources disagree or lack reliable coverage": 8
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 103,
+            "flags": 17,
+            "marked": 19,
+            "tp": 17,
+            "recall": 0.8947368421052632,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.686054495051583,
+              0.9706420586049034
+            ],
+            "undecided": 17,
+            "deferred_marks": 2,
+            "supported_marks": 0,
+            "reasons": {
+              "corroborated control conflict": 9,
+              "insufficient independent sources": 15,
+              "independent sources agree": 86,
+              "approval cycle with adverse history": 8,
+              "approval cycle": 2
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 12
+        }
+      },
+      {
+        "all": {
+          "baseline": {
+            "n": 269,
+            "scored": 269,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 269
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 269,
+            "scored": 244,
+            "flags": 11,
+            "marked": 21,
+            "tp": 10,
+            "recall": 0.47619047619047616,
+            "precision": 0.9090909090909091,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.28343712296762946,
+              0.6763078209973326
+            ],
+            "undecided": 25,
+            "deferred_marks": 10,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 233,
+              "corroborated control conflict": 11,
+              "sources disagree or lack reliable coverage": 8,
+              "insufficient independent sources": 17
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 269,
+            "scored": 247,
+            "flags": 19,
+            "marked": 21,
+            "tp": 18,
+            "recall": 0.8571428571428571,
+            "precision": 0.9473684210526315,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.653635058507705,
+              0.9501907820178651
+            ],
+            "undecided": 22,
+            "deferred_marks": 2,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 228,
+              "corroborated control conflict": 11,
+              "approval cycle": 5,
+              "approval cycle with adverse history": 8,
+              "insufficient independent sources": 17
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "first": {
+          "baseline": {
+            "n": 269,
+            "scored": 269,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 269
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 269,
+            "scored": 244,
+            "flags": 11,
+            "marked": 21,
+            "tp": 10,
+            "recall": 0.47619047619047616,
+            "precision": 0.9090909090909091,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.28343712296762946,
+              0.6763078209973326
+            ],
+            "undecided": 25,
+            "deferred_marks": 10,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 233,
+              "corroborated control conflict": 11,
+              "sources disagree or lack reliable coverage": 8,
+              "insufficient independent sources": 17
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 269,
+            "scored": 247,
+            "flags": 19,
+            "marked": 21,
+            "tp": 18,
+            "recall": 0.8571428571428571,
+            "precision": 0.9473684210526315,
+            "background_per_100k": 403.2258064516129,
+            "recall95": [
+              0.653635058507705,
+              0.9501907820178651
+            ],
+            "undecided": 22,
+            "deferred_marks": 2,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 228,
+              "corroborated control conflict": 11,
+              "approval cycle": 5,
+              "approval cycle with adverse history": 8,
+              "insufficient independent sources": 17
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "unseen": {
+          "baseline": {
+            "n": 154,
+            "scored": 154,
+            "flags": 0,
+            "marked": 13,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.22810184305529163
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 13,
+            "reasons": {
+              "checks agree": 154
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 154,
+            "scored": 142,
+            "flags": 10,
+            "marked": 13,
+            "tp": 10,
+            "recall": 0.7692307692307693,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.49743126004873073,
+              0.9182062090753429
+            ],
+            "undecided": 12,
+            "deferred_marks": 2,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 132,
+              "corroborated control conflict": 10,
+              "insufficient independent sources": 12
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 154,
+            "scored": 142,
+            "flags": 10,
+            "marked": 13,
+            "tp": 10,
+            "recall": 0.7692307692307693,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.49743126004873073,
+              0.9182062090753429
+            ],
+            "undecided": 12,
+            "deferred_marks": 2,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 132,
+              "corroborated control conflict": 10,
+              "insufficient independent sources": 12
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 95,
+            "flags": 11,
+            "marked": 21,
+            "tp": 10,
+            "recall": 0.47619047619047616,
+            "precision": 0.9090909090909091,
+            "background_per_100k": 1010.10101010101,
+            "recall95": [
+              0.28343712296762946,
+              0.6763078209973326
+            ],
+            "undecided": 25,
+            "deferred_marks": 10,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 84,
+              "corroborated control conflict": 11,
+              "sources disagree or lack reliable coverage": 8,
+              "insufficient independent sources": 17
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 98,
+            "flags": 19,
+            "marked": 21,
+            "tp": 18,
+            "recall": 0.8571428571428571,
+            "precision": 0.9473684210526315,
+            "background_per_100k": 1010.10101010101,
+            "recall95": [
+              0.653635058507705,
+              0.9501907820178651
+            ],
+            "undecided": 22,
+            "deferred_marks": 2,
+            "supported_marks": 1,
+            "reasons": {
+              "independent sources agree": 79,
+              "corroborated control conflict": 11,
+              "approval cycle": 5,
+              "approval cycle with adverse history": 8,
+              "insufficient independent sources": 17
+            },
+            "false_reasons": {
+              "corroborated control conflict": 1
+            },
+            "passed": false
+          },
+          "cycles": 14
+        }
+      },
+      {
+        "all": {
+          "baseline": {
+            "n": 223,
+            "scored": 223,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 223
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 223,
+            "scored": 192,
+            "flags": 14,
+            "marked": 27,
+            "tp": 14,
+            "recall": 0.5185185185185185,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.3398532458621043,
+              0.6925704935029092
+            ],
+            "undecided": 31,
+            "deferred_marks": 13,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 178,
+              "corroborated control conflict": 14,
+              "sources disagree or lack reliable coverage": 9,
+              "missing": 1,
+              "insufficient independent sources": 21
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 223,
+            "scored": 198,
+            "flags": 23,
+            "marked": 27,
+            "tp": 23,
+            "recall": 0.8518518518518519,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6752093665317052,
+              0.9408416814035512
+            ],
+            "undecided": 25,
+            "deferred_marks": 4,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 175,
+              "corroborated control conflict": 14,
+              "approval cycle with adverse history": 9,
+              "missing": 1,
+              "insufficient independent sources": 21,
+              "approval cycle": 3
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "first": {
+          "baseline": {
+            "n": 223,
+            "scored": 223,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 223
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 223,
+            "scored": 192,
+            "flags": 14,
+            "marked": 27,
+            "tp": 14,
+            "recall": 0.5185185185185185,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.3398532458621043,
+              0.6925704935029092
+            ],
+            "undecided": 31,
+            "deferred_marks": 13,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 178,
+              "corroborated control conflict": 14,
+              "sources disagree or lack reliable coverage": 9,
+              "missing": 1,
+              "insufficient independent sources": 21
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 223,
+            "scored": 198,
+            "flags": 23,
+            "marked": 27,
+            "tp": 23,
+            "recall": 0.8518518518518519,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6752093665317052,
+              0.9408416814035512
+            ],
+            "undecided": 25,
+            "deferred_marks": 4,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 175,
+              "corroborated control conflict": 14,
+              "approval cycle with adverse history": 9,
+              "missing": 1,
+              "insufficient independent sources": 21,
+              "approval cycle": 3
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 14
+        },
+        "unseen": {
+          "baseline": {
+            "n": 141,
+            "scored": 141,
+            "flags": 0,
+            "marked": 17,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.18432366037156456
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 17,
+            "reasons": {
+              "checks agree": 141
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 141,
+            "scored": 125,
+            "flags": 14,
+            "marked": 17,
+            "tp": 14,
+            "recall": 0.8235294117647058,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.5897007098262422,
+              0.9380898628745101
+            ],
+            "undecided": 16,
+            "deferred_marks": 3,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 111,
+              "corroborated control conflict": 14,
+              "missing": 1,
+              "insufficient independent sources": 15
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "full": {
+            "n": 141,
+            "scored": 125,
+            "flags": 14,
+            "marked": 17,
+            "tp": 14,
+            "recall": 0.8235294117647058,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.5897007098262422,
+              0.9380898628745101
+            ],
+            "undecided": 16,
+            "deferred_marks": 3,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 111,
+              "corroborated control conflict": 14,
+              "missing": 1,
+              "insufficient independent sources": 15
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "cycles": 0
+        },
+        "focal": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "checks agree": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "maps": {
+            "n": 120,
+            "scored": 89,
+            "flags": 14,
+            "marked": 27,
+            "tp": 14,
+            "recall": 0.5185185185185185,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.3398532458621043,
+              0.6925704935029092
+            ],
+            "undecided": 31,
+            "deferred_marks": 13,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 75,
+              "corroborated control conflict": 14,
+              "sources disagree or lack reliable coverage": 9,
+              "missing": 1,
+              "insufficient independent sources": 21
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 95,
+            "flags": 23,
+            "marked": 27,
+            "tp": 23,
+            "recall": 0.8518518518518519,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6752093665317052,
+              0.9408416814035512
+            ],
+            "undecided": 25,
+            "deferred_marks": 4,
+            "supported_marks": 0,
+            "reasons": {
+              "independent sources agree": 72,
+              "corroborated control conflict": 14,
+              "approval cycle with adverse history": 9,
+              "missing": 1,
+              "insufficient independent sources": 21,
+              "approval cycle": 3
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "cycles": 14
+        }
+      }
+    ]
+  }
+}

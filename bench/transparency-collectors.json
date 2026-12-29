@@ -1,0 +1,186 @@
+{
+  "FC-Provenance": {
+    "source": "Provenance",
+    "service": "delta.demo",
+    "domain": "FC-Provenance",
+    "public_key": "+arkNf5eq/PDCAktZqY6E7SDnCEEVyDUAJUs1cfipQg="
+  },
+  "FC-Enrollment": {
+    "source": "Enrollment",
+    "service": "delta.demo",
+    "domain": "FC-Enrollment",
+    "public_key": "39huxgv5i74mIz76IhdeyYglEJOzc4Y6KTmpmrgMRX8="
+  },
+  "FC-Relationships": {
+    "source": "Relationships",
+    "service": "delta.demo",
+    "domain": "FC-Relationships",
+    "public_key": "mxTGtn0KrIl3j0iFFV4ggewodPD66GSsaAZCEnhrKeI="
+  },
+  "FC-Authorization": {
+    "source": "Authorization",
+    "service": "delta.demo",
+    "domain": "FC-Authorization",
+    "public_key": "2Ev9Oawdj+q/u+3eAhoDxiGL/07Wgq/gm+34RIYT3wQ="
+  },
+  "FC-Continuity": {
+    "source": "Continuity",
+    "domain": "FC-Continuity",
+    "service": "delta.demo",
+    "public_key": "wTyj25mJLSPrxdlikYfBmbuHROKjIb5IcNe04gY+J+M="
+  },
+  "FC-Confirmation": {
+    "source": "Confirmation",
+    "domain": "FC-Confirmation",
+    "service": "delta.demo",
+    "public_key": "QO23ku0J/IhYTe58C+Mn4gOqy9lS5XuVVd9F4zSwWBY="
+  },
+  "FC-Permission": {
+    "source": "Permission",
+    "domain": "FC-Permission",
+    "service": "delta.demo",
+    "public_key": "QAr0jAXOe1eIyB912mXIqEscRc9Dc15h/96DwwiZZQI="
+  },
+  "FC-Audit": {
+    "source": "Audit",
+    "domain": "FC-Audit",
+    "service": "delta.demo",
+    "public_key": "iyo+P7DF/a3DrUVwYr3nhTe22fUuwJIODXYkx1tRWj0="
+  },
+  "FC-Mandates": {
+    "source": "Mandates",
+    "domain": "FC-Mandates",
+    "service": "delta.demo",
+    "public_key": "UZ3sSf1JFXQfnKl5qAH6NHWS8wEJz+CaQeh0q5PvGLI="
+  },
+  "FC-Payee": {
+    "source": "Payee",
+    "domain": "FC-Payee",
+    "service": "delta.demo",
+    "public_key": "jVL2XKQ3vlLOk8vp6ON/akYIaVyEOnO8FO9YH0L2TL4="
+  },
+  "FC-Demand": {
+    "source": "Demand",
+    "domain": "FC-Demand",
+    "service": "delta.demo",
+    "public_key": "0haweIKMLSdudpsBwC3RWlbWdZ/XFnX3oUfikXQBBfM="
+  },
+  "FC-Standing": {
+    "source": "Standing",
+    "domain": "FC-Standing",
+    "service": "delta.demo",
+    "public_key": "CHy8fC82TcOqBsmSJnTIuDtgTodllXRa/1bOAXAnarQ="
+  },
+  "FC-Callback": {
+    "source": "Callback",
+    "domain": "FC-Callback",
+    "service": "delta.demo",
+    "public_key": "rej2JhG6FkMmj0DaJM8a51yOPBahMJTFDxuIN7KhzIA="
+  },
+  "FC-Communication": {
+    "source": "Communication",
+    "domain": "FC-Communication",
+    "service": "delta.demo",
+    "public_key": "vjXic90NEIvkGxCuIDqmmp+1PElcw2dVWQA7JSJuk84="
+  },
+  "FC-Organization": {
+    "source": "Organization",
+    "domain": "FC-Organization",
+    "service": "delta.demo",
+    "public_key": "+cqoz5LPFgyTuCetp58o7z8UFYZG98mdnHMPZU5sXdA="
+  },
+  "FC-AuditA": {
+    "source": "Assurance",
+    "domain": "FC-AuditA",
+    "service": "delta.demo",
+    "public_key": "VFLljJr8rim1ILUEssCb/IwHlzIfkfRWoxUGdz+uZnI="
+  },
+  "FC-AuditB": {
+    "source": "Assurance",
+    "domain": "FC-AuditB",
+    "service": "delta.demo",
+    "public_key": "LuMA2PdIVxCTsluc2tCCipk6/Bb9kIb0BnMuQqQ4CPU="
+  },
+  "FC-AuditC": {
+    "source": "Assurance",
+    "domain": "FC-AuditC",
+    "service": "delta.demo",
+    "public_key": "T71Ub4bvFVzTsOG7Czzh3keZs65wtmbMJngqodfCcYo="
+  },
+  "registry-A": {
+    "domain": "registry-A",
+    "source": "Lineage",
+    "roots": [
+      "origin-0"
+    ],
+    "service": "delta.demo",
+    "public_key": "/EX7LAYVgvamepSGm/DWKHxap0D+8jcdG+pIG3EMjRg="
+  },
+  "registry-B": {
+    "domain": "registry-B",
+    "source": "Lineage",
+    "roots": [
+      "origin-1"
+    ],
+    "service": "delta.demo",
+    "public_key": "ZyYa4aT23llD1i8LO9YQiVoPoZqOwVQPRl+WrcKPtIs="
+  },
+  "registry-C": {
+    "domain": "registry-C",
+    "source": "Lineage",
+    "roots": [
+      "origin-2"
+    ],
+    "service": "delta.demo",
+    "public_key": "Y81IjcjkUUeGTqLbDdvX25mlJBJIF8Z3r3izA4bZNb4="
+  },
+  "registry-D": {
+    "domain": "registry-D",
+    "source": "Lineage",
+    "roots": [
+      "origin-3"
+    ],
+    "service": "delta.demo",
+    "public_key": "8haITJQd3HmkFOI39c2m+2t6Y20uD2DXWtKjLsXgWlY="
+  },
+  "registry-E": {
+    "domain": "registry-E",
+    "source": "Lineage",
+    "roots": [
+      "origin-4"
+    ],
+    "service": "delta.demo",
+    "public_key": "Tu+s/RRBd6qT9jrKWnoKMinxbtgWq7RTTwN084esyuw="
+  },
+  "archive": {
+    "domain": "archive",
+    "source": "EvidenceLog",
+    "service": "delta.demo",
+    "public_key": "F4m8RWzr5kmGPNzZYslAx9Aes5lueKKTXRUTt/PPBf0=",
+    "log_head": "ccb85e9590c4d1d65d70c7313a7e99f4e95a4891195ab1474983e1c1a33b10eb"
+  },
+  "monitor-A": {
+    "domain": "monitor-A",
+    "source": "LogWitness",
+    "service": "delta.demo",
+    "public_key": "lmmmZn0iQZS8VvKd78pCtyVbvVBe0kcTW89zxfWKSgI="
+  },
+  "monitor-B": {
+    "domain": "monitor-B",
+    "source": "LogWitness",
+    "service": "delta.demo",
+    "public_key": "pyE8msyKNLPXwjBfEvxpu3GX3Qp1oCIJnNJFaFvkD/U="
+  },
+  "monitor-C": {
+    "domain": "monitor-C",
+    "source": "LogWitness",
+    "service": "delta.demo",
+    "public_key": "Ss8TimSavTk1sD6sPm5c36+PIQdNz/O5AMUIv0q5dvg="
+  },
+  "monitor-D": {
+    "domain": "monitor-D",
+    "source": "LogWitness",
+    "service": "delta.demo",
+    "public_key": "53Ix10mQzuAIPQm89g5pDjoJi7Xdp8bhkIB2/SpvPvM="
+  }
+}

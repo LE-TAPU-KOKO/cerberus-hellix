@@ -1,0 +1,2980 @@
+{
+  "payments": {
+    "primary": {
+      "all": {
+        "contact": {
+          "n": 2400,
+          "scored": 2400,
+          "flags": 0,
+          "marked": 181,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.02078320031854301
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 181,
+          "reasons": {
+            "device and grant only": 2400
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "confirmation": {
+          "n": 2400,
+          "scored": 2391,
+          "flags": 77,
+          "marked": 181,
+          "tp": 69,
+          "recall": 0.3812154696132597,
+          "precision": 0.8961038961038961,
+          "background_per_100k": 360.5227579990987,
+          "recall95": [
+            0.31362244378078047,
+            0.45374594082528225
+          ],
+          "undecided": 9,
+          "deferred_marks": 1,
+          "supported_marks": 111,
+          "reasons": {
+            "confirmed terms match": 2314,
+            "confirmed terms differ": 60,
+            "explicitly declined": 17,
+            "confirmation missing": 9
+          },
+          "false_reasons": {
+            "confirmed terms differ": 4,
+            "explicitly declined": 4
+          },
+          "passed": false
+        },
+        "policy": {
+          "n": 2400,
+          "scored": 2378,
+          "flags": 136,
+          "marked": 181,
+          "tp": 122,
+          "recall": 0.6740331491712708,
+          "precision": 0.8970588235294118,
+          "background_per_100k": 630.9148264984227,
+          "recall95": [
+            0.6027448410425224,
+            0.7380875256974323
+          ],
+          "undecided": 22,
+          "deferred_marks": 3,
+          "supported_marks": 56,
+          "reasons": {
+            "within individual scope": 2242,
+            "outside action scope": 35,
+            "confirmed terms differ": 60,
+            "explicitly declined": 17,
+            "confirmation missing": 9,
+            "policy denies action": 24,
+            "permission missing": 13
+          },
+          "false_reasons": {
+            "confirmed terms differ": 4,
+            "policy denies action": 6,
+            "explicitly declined": 4
+          },
+          "passed": false
+        },
+        "continuous": {
+          "n": 2400,
+          "scored": 2328,
+          "flags": 241,
+          "marked": 181,
+          "tp": 166,
+          "recall": 0.9171270718232044,
+          "precision": 0.6887966804979253,
+          "background_per_100k": 3379.90085624155,
+          "recall95": [
+            0.8677788133840972,
+            0.9491368592783337
+          ],
+          "undecided": 72,
+          "deferred_marks": 2,
+          "supported_marks": 13,
+          "reasons": {
+            "all checks agree": 2087,
+            "session invalidated": 72,
+            "outside action scope": 35,
+            "confirmed terms differ": 60,
+            "session limit exceeded": 17,
+            "explicitly declined": 17,
+            "approval reused": 16,
+            "signal sequence gap": 41,
+            "confirmation missing": 9,
+            "policy denies action": 24,
+            "missing": 5,
+            "action history gap": 5,
+            "permission missing": 12
+          },
+          "false_reasons": {
+            "session invalidated": 45,
+            "confirmed terms differ": 4,
+            "session limit exceeded": 16,
+            "policy denies action": 6,
+            "explicitly declined": 4
+          },
+          "passed": false
+        }
+      },
+      "first": {
+        "contact": {
+          "n": 600,
+          "scored": 600,
+          "flags": 0,
+          "marked": 51,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.07004901388726806
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 51,
+          "reasons": {
+            "device and grant only": 600
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "confirmation": {
+          "n": 600,
+          "scored": 598,
+          "flags": 24,
+          "marked": 51,
+          "tp": 22,
+          "recall": 0.43137254901960786,
+          "precision": 0.9166666666666666,
+          "background_per_100k": 364.29872495446267,
+          "recall95": [
+            0.30501028092334304,
+            0.5673493876494192
+          ],
+          "undecided": 2,
+          "deferred_marks": 0,
+          "supported_marks": 29,
+          "reasons": {
+            "confirmed terms match": 574,
+            "confirmed terms differ": 20,
+            "explicitly declined": 4,
+            "confirmation missing": 2
+          },
+          "false_reasons": {
+            "explicitly declined": 1,
+            "confirmed terms differ": 1
+          },
+          "passed": false
+        },
+        "policy": {
+          "n": 600,
+          "scored": 597,
+          "flags": 39,
+          "marked": 51,
+          "tp": 36,
+          "recall": 0.7058823529411765,
+          "precision": 0.9230769230769231,
+          "background_per_100k": 546.448087431694,
+          "recall95": [
+            0.5700066466848335,
+            0.8129143475968796
+          ],
+          "undecided": 3,
+          "deferred_marks": 0,
+          "supported_marks": 15,
+          "reasons": {
+            "within individual scope": 558,
+            "confirmed terms differ": 20,
+            "outside action scope": 7,
+            "explicitly declined": 4,
+            "permission missing": 1,
+            "policy denies action": 8,
+            "confirmation missing": 2
+          },
+          "false_reasons": {
+            "explicitly declined": 1,
+            "policy denies action": 1,
+            "confirmed terms differ": 1
+          },
+          "passed": false
+        },
+        "continuous": {
+          "n": 600,
+          "scored": 591,
+          "flags": 48,
+          "marked": 51,
+          "tp": 45,
+          "recall": 0.8823529411764706,
+          "precision": 0.9375,
+          "background_per_100k": 546.448087431694,
+          "recall95": [
+            0.766188977022052,
+            0.9449500123582724
+          ],
+          "undecided": 9,
+          "deferred_marks": 0,
+          "supported_marks": 6,
+          "reasons": {
+            "all checks agree": 543,
+            "session invalidated": 9,
+            "confirmed terms differ": 20,
+            "outside action scope": 7,
+            "missing": 5,
+            "explicitly declined": 4,
+            "permission missing": 1,
+            "policy denies action": 8,
+            "confirmation missing": 2,
+            "signal sequence gap": 1
+          },
+          "false_reasons": {
+            "explicitly declined": 1,
+            "policy denies action": 1,
+            "confirmed terms differ": 1
+          },
+          "passed": true
+        }
+      },
+      "receipts": {
+        "matched": 2301,
+        "changed": 99
+      },
+      "change_truth": 99,
+      "change_hits": 99
+    },
+    "replicates": [
+      {
+        "all": {
+          "contact": {
+            "n": 2400,
+            "scored": 2400,
+            "flags": 0,
+            "marked": 186,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.020235817650083015
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 186,
+            "reasons": {
+              "device and grant only": 2400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 2400,
+            "scored": 2383,
+            "flags": 82,
+            "marked": 186,
+            "tp": 74,
+            "recall": 0.3978494623655914,
+            "precision": 0.9024390243902439,
+            "background_per_100k": 361.3369467028004,
+            "recall95": [
+              0.33025974632382876,
+              0.4695733777122097
+            ],
+            "undecided": 17,
+            "deferred_marks": 0,
+            "supported_marks": 112,
+            "reasons": {
+              "confirmed terms match": 2301,
+              "explicitly declined": 27,
+              "confirmed terms differ": 55,
+              "confirmation missing": 17
+            },
+            "false_reasons": {
+              "explicitly declined": 3,
+              "confirmed terms differ": 5
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 2400,
+            "scored": 2372,
+            "flags": 129,
+            "marked": 186,
+            "tp": 120,
+            "recall": 0.6451612903225806,
+            "precision": 0.9302325581395349,
+            "background_per_100k": 406.5040650406504,
+            "recall95": [
+              0.5740976414684602,
+              0.710350024375064
+            ],
+            "undecided": 28,
+            "deferred_marks": 1,
+            "supported_marks": 65,
+            "reasons": {
+              "within individual scope": 2243,
+              "explicitly declined": 27,
+              "confirmed terms differ": 55,
+              "policy denies action": 16,
+              "outside action scope": 31,
+              "confirmation missing": 17,
+              "permission missing": 11
+            },
+            "false_reasons": {
+              "explicitly declined": 3,
+              "confirmed terms differ": 5,
+              "policy denies action": 1
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 2400,
+            "scored": 2327,
+            "flags": 252,
+            "marked": 186,
+            "tp": 175,
+            "recall": 0.9408602150537635,
+            "precision": 0.6944444444444444,
+            "background_per_100k": 3477.8681120144533,
+            "recall95": [
+              0.8972179585123471,
+              0.9666601377531711
+            ],
+            "undecided": 73,
+            "deferred_marks": 2,
+            "supported_marks": 9,
+            "reasons": {
+              "all checks agree": 2075,
+              "explicitly declined": 27,
+              "session invalidated": 88,
+              "confirmed terms differ": 55,
+              "policy denies action": 16,
+              "outside action scope": 31,
+              "approval reused": 15,
+              "confirmation missing": 17,
+              "permission missing": 10,
+              "session limit exceeded": 20,
+              "signal sequence gap": 34,
+              "action history gap": 11,
+              "missing": 1
+            },
+            "false_reasons": {
+              "explicitly declined": 3,
+              "session invalidated": 50,
+              "confirmed terms differ": 5,
+              "session limit exceeded": 18,
+              "policy denies action": 1
+            },
+            "passed": false
+          }
+        },
+        "first": {
+          "contact": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 36,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.09642183044857636
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 36,
+            "reasons": {
+              "device and grant only": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 600,
+            "scored": 596,
+            "flags": 17,
+            "marked": 36,
+            "tp": 16,
+            "recall": 0.4444444444444444,
+            "precision": 0.9411764705882353,
+            "background_per_100k": 177.3049645390071,
+            "recall95": [
+              0.29541029876543146,
+              0.6041921268399659
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 20,
+            "reasons": {
+              "confirmed terms match": 579,
+              "confirmed terms differ": 13,
+              "explicitly declined": 4,
+              "confirmation missing": 4
+            },
+            "false_reasons": {
+              "confirmed terms differ": 1
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 600,
+            "scored": 595,
+            "flags": 28,
+            "marked": 36,
+            "tp": 26,
+            "recall": 0.7222222222222222,
+            "precision": 0.9285714285714286,
+            "background_per_100k": 354.6099290780142,
+            "recall95": [
+              0.5600719978365485,
+              0.841518299741862
+            ],
+            "undecided": 5,
+            "deferred_marks": 1,
+            "supported_marks": 9,
+            "reasons": {
+              "within individual scope": 567,
+              "confirmed terms differ": 13,
+              "explicitly declined": 4,
+              "confirmation missing": 4,
+              "outside action scope": 8,
+              "policy denies action": 3,
+              "permission missing": 1
+            },
+            "false_reasons": {
+              "confirmed terms differ": 1,
+              "policy denies action": 1
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 600,
+            "scored": 593,
+            "flags": 35,
+            "marked": 36,
+            "tp": 33,
+            "recall": 0.9166666666666666,
+            "precision": 0.9428571428571428,
+            "background_per_100k": 354.6099290780142,
+            "recall95": [
+              0.7817298972308114,
+              0.9712519107287082
+            ],
+            "undecided": 7,
+            "deferred_marks": 0,
+            "supported_marks": 3,
+            "reasons": {
+              "all checks agree": 558,
+              "confirmed terms differ": 13,
+              "explicitly declined": 4,
+              "confirmation missing": 4,
+              "session invalidated": 7,
+              "outside action scope": 8,
+              "signal sequence gap": 2,
+              "policy denies action": 3,
+              "missing": 1
+            },
+            "false_reasons": {
+              "confirmed terms differ": 1,
+              "policy denies action": 1
+            },
+            "passed": true
+          }
+        },
+        "receipts": {
+          "matched": 2298,
+          "changed": 102
+        },
+        "change_truth": 102,
+        "change_hits": 102
+      },
+      {
+        "all": {
+          "contact": {
+            "n": 2400,
+            "scored": 2400,
+            "flags": 0,
+            "marked": 169,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.022226130746301816
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 169,
+            "reasons": {
+              "device and grant only": 2400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 2400,
+            "scored": 2387,
+            "flags": 71,
+            "marked": 169,
+            "tp": 65,
+            "recall": 0.38461538461538464,
+            "precision": 0.9154929577464789,
+            "background_per_100k": 268.9376961004034,
+            "recall95": [
+              0.31460446298894207,
+              0.45975541333712755
+            ],
+            "undecided": 13,
+            "deferred_marks": 0,
+            "supported_marks": 104,
+            "reasons": {
+              "confirmed terms match": 2316,
+              "explicitly declined": 25,
+              "confirmed terms differ": 46,
+              "confirmation missing": 13
+            },
+            "false_reasons": {
+              "explicitly declined": 5,
+              "confirmed terms differ": 1
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 2400,
+            "scored": 2376,
+            "flags": 114,
+            "marked": 169,
+            "tp": 102,
+            "recall": 0.6035502958579881,
+            "precision": 0.8947368421052632,
+            "background_per_100k": 537.8753922008068,
+            "recall95": [
+              0.5282864107826111,
+              0.6742111361042495
+            ],
+            "undecided": 24,
+            "deferred_marks": 0,
+            "supported_marks": 67,
+            "reasons": {
+              "within individual scope": 2262,
+              "explicitly declined": 25,
+              "permission missing": 11,
+              "confirmed terms differ": 46,
+              "outside action scope": 23,
+              "policy denies action": 20,
+              "confirmation missing": 13
+            },
+            "false_reasons": {
+              "policy denies action": 6,
+              "explicitly declined": 5,
+              "confirmed terms differ": 1
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 2400,
+            "scored": 2316,
+            "flags": 235,
+            "marked": 169,
+            "tp": 153,
+            "recall": 0.9053254437869822,
+            "precision": 0.6510638297872341,
+            "background_per_100k": 3675.4818467055134,
+            "recall95": [
+              0.8517499472157147,
+              0.940883307741425
+            ],
+            "undecided": 84,
+            "deferred_marks": 1,
+            "supported_marks": 15,
+            "reasons": {
+              "all checks agree": 2081,
+              "explicitly declined": 25,
+              "permission missing": 11,
+              "session invalidated": 96,
+              "approval reused": 11,
+              "confirmed terms differ": 46,
+              "outside action scope": 23,
+              "action history gap": 8,
+              "policy denies action": 20,
+              "signal sequence gap": 48,
+              "missing": 5,
+              "confirmation missing": 12,
+              "session limit exceeded": 14
+            },
+            "false_reasons": {
+              "session invalidated": 61,
+              "policy denies action": 6,
+              "explicitly declined": 5,
+              "session limit exceeded": 9,
+              "confirmed terms differ": 1
+            },
+            "passed": false
+          }
+        },
+        "first": {
+          "contact": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 46,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.07707617732978074
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 46,
+            "reasons": {
+              "device and grant only": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 600,
+            "scored": 596,
+            "flags": 22,
+            "marked": 46,
+            "tp": 20,
+            "recall": 0.43478260869565216,
+            "precision": 0.9090909090909091,
+            "background_per_100k": 361.01083032490976,
+            "recall95": [
+              0.30209045959190584,
+              0.5775281722337178
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 26,
+            "reasons": {
+              "confirmed terms match": 574,
+              "confirmed terms differ": 15,
+              "explicitly declined": 7,
+              "confirmation missing": 4
+            },
+            "false_reasons": {
+              "explicitly declined": 2
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 600,
+            "scored": 593,
+            "flags": 33,
+            "marked": 46,
+            "tp": 30,
+            "recall": 0.6521739130434783,
+            "precision": 0.9090909090909091,
+            "background_per_100k": 541.5162454873646,
+            "recall95": [
+              0.5076979217727255,
+              0.7731919373008194
+            ],
+            "undecided": 7,
+            "deferred_marks": 0,
+            "supported_marks": 16,
+            "reasons": {
+              "within individual scope": 560,
+              "confirmed terms differ": 15,
+              "outside action scope": 6,
+              "permission missing": 3,
+              "policy denies action": 5,
+              "explicitly declined": 7,
+              "confirmation missing": 4
+            },
+            "false_reasons": {
+              "explicitly declined": 2,
+              "policy denies action": 1
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 600,
+            "scored": 586,
+            "flags": 46,
+            "marked": 46,
+            "tp": 43,
+            "recall": 0.9347826086956522,
+            "precision": 0.9347826086956522,
+            "background_per_100k": 541.5162454873646,
+            "recall95": [
+              0.8249699089621864,
+              0.9775725455336565
+            ],
+            "undecided": 14,
+            "deferred_marks": 0,
+            "supported_marks": 3,
+            "reasons": {
+              "all checks agree": 540,
+              "session invalidated": 13,
+              "confirmed terms differ": 15,
+              "outside action scope": 6,
+              "permission missing": 3,
+              "missing": 5,
+              "policy denies action": 5,
+              "explicitly declined": 7,
+              "signal sequence gap": 2,
+              "confirmation missing": 4
+            },
+            "false_reasons": {
+              "explicitly declined": 2,
+              "policy denies action": 1
+            },
+            "passed": true
+          }
+        },
+        "receipts": {
+          "matched": 2293,
+          "changed": 107
+        },
+        "change_truth": 107,
+        "change_hits": 107
+      }
+    ]
+  },
+  "exports": {
+    "primary": {
+      "all": {
+        "contact": {
+          "n": 2400,
+          "scored": 2400,
+          "flags": 0,
+          "marked": 201,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.018754003093121707
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 201,
+          "reasons": {
+            "device and grant only": 2400
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "confirmation": {
+          "n": 2400,
+          "scored": 2366,
+          "flags": 77,
+          "marked": 201,
+          "tp": 67,
+          "recall": 0.3333333333333333,
+          "precision": 0.8701298701298701,
+          "background_per_100k": 454.7521600727603,
+          "recall95": [
+            0.27182676368087455,
+            0.40109123735016605
+          ],
+          "undecided": 34,
+          "deferred_marks": 2,
+          "supported_marks": 132,
+          "reasons": {
+            "confirmed terms match": 2289,
+            "confirmed terms differ": 54,
+            "confirmation missing": 34,
+            "explicitly declined": 23
+          },
+          "false_reasons": {
+            "explicitly declined": 4,
+            "confirmed terms differ": 6
+          },
+          "passed": false
+        },
+        "policy": {
+          "n": 2400,
+          "scored": 2332,
+          "flags": 132,
+          "marked": 201,
+          "tp": 117,
+          "recall": 0.582089552238806,
+          "precision": 0.8863636363636364,
+          "background_per_100k": 682.1282401091405,
+          "recall95": [
+            0.5129890102038506,
+            0.6481110788405622
+          ],
+          "undecided": 68,
+          "deferred_marks": 5,
+          "supported_marks": 79,
+          "reasons": {
+            "within individual scope": 2200,
+            "confirmed terms differ": 54,
+            "permission missing": 34,
+            "confirmation missing": 34,
+            "policy denies action": 18,
+            "explicitly declined": 23,
+            "outside action scope": 37
+          },
+          "false_reasons": {
+            "policy denies action": 5,
+            "explicitly declined": 4,
+            "confirmed terms differ": 6
+          },
+          "passed": false
+        },
+        "continuous": {
+          "n": 2400,
+          "scored": 2152,
+          "flags": 279,
+          "marked": 201,
+          "tp": 175,
+          "recall": 0.8706467661691543,
+          "precision": 0.6272401433691757,
+          "background_per_100k": 4729.422464756708,
+          "recall95": [
+            0.8172154227072923,
+            0.9101758884326323
+          ],
+          "undecided": 248,
+          "deferred_marks": 6,
+          "supported_marks": 20,
+          "reasons": {
+            "all checks agree": 1873,
+            "confirmed terms differ": 54,
+            "action history gap": 22,
+            "signal sequence gap": 151,
+            "permission missing": 30,
+            "session invalidated": 107,
+            "confirmation missing": 31,
+            "approval reused": 15,
+            "missing": 14,
+            "policy denies action": 18,
+            "session limit exceeded": 25,
+            "explicitly declined": 23,
+            "outside action scope": 37
+          },
+          "false_reasons": {
+            "session invalidated": 68,
+            "policy denies action": 5,
+            "explicitly declined": 4,
+            "session limit exceeded": 21,
+            "confirmed terms differ": 6
+          },
+          "passed": false
+        }
+      },
+      "first": {
+        "contact": {
+          "n": 600,
+          "scored": 600,
+          "flags": 0,
+          "marked": 58,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.06211999689529378
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 58,
+          "reasons": {
+            "device and grant only": 600
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "confirmation": {
+          "n": 600,
+          "scored": 595,
+          "flags": 26,
+          "marked": 58,
+          "tp": 22,
+          "recall": 0.3793103448275862,
+          "precision": 0.8461538461538461,
+          "background_per_100k": 738.0073800738007,
+          "recall95": [
+            0.2656408890260369,
+            0.5079742826383443
+          ],
+          "undecided": 5,
+          "deferred_marks": 0,
+          "supported_marks": 36,
+          "reasons": {
+            "confirmed terms match": 569,
+            "confirmation missing": 5,
+            "confirmed terms differ": 17,
+            "explicitly declined": 9
+          },
+          "false_reasons": {
+            "confirmed terms differ": 2,
+            "explicitly declined": 2
+          },
+          "passed": false
+        },
+        "policy": {
+          "n": 600,
+          "scored": 585,
+          "flags": 45,
+          "marked": 58,
+          "tp": 41,
+          "recall": 0.7068965517241379,
+          "precision": 0.9111111111111111,
+          "background_per_100k": 738.0073800738007,
+          "recall95": [
+            0.5798685554332222,
+            0.8082197217135528
+          ],
+          "undecided": 15,
+          "deferred_marks": 1,
+          "supported_marks": 16,
+          "reasons": {
+            "within individual scope": 540,
+            "confirmation missing": 5,
+            "confirmed terms differ": 17,
+            "permission missing": 10,
+            "outside action scope": 15,
+            "explicitly declined": 9,
+            "policy denies action": 4
+          },
+          "false_reasons": {
+            "confirmed terms differ": 2,
+            "explicitly declined": 2
+          },
+          "passed": false
+        },
+        "continuous": {
+          "n": 600,
+          "scored": 565,
+          "flags": 56,
+          "marked": 58,
+          "tp": 52,
+          "recall": 0.896551724137931,
+          "precision": 0.9285714285714286,
+          "background_per_100k": 738.0073800738007,
+          "recall95": [
+            0.7921166146899103,
+            0.9517192498414084
+          ],
+          "undecided": 35,
+          "deferred_marks": 1,
+          "supported_marks": 5,
+          "reasons": {
+            "all checks agree": 509,
+            "confirmation missing": 5,
+            "signal sequence gap": 8,
+            "confirmed terms differ": 17,
+            "missing": 13,
+            "permission missing": 9,
+            "session invalidated": 11,
+            "outside action scope": 15,
+            "explicitly declined": 9,
+            "policy denies action": 4
+          },
+          "false_reasons": {
+            "confirmed terms differ": 2,
+            "explicitly declined": 2
+          },
+          "passed": true
+        }
+      },
+      "receipts": {
+        "matched": 2307,
+        "changed": 93
+      },
+      "change_truth": 93,
+      "change_hits": 93
+    },
+    "replicates": [
+      {
+        "all": {
+          "contact": {
+            "n": 2400,
+            "scored": 2400,
+            "flags": 0,
+            "marked": 196,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.019223224794036875
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 196,
+            "reasons": {
+              "device and grant only": 2400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 2400,
+            "scored": 2359,
+            "flags": 75,
+            "marked": 196,
+            "tp": 69,
+            "recall": 0.3520408163265306,
+            "precision": 0.92,
+            "background_per_100k": 272.2323049001815,
+            "recall95": [
+              0.2886048858754402,
+              0.4211652520738156
+            ],
+            "undecided": 41,
+            "deferred_marks": 8,
+            "supported_marks": 119,
+            "reasons": {
+              "confirmed terms match": 2284,
+              "confirmed terms differ": 57,
+              "confirmation missing": 41,
+              "explicitly declined": 18
+            },
+            "false_reasons": {
+              "confirmed terms differ": 4,
+              "explicitly declined": 2
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 2400,
+            "scored": 2314,
+            "flags": 125,
+            "marked": 196,
+            "tp": 114,
+            "recall": 0.5816326530612245,
+            "precision": 0.912,
+            "background_per_100k": 499.09255898366604,
+            "recall95": [
+              0.5116516622148125,
+              0.6484751582269773
+            ],
+            "undecided": 86,
+            "deferred_marks": 9,
+            "supported_marks": 73,
+            "reasons": {
+              "within individual scope": 2189,
+              "outside action scope": 34,
+              "confirmed terms differ": 57,
+              "confirmation missing": 41,
+              "permission missing": 45,
+              "policy denies action": 16,
+              "explicitly declined": 18
+            },
+            "false_reasons": {
+              "policy denies action": 5,
+              "confirmed terms differ": 4,
+              "explicitly declined": 2
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 2400,
+            "scored": 2167,
+            "flags": 227,
+            "marked": 196,
+            "tp": 162,
+            "recall": 0.826530612244898,
+            "precision": 0.7136563876651982,
+            "background_per_100k": 2949.1833030852995,
+            "recall95": [
+              0.7673803653436142,
+              0.8731269164235453
+            ],
+            "undecided": 233,
+            "deferred_marks": 10,
+            "supported_marks": 24,
+            "reasons": {
+              "all checks agree": 1940,
+              "approval reused": 17,
+              "outside action scope": 34,
+              "confirmed terms differ": 56,
+              "confirmation missing": 41,
+              "permission missing": 43,
+              "policy denies action": 16,
+              "session limit exceeded": 18,
+              "signal sequence gap": 120,
+              "action history gap": 23,
+              "session invalidated": 68,
+              "explicitly declined": 18,
+              "missing": 6
+            },
+            "false_reasons": {
+              "session limit exceeded": 13,
+              "session invalidated": 42,
+              "policy denies action": 5,
+              "explicitly declined": 2,
+              "confirmed terms differ": 3
+            },
+            "passed": false
+          }
+        },
+        "first": {
+          "contact": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 38,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.09181293258384
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 38,
+            "reasons": {
+              "device and grant only": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 600,
+            "scored": 588,
+            "flags": 16,
+            "marked": 38,
+            "tp": 16,
+            "recall": 0.42105263157894735,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.27852274811819533,
+              0.5780792938687268
+            ],
+            "undecided": 12,
+            "deferred_marks": 1,
+            "supported_marks": 21,
+            "reasons": {
+              "confirmed terms match": 572,
+              "explicitly declined": 4,
+              "confirmed terms differ": 12,
+              "confirmation missing": 12
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "policy": {
+            "n": 600,
+            "scored": 570,
+            "flags": 25,
+            "marked": 38,
+            "tp": 25,
+            "recall": 0.6578947368421053,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.49891811629074534,
+              0.7878777997354104
+            ],
+            "undecided": 30,
+            "deferred_marks": 2,
+            "supported_marks": 11,
+            "reasons": {
+              "within individual scope": 545,
+              "policy denies action": 2,
+              "explicitly declined": 4,
+              "confirmed terms differ": 12,
+              "confirmation missing": 12,
+              "permission missing": 18,
+              "outside action scope": 7
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "continuous": {
+            "n": 600,
+            "scored": 559,
+            "flags": 33,
+            "marked": 38,
+            "tp": 33,
+            "recall": 0.868421052631579,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.7267282994850112,
+              0.9424621712426856
+            ],
+            "undecided": 41,
+            "deferred_marks": 1,
+            "supported_marks": 4,
+            "reasons": {
+              "all checks agree": 526,
+              "signal sequence gap": 6,
+              "policy denies action": 2,
+              "session invalidated": 8,
+              "explicitly declined": 4,
+              "confirmed terms differ": 12,
+              "confirmation missing": 12,
+              "permission missing": 17,
+              "missing": 6,
+              "outside action scope": 7
+            },
+            "false_reasons": {},
+            "passed": true
+          }
+        },
+        "receipts": {
+          "matched": 2299,
+          "changed": 101
+        },
+        "change_truth": 101,
+        "change_hits": 101
+      },
+      {
+        "all": {
+          "contact": {
+            "n": 2400,
+            "scored": 2400,
+            "flags": 0,
+            "marked": 204,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.01848330651804066
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 204,
+            "reasons": {
+              "device and grant only": 2400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 2400,
+            "scored": 2362,
+            "flags": 78,
+            "marked": 204,
+            "tp": 72,
+            "recall": 0.35294117647058826,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 273.224043715847,
+            "recall95": [
+              0.29063247385083346,
+              0.4206861457132961
+            ],
+            "undecided": 38,
+            "deferred_marks": 4,
+            "supported_marks": 128,
+            "reasons": {
+              "confirmed terms match": 2284,
+              "confirmation missing": 38,
+              "confirmed terms differ": 55,
+              "explicitly declined": 23
+            },
+            "false_reasons": {
+              "explicitly declined": 5,
+              "confirmed terms differ": 1
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 2400,
+            "scored": 2329,
+            "flags": 133,
+            "marked": 204,
+            "tp": 123,
+            "recall": 0.6029411764705882,
+            "precision": 0.924812030075188,
+            "background_per_100k": 455.3734061930783,
+            "recall95": [
+              0.5344908957977034,
+              0.6675860705074058
+            ],
+            "undecided": 71,
+            "deferred_marks": 6,
+            "supported_marks": 75,
+            "reasons": {
+              "within individual scope": 2196,
+              "confirmation missing": 38,
+              "permission missing": 33,
+              "confirmed terms differ": 55,
+              "policy denies action": 19,
+              "explicitly declined": 23,
+              "outside action scope": 36
+            },
+            "false_reasons": {
+              "policy denies action": 4,
+              "explicitly declined": 5,
+              "confirmed terms differ": 1
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 2400,
+            "scored": 2217,
+            "flags": 272,
+            "marked": 204,
+            "tp": 176,
+            "recall": 0.8627450980392157,
+            "precision": 0.6470588235294118,
+            "background_per_100k": 4371.584699453552,
+            "recall95": [
+              0.8087786246353907,
+              0.9033021137730894
+            ],
+            "undecided": 183,
+            "deferred_marks": 5,
+            "supported_marks": 23,
+            "reasons": {
+              "all checks agree": 1945,
+              "session invalidated": 103,
+              "signal sequence gap": 92,
+              "action history gap": 20,
+              "confirmation missing": 37,
+              "permission missing": 31,
+              "confirmed terms differ": 55,
+              "policy denies action": 19,
+              "explicitly declined": 23,
+              "outside action scope": 36,
+              "session limit exceeded": 27,
+              "approval reused": 9,
+              "missing": 3
+            },
+            "false_reasons": {
+              "policy denies action": 4,
+              "session limit exceeded": 23,
+              "session invalidated": 63,
+              "explicitly declined": 5,
+              "confirmed terms differ": 1
+            },
+            "passed": false
+          }
+        },
+        "first": {
+          "contact": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 55,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.06528714378942788
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 55,
+            "reasons": {
+              "device and grant only": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 600,
+            "scored": 591,
+            "flags": 22,
+            "marked": 55,
+            "tp": 20,
+            "recall": 0.36363636363636365,
+            "precision": 0.9090909090909091,
+            "background_per_100k": 366.9724770642202,
+            "recall95": [
+              0.24930349342940836,
+              0.49577481851316285
+            ],
+            "undecided": 9,
+            "deferred_marks": 1,
+            "supported_marks": 34,
+            "reasons": {
+              "confirmed terms match": 569,
+              "confirmed terms differ": 14,
+              "explicitly declined": 8,
+              "confirmation missing": 9
+            },
+            "false_reasons": {
+              "explicitly declined": 2
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 600,
+            "scored": 582,
+            "flags": 35,
+            "marked": 55,
+            "tp": 32,
+            "recall": 0.5818181818181818,
+            "precision": 0.9142857142857143,
+            "background_per_100k": 550.4587155963303,
+            "recall95": [
+              0.45032868331164655,
+              0.7026243295228106
+            ],
+            "undecided": 18,
+            "deferred_marks": 1,
+            "supported_marks": 22,
+            "reasons": {
+              "within individual scope": 547,
+              "permission missing": 9,
+              "confirmed terms differ": 14,
+              "explicitly declined": 8,
+              "confirmation missing": 9,
+              "outside action scope": 9,
+              "policy denies action": 4
+            },
+            "false_reasons": {
+              "explicitly declined": 2,
+              "policy denies action": 1
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 600,
+            "scored": 568,
+            "flags": 48,
+            "marked": 55,
+            "tp": 45,
+            "recall": 0.8181818181818182,
+            "precision": 0.9375,
+            "background_per_100k": 550.4587155963303,
+            "recall95": [
+              0.6966928866143075,
+              0.8981243855196929
+            ],
+            "undecided": 32,
+            "deferred_marks": 1,
+            "supported_marks": 9,
+            "reasons": {
+              "all checks agree": 520,
+              "permission missing": 9,
+              "confirmed terms differ": 14,
+              "explicitly declined": 8,
+              "confirmation missing": 9,
+              "session invalidated": 13,
+              "outside action scope": 9,
+              "signal sequence gap": 11,
+              "policy denies action": 4,
+              "missing": 3
+            },
+            "false_reasons": {
+              "explicitly declined": 2,
+              "policy denies action": 1
+            },
+            "passed": true
+          }
+        },
+        "receipts": {
+          "matched": 2308,
+          "changed": 92
+        },
+        "change_truth": 92,
+        "change_hits": 92
+      }
+    ]
+  },
+  "degraded": {
+    "primary": {
+      "all": {
+        "contact": {
+          "n": 2400,
+          "scored": 2400,
+          "flags": 0,
+          "marked": 203,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.018572666233484945
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 203,
+          "reasons": {
+            "device and grant only": 2400
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "confirmation": {
+          "n": 2400,
+          "scored": 2091,
+          "flags": 77,
+          "marked": 203,
+          "tp": 68,
+          "recall": 0.33497536945812806,
+          "precision": 0.8831168831168831,
+          "background_per_100k": 409.64952207555757,
+          "recall95": [
+            0.2736449082220437,
+            0.4024357254609292
+          ],
+          "undecided": 309,
+          "deferred_marks": 24,
+          "supported_marks": 111,
+          "reasons": {
+            "confirmed terms match": 2014,
+            "confirmation missing": 309,
+            "confirmed terms differ": 58,
+            "explicitly declined": 19
+          },
+          "false_reasons": {
+            "explicitly declined": 5,
+            "confirmed terms differ": 4
+          },
+          "passed": false
+        },
+        "policy": {
+          "n": 2400,
+          "scored": 1799,
+          "flags": 124,
+          "marked": 203,
+          "tp": 111,
+          "recall": 0.5467980295566502,
+          "precision": 0.8951612903225806,
+          "background_per_100k": 591.7159763313609,
+          "recall95": [
+            0.4780816337893514,
+            0.6137760969572683
+          ],
+          "undecided": 601,
+          "deferred_marks": 38,
+          "supported_marks": 54,
+          "reasons": {
+            "permission missing": 292,
+            "confirmation missing": 309,
+            "within individual scope": 1675,
+            "confirmed terms differ": 58,
+            "explicitly declined": 19,
+            "outside action scope": 29,
+            "policy denies action": 18
+          },
+          "false_reasons": {
+            "explicitly declined": 5,
+            "policy denies action": 4,
+            "confirmed terms differ": 4
+          },
+          "passed": false
+        },
+        "continuous": {
+          "n": 2400,
+          "scored": 934,
+          "flags": 207,
+          "marked": 203,
+          "tp": 151,
+          "recall": 0.7438423645320197,
+          "precision": 0.7294685990338164,
+          "background_per_100k": 2548.930359581247,
+          "recall95": [
+            0.6796531676322165,
+            0.7989739557317489
+          ],
+          "undecided": 1466,
+          "deferred_marks": 47,
+          "supported_marks": 5,
+          "reasons": {
+            "permission missing": 284,
+            "confirmation missing": 306,
+            "all checks agree": 727,
+            "action history gap": 122,
+            "missing": 82,
+            "signal sequence gap": 672,
+            "confirmed terms differ": 58,
+            "explicitly declined": 18,
+            "outside action scope": 29,
+            "session invalidated": 59,
+            "approval reused": 11,
+            "policy denies action": 18,
+            "session limit exceeded": 14
+          },
+          "false_reasons": {
+            "explicitly declined": 4,
+            "session invalidated": 34,
+            "policy denies action": 4,
+            "session limit exceeded": 10,
+            "confirmed terms differ": 4
+          },
+          "passed": false
+        }
+      },
+      "first": {
+        "contact": {
+          "n": 600,
+          "scored": 600,
+          "flags": 0,
+          "marked": 46,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.07707617732978074
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 46,
+          "reasons": {
+            "device and grant only": 600
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "confirmation": {
+          "n": 600,
+          "scored": 517,
+          "flags": 19,
+          "marked": 46,
+          "tp": 16,
+          "recall": 0.34782608695652173,
+          "precision": 0.8421052631578947,
+          "background_per_100k": 541.5162454873646,
+          "recall95": [
+            0.2268080626991806,
+            0.49230207822727434
+          ],
+          "undecided": 83,
+          "deferred_marks": 5,
+          "supported_marks": 25,
+          "reasons": {
+            "confirmed terms match": 498,
+            "confirmed terms differ": 12,
+            "confirmation missing": 83,
+            "explicitly declined": 7
+          },
+          "false_reasons": {
+            "explicitly declined": 3
+          },
+          "passed": false
+        },
+        "policy": {
+          "n": 600,
+          "scored": 457,
+          "flags": 32,
+          "marked": 46,
+          "tp": 28,
+          "recall": 0.6086956521739131,
+          "precision": 0.875,
+          "background_per_100k": 722.0216606498195,
+          "recall95": [
+            0.46456583717644917,
+            0.7360697764475115
+          ],
+          "undecided": 143,
+          "deferred_marks": 8,
+          "supported_marks": 10,
+          "reasons": {
+            "permission missing": 60,
+            "within individual scope": 425,
+            "confirmed terms differ": 12,
+            "confirmation missing": 83,
+            "explicitly declined": 7,
+            "outside action scope": 9,
+            "policy denies action": 4
+          },
+          "false_reasons": {
+            "explicitly declined": 3,
+            "policy denies action": 1
+          },
+          "passed": false
+        },
+        "continuous": {
+          "n": 600,
+          "scored": 314,
+          "flags": 39,
+          "marked": 46,
+          "tp": 35,
+          "recall": 0.7608695652173914,
+          "precision": 0.8974358974358975,
+          "background_per_100k": 722.0216606498195,
+          "recall95": [
+            0.6206458383088198,
+            0.860879634388686
+          ],
+          "undecided": 286,
+          "deferred_marks": 11,
+          "supported_marks": 0,
+          "reasons": {
+            "permission missing": 60,
+            "all checks agree": 275,
+            "missing": 73,
+            "confirmed terms differ": 12,
+            "confirmation missing": 82,
+            "signal sequence gap": 71,
+            "explicitly declined": 7,
+            "session invalidated": 7,
+            "outside action scope": 9,
+            "policy denies action": 4
+          },
+          "false_reasons": {
+            "explicitly declined": 3,
+            "policy denies action": 1
+          },
+          "passed": false
+        }
+      },
+      "receipts": {
+        "matched": 2299,
+        "changed": 101
+      },
+      "change_truth": 101,
+      "change_hits": 101
+    },
+    "replicates": [
+      {
+        "all": {
+          "contact": {
+            "n": 2400,
+            "scored": 2400,
+            "flags": 0,
+            "marked": 218,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.017316860318353274
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 218,
+            "reasons": {
+              "device and grant only": 2400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 2400,
+            "scored": 2093,
+            "flags": 78,
+            "marked": 218,
+            "tp": 72,
+            "recall": 0.3302752293577982,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 274.9770852428964,
+            "recall95": [
+              0.2712545418093038,
+              0.3951741171978436
+            ],
+            "undecided": 307,
+            "deferred_marks": 33,
+            "supported_marks": 113,
+            "reasons": {
+              "confirmed terms match": 2015,
+              "confirmed terms differ": 63,
+              "confirmation missing": 307,
+              "explicitly declined": 15
+            },
+            "false_reasons": {
+              "explicitly declined": 4,
+              "confirmed terms differ": 2
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 2400,
+            "scored": 1811,
+            "flags": 123,
+            "marked": 218,
+            "tp": 116,
+            "recall": 0.5321100917431193,
+            "precision": 0.943089430894309,
+            "background_per_100k": 320.80659945004584,
+            "recall95": [
+              0.4658907411048904,
+              0.597217350434298
+            ],
+            "undecided": 589,
+            "deferred_marks": 55,
+            "supported_marks": 47,
+            "reasons": {
+              "within individual scope": 1688,
+              "confirmed terms differ": 63,
+              "confirmation missing": 307,
+              "permission missing": 282,
+              "policy denies action": 16,
+              "outside action scope": 29,
+              "explicitly declined": 15
+            },
+            "false_reasons": {
+              "policy denies action": 1,
+              "explicitly declined": 4,
+              "confirmed terms differ": 2
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 2400,
+            "scored": 973,
+            "flags": 211,
+            "marked": 218,
+            "tp": 154,
+            "recall": 0.7064220183486238,
+            "precision": 0.7298578199052133,
+            "background_per_100k": 2612.282309807516,
+            "recall95": [
+              0.6428131099710409,
+              0.7628817642094553
+            ],
+            "undecided": 1427,
+            "deferred_marks": 58,
+            "supported_marks": 6,
+            "reasons": {
+              "all checks agree": 762,
+              "missing": 74,
+              "confirmed terms differ": 63,
+              "confirmation missing": 301,
+              "permission missing": 268,
+              "action history gap": 128,
+              "policy denies action": 16,
+              "signal sequence gap": 656,
+              "outside action scope": 29,
+              "explicitly declined": 15,
+              "session invalidated": 74,
+              "session limit exceeded": 6,
+              "approval reused": 8
+            },
+            "false_reasons": {
+              "policy denies action": 1,
+              "session invalidated": 45,
+              "explicitly declined": 4,
+              "session limit exceeded": 5,
+              "confirmed terms differ": 2
+            },
+            "passed": false
+          }
+        },
+        "first": {
+          "contact": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 50,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.07135003417431873
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 50,
+            "reasons": {
+              "device and grant only": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 600,
+            "scored": 526,
+            "flags": 17,
+            "marked": 50,
+            "tp": 16,
+            "recall": 0.32,
+            "precision": 0.9411764705882353,
+            "background_per_100k": 181.8181818181818,
+            "recall95": [
+              0.20758044093999395,
+              0.45810557136276076
+            ],
+            "undecided": 74,
+            "deferred_marks": 8,
+            "supported_marks": 26,
+            "reasons": {
+              "confirmed terms match": 509,
+              "explicitly declined": 5,
+              "confirmation missing": 74,
+              "confirmed terms differ": 12
+            },
+            "false_reasons": {
+              "confirmed terms differ": 1
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 600,
+            "scored": 456,
+            "flags": 31,
+            "marked": 50,
+            "tp": 29,
+            "recall": 0.58,
+            "precision": 0.9354838709677419,
+            "background_per_100k": 363.6363636363636,
+            "recall95": [
+              0.4423319668777783,
+              0.7062520276543307
+            ],
+            "undecided": 144,
+            "deferred_marks": 11,
+            "supported_marks": 10,
+            "reasons": {
+              "within individual scope": 425,
+              "permission missing": 70,
+              "explicitly declined": 5,
+              "confirmation missing": 74,
+              "outside action scope": 9,
+              "policy denies action": 5,
+              "confirmed terms differ": 12
+            },
+            "false_reasons": {
+              "policy denies action": 1,
+              "confirmed terms differ": 1
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 600,
+            "scored": 330,
+            "flags": 40,
+            "marked": 50,
+            "tp": 38,
+            "recall": 0.76,
+            "precision": 0.95,
+            "background_per_100k": 363.6363636363636,
+            "recall95": [
+              0.6258705062480763,
+              0.8570274759812779
+            ],
+            "undecided": 270,
+            "deferred_marks": 10,
+            "supported_marks": 2,
+            "reasons": {
+              "all checks agree": 290,
+              "missing": 66,
+              "permission missing": 68,
+              "signal sequence gap": 63,
+              "explicitly declined": 5,
+              "confirmation missing": 73,
+              "outside action scope": 9,
+              "policy denies action": 5,
+              "session invalidated": 9,
+              "confirmed terms differ": 12
+            },
+            "false_reasons": {
+              "policy denies action": 1,
+              "confirmed terms differ": 1
+            },
+            "passed": false
+          }
+        },
+        "receipts": {
+          "matched": 2296,
+          "changed": 104
+        },
+        "change_truth": 104,
+        "change_hits": 104
+      },
+      {
+        "all": {
+          "contact": {
+            "n": 2400,
+            "scored": 2400,
+            "flags": 0,
+            "marked": 187,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.020129783024246284
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 187,
+            "reasons": {
+              "device and grant only": 2400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 2400,
+            "scored": 2095,
+            "flags": 74,
+            "marked": 187,
+            "tp": 69,
+            "recall": 0.3689839572192513,
+            "precision": 0.9324324324324325,
+            "background_per_100k": 225.93764121102575,
+            "recall95": [
+              0.3031094622030823,
+              0.4401331012631641
+            ],
+            "undecided": 305,
+            "deferred_marks": 21,
+            "supported_marks": 97,
+            "reasons": {
+              "confirmed terms match": 2021,
+              "confirmed terms differ": 54,
+              "confirmation missing": 305,
+              "explicitly declined": 20
+            },
+            "false_reasons": {
+              "confirmed terms differ": 5
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 2400,
+            "scored": 1789,
+            "flags": 107,
+            "marked": 187,
+            "tp": 101,
+            "recall": 0.5401069518716578,
+            "precision": 0.9439252336448598,
+            "background_per_100k": 271.1251694532309,
+            "recall95": [
+              0.46858385659911334,
+              0.6100153586663215
+            ],
+            "undecided": 611,
+            "deferred_marks": 35,
+            "supported_marks": 51,
+            "reasons": {
+              "within individual scope": 1682,
+              "confirmed terms differ": 54,
+              "confirmation missing": 305,
+              "permission missing": 306,
+              "policy denies action": 14,
+              "explicitly declined": 20,
+              "outside action scope": 19
+            },
+            "false_reasons": {
+              "confirmed terms differ": 5,
+              "policy denies action": 1
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 2400,
+            "scored": 920,
+            "flags": 181,
+            "marked": 187,
+            "tp": 136,
+            "recall": 0.7272727272727273,
+            "precision": 0.7513812154696132,
+            "background_per_100k": 2033.4387708992317,
+            "recall95": [
+              0.6593446834485545,
+              0.7860508697222425
+            ],
+            "undecided": 1480,
+            "deferred_marks": 45,
+            "supported_marks": 6,
+            "reasons": {
+              "signal sequence gap": 672,
+              "confirmed terms differ": 54,
+              "missing": 95,
+              "confirmation missing": 293,
+              "all checks agree": 739,
+              "permission missing": 295,
+              "policy denies action": 14,
+              "action history gap": 125,
+              "explicitly declined": 20,
+              "session invalidated": 66,
+              "approval reused": 7,
+              "outside action scope": 19,
+              "session limit exceeded": 1
+            },
+            "false_reasons": {
+              "confirmed terms differ": 5,
+              "session invalidated": 38,
+              "session limit exceeded": 1,
+              "policy denies action": 1
+            },
+            "passed": false
+          }
+        },
+        "first": {
+          "contact": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 36,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.09642183044857636
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 36,
+            "reasons": {
+              "device and grant only": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 600,
+            "scored": 528,
+            "flags": 20,
+            "marked": 36,
+            "tp": 18,
+            "recall": 0.5,
+            "precision": 0.9,
+            "background_per_100k": 354.6099290780142,
+            "recall95": [
+              0.3447406762473052,
+              0.6552593237526948
+            ],
+            "undecided": 72,
+            "deferred_marks": 0,
+            "supported_marks": 18,
+            "reasons": {
+              "confirmed terms match": 508,
+              "confirmed terms differ": 16,
+              "confirmation missing": 72,
+              "explicitly declined": 4
+            },
+            "false_reasons": {
+              "confirmed terms differ": 2
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 600,
+            "scored": 458,
+            "flags": 28,
+            "marked": 36,
+            "tp": 25,
+            "recall": 0.6944444444444444,
+            "precision": 0.8928571428571429,
+            "background_per_100k": 531.9148936170212,
+            "recall95": [
+              0.5314342132091627,
+              0.8199572971719464
+            ],
+            "undecided": 142,
+            "deferred_marks": 0,
+            "supported_marks": 11,
+            "reasons": {
+              "within individual scope": 430,
+              "confirmed terms differ": 16,
+              "permission missing": 70,
+              "policy denies action": 5,
+              "confirmation missing": 72,
+              "explicitly declined": 4,
+              "outside action scope": 3
+            },
+            "false_reasons": {
+              "confirmed terms differ": 2,
+              "policy denies action": 1
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 600,
+            "scored": 310,
+            "flags": 33,
+            "marked": 36,
+            "tp": 30,
+            "recall": 0.8333333333333334,
+            "precision": 0.9090909090909091,
+            "background_per_100k": 531.9148936170212,
+            "recall95": [
+              0.6810888526532567,
+              0.921296593714359
+            ],
+            "undecided": 290,
+            "deferred_marks": 2,
+            "supported_marks": 4,
+            "reasons": {
+              "signal sequence gap": 60,
+              "confirmed terms differ": 16,
+              "missing": 88,
+              "all checks agree": 277,
+              "permission missing": 70,
+              "policy denies action": 5,
+              "confirmation missing": 72,
+              "explicitly declined": 4,
+              "session invalidated": 5,
+              "outside action scope": 3
+            },
+            "false_reasons": {
+              "confirmed terms differ": 2,
+              "policy denies action": 1
+            },
+            "passed": true
+          }
+        },
+        "receipts": {
+          "matched": 2297,
+          "changed": 103
+        },
+        "change_truth": 103,
+        "change_hits": 103
+      }
+    ]
+  },
+  "confirmed": {
+    "primary": {
+      "all": {
+        "contact": {
+          "n": 2400,
+          "scored": 2400,
+          "flags": 0,
+          "marked": 173,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.021723395400177332
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 173,
+          "reasons": {
+            "device and grant only": 2400
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "confirmation": {
+          "n": 2400,
+          "scored": 2385,
+          "flags": 18,
+          "marked": 173,
+          "tp": 9,
+          "recall": 0.05202312138728324,
+          "precision": 0.5,
+          "background_per_100k": 404.1311180960934,
+          "recall95": [
+            0.027607516565911733,
+            0.09590188393713732
+          ],
+          "undecided": 15,
+          "deferred_marks": 4,
+          "supported_marks": 160,
+          "reasons": {
+            "confirmed terms match": 2367,
+            "confirmation missing": 15,
+            "explicitly declined": 5,
+            "confirmed terms differ": 13
+          },
+          "false_reasons": {
+            "confirmed terms differ": 5,
+            "explicitly declined": 4
+          },
+          "passed": false
+        },
+        "policy": {
+          "n": 2400,
+          "scored": 2372,
+          "flags": 40,
+          "marked": 173,
+          "tp": 22,
+          "recall": 0.12716763005780346,
+          "precision": 0.55,
+          "background_per_100k": 808.2622361921868,
+          "recall95": [
+            0.08549928232801371,
+            0.1850343477680723
+          ],
+          "undecided": 28,
+          "deferred_marks": 6,
+          "supported_marks": 145,
+          "reasons": {
+            "within individual scope": 2332,
+            "confirmation missing": 15,
+            "explicitly declined": 5,
+            "confirmed terms differ": 13,
+            "policy denies action": 12,
+            "permission missing": 13,
+            "outside action scope": 10
+          },
+          "false_reasons": {
+            "policy denies action": 9,
+            "confirmed terms differ": 5,
+            "explicitly declined": 4
+          },
+          "passed": false
+        },
+        "continuous": {
+          "n": 2400,
+          "scored": 2288,
+          "flags": 66,
+          "marked": 173,
+          "tp": 29,
+          "recall": 0.1676300578034682,
+          "precision": 0.4393939393939394,
+          "background_per_100k": 1661.427929950606,
+          "recall95": [
+            0.11932367763160703,
+            0.23037684532226807
+          ],
+          "undecided": 112,
+          "deferred_marks": 12,
+          "supported_marks": 132,
+          "reasons": {
+            "all checks agree": 2222,
+            "confirmation missing": 15,
+            "signal sequence gap": 68,
+            "explicitly declined": 5,
+            "confirmed terms differ": 13,
+            "action history gap": 14,
+            "approval reused": 2,
+            "policy denies action": 12,
+            "permission missing": 13,
+            "outside action scope": 10,
+            "session limit exceeded": 13,
+            "session invalidated": 11,
+            "missing": 2
+          },
+          "false_reasons": {
+            "session limit exceeded": 13,
+            "policy denies action": 9,
+            "session invalidated": 6,
+            "confirmed terms differ": 5,
+            "explicitly declined": 4
+          },
+          "passed": false
+        }
+      },
+      "first": {
+        "contact": {
+          "n": 600,
+          "scored": 600,
+          "flags": 0,
+          "marked": 41,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.08567044886890744
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 41,
+          "reasons": {
+            "device and grant only": 600
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "confirmation": {
+          "n": 600,
+          "scored": 594,
+          "flags": 3,
+          "marked": 41,
+          "tp": 2,
+          "recall": 0.04878048780487805,
+          "precision": 0.6666666666666666,
+          "background_per_100k": 178.89087656529517,
+          "recall95": [
+            0.013480662282573566,
+            0.16139266962351362
+          ],
+          "undecided": 6,
+          "deferred_marks": 1,
+          "supported_marks": 38,
+          "reasons": {
+            "confirmed terms match": 591,
+            "confirmation missing": 6,
+            "confirmed terms differ": 3
+          },
+          "false_reasons": {
+            "confirmed terms differ": 1
+          },
+          "passed": false
+        },
+        "policy": {
+          "n": 600,
+          "scored": 587,
+          "flags": 7,
+          "marked": 41,
+          "tp": 4,
+          "recall": 0.0975609756097561,
+          "precision": 0.5714285714285714,
+          "background_per_100k": 536.6726296958855,
+          "recall95": [
+            0.038596459752961415,
+            0.22547975519030553
+          ],
+          "undecided": 13,
+          "deferred_marks": 2,
+          "supported_marks": 35,
+          "reasons": {
+            "within individual scope": 580,
+            "confirmation missing": 6,
+            "outside action scope": 2,
+            "permission missing": 7,
+            "policy denies action": 2,
+            "confirmed terms differ": 3
+          },
+          "false_reasons": {
+            "policy denies action": 2,
+            "confirmed terms differ": 1
+          },
+          "passed": false
+        },
+        "continuous": {
+          "n": 600,
+          "scored": 578,
+          "flags": 8,
+          "marked": 41,
+          "tp": 5,
+          "recall": 0.12195121951219512,
+          "precision": 0.625,
+          "background_per_100k": 536.6726296958855,
+          "recall95": [
+            0.05323257997340822,
+            0.2554450764884486
+          ],
+          "undecided": 22,
+          "deferred_marks": 3,
+          "supported_marks": 33,
+          "reasons": {
+            "all checks agree": 570,
+            "confirmation missing": 6,
+            "signal sequence gap": 7,
+            "outside action scope": 2,
+            "missing": 2,
+            "permission missing": 7,
+            "session invalidated": 1,
+            "policy denies action": 2,
+            "confirmed terms differ": 3
+          },
+          "false_reasons": {
+            "policy denies action": 2,
+            "confirmed terms differ": 1
+          },
+          "passed": false
+        }
+      },
+      "receipts": {
+        "matched": 2311,
+        "changed": 89
+      },
+      "change_truth": 89,
+      "change_hits": 89
+    },
+    "replicates": [
+      {
+        "all": {
+          "contact": {
+            "n": 2400,
+            "scored": 2400,
+            "flags": 0,
+            "marked": 206,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.018307142149125814
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 206,
+            "reasons": {
+              "device and grant only": 2400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 2400,
+            "scored": 2388,
+            "flags": 25,
+            "marked": 206,
+            "tp": 18,
+            "recall": 0.08737864077669903,
+            "precision": 0.72,
+            "background_per_100k": 319.05195989061076,
+            "recall95": [
+              0.055984653053097355,
+              0.13388046425443365
+            ],
+            "undecided": 12,
+            "deferred_marks": 1,
+            "supported_marks": 187,
+            "reasons": {
+              "confirmed terms match": 2363,
+              "confirmed terms differ": 22,
+              "confirmation missing": 12,
+              "explicitly declined": 3
+            },
+            "false_reasons": {
+              "confirmed terms differ": 6,
+              "explicitly declined": 1
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 2400,
+            "scored": 2377,
+            "flags": 41,
+            "marked": 206,
+            "tp": 33,
+            "recall": 0.16019417475728157,
+            "precision": 0.8048780487804879,
+            "background_per_100k": 364.63081130355516,
+            "recall95": [
+              0.11639909348879443,
+              0.21643100311740757
+            ],
+            "undecided": 23,
+            "deferred_marks": 1,
+            "supported_marks": 172,
+            "reasons": {
+              "within individual scope": 2336,
+              "confirmed terms differ": 22,
+              "policy denies action": 8,
+              "confirmation missing": 12,
+              "permission missing": 11,
+              "outside action scope": 8,
+              "explicitly declined": 3
+            },
+            "false_reasons": {
+              "confirmed terms differ": 6,
+              "explicitly declined": 1,
+              "policy denies action": 1
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 2400,
+            "scored": 2318,
+            "flags": 61,
+            "marked": 206,
+            "tp": 38,
+            "recall": 0.18446601941747573,
+            "precision": 0.6229508196721312,
+            "background_per_100k": 1048.313582497721,
+            "recall95": [
+              0.1374461082418906,
+              0.2430389814638684
+            ],
+            "undecided": 82,
+            "deferred_marks": 3,
+            "supported_marks": 165,
+            "reasons": {
+              "all checks agree": 2257,
+              "confirmed terms differ": 22,
+              "signal sequence gap": 45,
+              "policy denies action": 8,
+              "action history gap": 12,
+              "confirmation missing": 11,
+              "session invalidated": 13,
+              "session limit exceeded": 7,
+              "permission missing": 11,
+              "outside action scope": 8,
+              "missing": 3,
+              "explicitly declined": 3
+            },
+            "false_reasons": {
+              "confirmed terms differ": 6,
+              "session invalidated": 9,
+              "session limit exceeded": 6,
+              "explicitly declined": 1,
+              "policy denies action": 1
+            },
+            "passed": false
+          }
+        },
+        "first": {
+          "contact": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 51,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.07004901388726806
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 51,
+            "reasons": {
+              "device and grant only": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 600,
+            "scored": 598,
+            "flags": 4,
+            "marked": 51,
+            "tp": 3,
+            "recall": 0.058823529411764705,
+            "precision": 0.75,
+            "background_per_100k": 182.14936247723134,
+            "recall95": [
+              0.02020627286405209,
+              0.15924873938941975
+            ],
+            "undecided": 2,
+            "deferred_marks": 0,
+            "supported_marks": 48,
+            "reasons": {
+              "confirmed terms match": 594,
+              "confirmation missing": 2,
+              "confirmed terms differ": 4
+            },
+            "false_reasons": {
+              "confirmed terms differ": 1
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 600,
+            "scored": 595,
+            "flags": 8,
+            "marked": 51,
+            "tp": 7,
+            "recall": 0.13725490196078433,
+            "precision": 0.875,
+            "background_per_100k": 182.14936247723134,
+            "recall95": [
+              0.06811015331542726,
+              0.25721952342631627
+            ],
+            "undecided": 5,
+            "deferred_marks": 0,
+            "supported_marks": 44,
+            "reasons": {
+              "within individual scope": 587,
+              "confirmation missing": 2,
+              "policy denies action": 2,
+              "confirmed terms differ": 4,
+              "outside action scope": 2,
+              "permission missing": 3
+            },
+            "false_reasons": {
+              "confirmed terms differ": 1
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 600,
+            "scored": 589,
+            "flags": 10,
+            "marked": 51,
+            "tp": 9,
+            "recall": 0.17647058823529413,
+            "precision": 0.9,
+            "background_per_100k": 182.14936247723134,
+            "recall95": [
+              0.095722957258099,
+              0.30254405172778037
+            ],
+            "undecided": 11,
+            "deferred_marks": 1,
+            "supported_marks": 41,
+            "reasons": {
+              "all checks agree": 579,
+              "signal sequence gap": 3,
+              "session invalidated": 2,
+              "confirmation missing": 2,
+              "policy denies action": 2,
+              "confirmed terms differ": 4,
+              "missing": 3,
+              "outside action scope": 2,
+              "permission missing": 3
+            },
+            "false_reasons": {
+              "confirmed terms differ": 1
+            },
+            "passed": false
+          }
+        },
+        "receipts": {
+          "matched": 2304,
+          "changed": 96
+        },
+        "change_truth": 96,
+        "change_hits": 96
+      },
+      {
+        "all": {
+          "contact": {
+            "n": 2400,
+            "scored": 2400,
+            "flags": 0,
+            "marked": 211,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.01788108075903363
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 211,
+            "reasons": {
+              "device and grant only": 2400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 2400,
+            "scored": 2384,
+            "flags": 25,
+            "marked": 211,
+            "tp": 17,
+            "recall": 0.08056872037914692,
+            "precision": 0.68,
+            "background_per_100k": 365.4636820465966,
+            "recall95": [
+              0.05090905342429939,
+              0.12522815650152505
+            ],
+            "undecided": 16,
+            "deferred_marks": 1,
+            "supported_marks": 193,
+            "reasons": {
+              "confirmed terms match": 2359,
+              "explicitly declined": 8,
+              "confirmed terms differ": 17,
+              "confirmation missing": 16
+            },
+            "false_reasons": {
+              "explicitly declined": 4,
+              "confirmed terms differ": 4
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 2400,
+            "scored": 2369,
+            "flags": 38,
+            "marked": 211,
+            "tp": 28,
+            "recall": 0.13270142180094788,
+            "precision": 0.7368421052631579,
+            "background_per_100k": 456.82960255824577,
+            "recall95": [
+              0.09343136455112344,
+              0.18510687012968324
+            ],
+            "undecided": 31,
+            "deferred_marks": 4,
+            "supported_marks": 179,
+            "reasons": {
+              "within individual scope": 2331,
+              "permission missing": 15,
+              "policy denies action": 6,
+              "explicitly declined": 8,
+              "confirmed terms differ": 17,
+              "confirmation missing": 16,
+              "outside action scope": 7
+            },
+            "false_reasons": {
+              "policy denies action": 2,
+              "explicitly declined": 4,
+              "confirmed terms differ": 4
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 2400,
+            "scored": 2317,
+            "flags": 55,
+            "marked": 211,
+            "tp": 36,
+            "recall": 0.17061611374407584,
+            "precision": 0.6545454545454545,
+            "background_per_100k": 867.976244860667,
+            "recall95": [
+              0.12586028305045566,
+              0.22715142417942907
+            ],
+            "undecided": 83,
+            "deferred_marks": 5,
+            "supported_marks": 170,
+            "reasons": {
+              "all checks agree": 2262,
+              "action history gap": 7,
+              "permission missing": 15,
+              "session limit exceeded": 2,
+              "policy denies action": 6,
+              "explicitly declined": 8,
+              "confirmed terms differ": 17,
+              "signal sequence gap": 43,
+              "confirmation missing": 16,
+              "session invalidated": 14,
+              "outside action scope": 7,
+              "missing": 2,
+              "approval reused": 1
+            },
+            "false_reasons": {
+              "policy denies action": 2,
+              "explicitly declined": 4,
+              "session invalidated": 8,
+              "session limit exceeded": 1,
+              "confirmed terms differ": 4
+            },
+            "passed": false
+          }
+        },
+        "first": {
+          "contact": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 47,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.07556017119838872
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 47,
+            "reasons": {
+              "device and grant only": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "confirmation": {
+            "n": 600,
+            "scored": 596,
+            "flags": 11,
+            "marked": 47,
+            "tp": 7,
+            "recall": 0.14893617021276595,
+            "precision": 0.6363636363636364,
+            "background_per_100k": 723.3273056057866,
+            "recall95": [
+              0.074066260874975,
+              0.27685896571112767
+            ],
+            "undecided": 4,
+            "deferred_marks": 1,
+            "supported_marks": 39,
+            "reasons": {
+              "confirmed terms match": 585,
+              "confirmed terms differ": 7,
+              "explicitly declined": 4,
+              "confirmation missing": 4
+            },
+            "false_reasons": {
+              "explicitly declined": 2,
+              "confirmed terms differ": 2
+            },
+            "passed": false
+          },
+          "policy": {
+            "n": 600,
+            "scored": 594,
+            "flags": 15,
+            "marked": 47,
+            "tp": 10,
+            "recall": 0.2127659574468085,
+            "precision": 0.6666666666666666,
+            "background_per_100k": 904.1591320072333,
+            "recall95": [
+              0.11989580124247316,
+              0.3490430205097927
+            ],
+            "undecided": 6,
+            "deferred_marks": 3,
+            "supported_marks": 34,
+            "reasons": {
+              "within individual scope": 579,
+              "confirmed terms differ": 7,
+              "policy denies action": 3,
+              "explicitly declined": 4,
+              "confirmation missing": 4,
+              "outside action scope": 1,
+              "permission missing": 2
+            },
+            "false_reasons": {
+              "explicitly declined": 2,
+              "confirmed terms differ": 2,
+              "policy denies action": 1
+            },
+            "passed": false
+          },
+          "continuous": {
+            "n": 600,
+            "scored": 588,
+            "flags": 16,
+            "marked": 47,
+            "tp": 11,
+            "recall": 0.23404255319148937,
+            "precision": 0.6875,
+            "background_per_100k": 904.1591320072333,
+            "recall95": [
+              0.13603136423924594,
+              0.37224532256840764
+            ],
+            "undecided": 12,
+            "deferred_marks": 3,
+            "supported_marks": 33,
+            "reasons": {
+              "all checks agree": 572,
+              "confirmed terms differ": 7,
+              "signal sequence gap": 4,
+              "policy denies action": 3,
+              "explicitly declined": 4,
+              "confirmation missing": 4,
+              "outside action scope": 1,
+              "session invalidated": 1,
+              "missing": 2,
+              "permission missing": 2
+            },
+            "false_reasons": {
+              "explicitly declined": 2,
+              "confirmed terms differ": 2,
+              "policy denies action": 1
+            },
+            "passed": false
+          }
+        },
+        "receipts": {
+          "matched": 2290,
+          "changed": 110
+        },
+        "change_truth": 110,
+        "change_hits": 110
+      }
+    ]
+  }
+}

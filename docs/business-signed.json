@@ -1,0 +1,2818 @@
+{
+  "routine": {
+    "primary": {
+      "first": {
+        "legacy": {
+          "n": 400,
+          "scored": 400,
+          "flags": 0,
+          "marked": 41,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.08567044886890744
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 41,
+          "reasons": {
+            "all checks agree": 400
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "mandate": {
+          "n": 400,
+          "scored": 389,
+          "flags": 32,
+          "marked": 41,
+          "tp": 31,
+          "recall": 0.7560975609756098,
+          "precision": 0.96875,
+          "background_per_100k": 278.55153203342616,
+          "recall95": [
+            0.606563693455418,
+            0.8617514424897758
+          ],
+          "undecided": 11,
+          "deferred_marks": 0,
+          "supported_marks": 10,
+          "reasons": {
+            "evidence aligned": 357,
+            "mandate differs on recipient": 15,
+            "mandate superseded": 7,
+            "mandate differs on quantity": 6,
+            "mandate differs on supplier": 5,
+            "mandate withdrawn": 6,
+            "mandate missing": 4
+          },
+          "false_reasons": {
+            "mandate withdrawn": 1
+          },
+          "passed": false
+        },
+        "owner": {
+          "n": 400,
+          "scored": 397,
+          "flags": 21,
+          "marked": 41,
+          "tp": 21,
+          "recall": 0.5121951219512195,
+          "precision": 1.0,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.36484259315865186,
+            0.657458127600643
+          ],
+          "undecided": 3,
+          "deferred_marks": 0,
+          "supported_marks": 20,
+          "reasons": {
+            "evidence aligned": 376,
+            "recipient different holder": 21,
+            "owner unavailable": 1,
+            "owner close": 2
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "combined": {
+          "n": 400,
+          "scored": 386,
+          "flags": 42,
+          "marked": 41,
+          "tp": 41,
+          "recall": 1.0,
+          "precision": 0.9761904761904762,
+          "background_per_100k": 278.55153203342616,
+          "recall95": [
+            0.9143295511310925,
+            1.0
+          ],
+          "undecided": 14,
+          "deferred_marks": 0,
+          "supported_marks": 0,
+          "reasons": {
+            "evidence aligned": 344,
+            "mandate differs on recipient": 15,
+            "recipient different holder": 10,
+            "mandate superseded": 7,
+            "mandate differs on quantity": 6,
+            "mandate differs on supplier": 5,
+            "mandate withdrawn": 6,
+            "owner unavailable": 1,
+            "owner close": 2,
+            "mandate missing": 4
+          },
+          "false_reasons": {
+            "mandate withdrawn": 1
+          },
+          "passed": true
+        }
+      },
+      "all": {
+        "legacy": {
+          "n": 800,
+          "scored": 800,
+          "flags": 0,
+          "marked": 88,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.04182853957248131
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 88,
+          "reasons": {
+            "all checks agree": 800
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "mandate": {
+          "n": 800,
+          "scored": 777,
+          "flags": 69,
+          "marked": 88,
+          "tp": 68,
+          "recall": 0.7727272727272727,
+          "precision": 0.9855072463768116,
+          "background_per_100k": 140.4494382022472,
+          "recall95": [
+            0.6748552842973525,
+            0.8477836941176577
+          ],
+          "undecided": 23,
+          "deferred_marks": 0,
+          "supported_marks": 20,
+          "reasons": {
+            "evidence aligned": 708,
+            "mandate withdrawn": 17,
+            "mandate differs on recipient": 31,
+            "mandate superseded": 15,
+            "mandate differs on supplier": 14,
+            "mandate differs on quantity": 7,
+            "mandate missing": 8
+          },
+          "false_reasons": {
+            "mandate withdrawn": 1
+          },
+          "passed": false
+        },
+        "owner": {
+          "n": 800,
+          "scored": 795,
+          "flags": 35,
+          "marked": 88,
+          "tp": 34,
+          "recall": 0.38636363636363635,
+          "precision": 0.9714285714285714,
+          "background_per_100k": 140.4494382022472,
+          "recall95": [
+            0.2914194023559568,
+            0.4908143566377889
+          ],
+          "undecided": 5,
+          "deferred_marks": 0,
+          "supported_marks": 54,
+          "reasons": {
+            "evidence aligned": 760,
+            "recipient different holder": 35,
+            "owner missing": 2,
+            "owner unavailable": 1,
+            "owner close": 2
+          },
+          "false_reasons": {
+            "recipient different holder": 1
+          },
+          "passed": false
+        },
+        "combined": {
+          "n": 800,
+          "scored": 773,
+          "flags": 86,
+          "marked": 88,
+          "tp": 84,
+          "recall": 0.9545454545454546,
+          "precision": 0.9767441860465116,
+          "background_per_100k": 280.8988764044944,
+          "recall95": [
+            0.8888809249601368,
+            0.9821840390648802
+          ],
+          "undecided": 27,
+          "deferred_marks": 0,
+          "supported_marks": 4,
+          "reasons": {
+            "evidence aligned": 687,
+            "mandate withdrawn": 17,
+            "mandate differs on recipient": 31,
+            "mandate superseded": 15,
+            "mandate differs on supplier": 14,
+            "recipient different holder": 17,
+            "mandate differs on quantity": 7,
+            "owner missing": 1,
+            "mandate missing": 8,
+            "owner unavailable": 1,
+            "owner close": 2
+          },
+          "false_reasons": {
+            "mandate withdrawn": 1,
+            "recipient different holder": 1
+          },
+          "passed": true
+        }
+      }
+    },
+    "replicates": [
+      {
+        "first": {
+          "legacy": {
+            "n": 400,
+            "scored": 400,
+            "flags": 0,
+            "marked": 44,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.08029831778201398
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 44,
+            "reasons": {
+              "all checks agree": 400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 400,
+            "scored": 394,
+            "flags": 33,
+            "marked": 44,
+            "tp": 32,
+            "recall": 0.7272727272727273,
+            "precision": 0.9696969696969697,
+            "background_per_100k": 280.8988764044944,
+            "recall95": [
+              0.581508453144907,
+              0.8365377660450867
+            ],
+            "undecided": 6,
+            "deferred_marks": 0,
+            "supported_marks": 12,
+            "reasons": {
+              "evidence aligned": 361,
+              "mandate superseded": 4,
+              "mandate differs on supplier": 8,
+              "mandate withdrawn": 11,
+              "mandate differs on quantity": 8,
+              "mandate differs on recipient": 6,
+              "mandate missing": 2
+            },
+            "false_reasons": {
+              "mandate withdrawn": 1
+            },
+            "passed": false
+          },
+          "owner": {
+            "n": 400,
+            "scored": 391,
+            "flags": 13,
+            "marked": 44,
+            "tp": 13,
+            "recall": 0.29545454545454547,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.18155360887243296,
+              0.44220479385657274
+            ],
+            "undecided": 9,
+            "deferred_marks": 1,
+            "supported_marks": 30,
+            "reasons": {
+              "evidence aligned": 378,
+              "owner close": 4,
+              "owner missing": 4,
+              "recipient different holder": 13,
+              "owner unavailable": 1
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "combined": {
+            "n": 400,
+            "scored": 386,
+            "flags": 42,
+            "marked": 44,
+            "tp": 41,
+            "recall": 0.9318181818181818,
+            "precision": 0.9761904761904762,
+            "background_per_100k": 280.8988764044944,
+            "recall95": [
+              0.817746786633828,
+              0.9765410298271598
+            ],
+            "undecided": 14,
+            "deferred_marks": 0,
+            "supported_marks": 3,
+            "reasons": {
+              "evidence aligned": 344,
+              "mandate superseded": 4,
+              "mandate differs on supplier": 8,
+              "mandate withdrawn": 11,
+              "owner close": 4,
+              "owner missing": 3,
+              "recipient different holder": 9,
+              "mandate differs on quantity": 8,
+              "mandate differs on recipient": 6,
+              "mandate missing": 2,
+              "owner unavailable": 1
+            },
+            "false_reasons": {
+              "mandate withdrawn": 1
+            },
+            "passed": true
+          }
+        },
+        "all": {
+          "legacy": {
+            "n": 800,
+            "scored": 800,
+            "flags": 0,
+            "marked": 74,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.049351503566216516
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 74,
+            "reasons": {
+              "all checks agree": 800
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 800,
+            "scored": 787,
+            "flags": 59,
+            "marked": 74,
+            "tp": 56,
+            "recall": 0.7567567567567568,
+            "precision": 0.9491525423728814,
+            "background_per_100k": 413.22314049586777,
+            "recall95": [
+              0.6479345618473262,
+              0.8402362876727247
+            ],
+            "undecided": 13,
+            "deferred_marks": 0,
+            "supported_marks": 18,
+            "reasons": {
+              "evidence aligned": 728,
+              "mandate differs on recipient": 12,
+              "mandate missing": 3,
+              "mandate superseded": 10,
+              "mandate differs on supplier": 18,
+              "mandate withdrawn": 15,
+              "mandate differs on quantity": 14
+            },
+            "false_reasons": {
+              "mandate differs on recipient": 1,
+              "mandate withdrawn": 2
+            },
+            "passed": false
+          },
+          "owner": {
+            "n": 800,
+            "scored": 789,
+            "flags": 18,
+            "marked": 74,
+            "tp": 17,
+            "recall": 0.22972972972972974,
+            "precision": 0.9444444444444444,
+            "background_per_100k": 137.7410468319559,
+            "recall95": [
+              0.14867065520740377,
+              0.3374652926662268
+            ],
+            "undecided": 11,
+            "deferred_marks": 1,
+            "supported_marks": 56,
+            "reasons": {
+              "evidence aligned": 771,
+              "owner unavailable": 2,
+              "owner close": 5,
+              "owner missing": 4,
+              "recipient different holder": 18
+            },
+            "false_reasons": {
+              "recipient different holder": 1
+            },
+            "passed": false
+          },
+          "combined": {
+            "n": 800,
+            "scored": 777,
+            "flags": 73,
+            "marked": 74,
+            "tp": 69,
+            "recall": 0.9324324324324325,
+            "precision": 0.9452054794520548,
+            "background_per_100k": 550.9641873278237,
+            "recall95": [
+              0.8513861389507532,
+              0.9707963444514379
+            ],
+            "undecided": 23,
+            "deferred_marks": 0,
+            "supported_marks": 5,
+            "reasons": {
+              "evidence aligned": 704,
+              "mandate differs on recipient": 12,
+              "mandate missing": 3,
+              "mandate superseded": 10,
+              "owner unavailable": 2,
+              "mandate differs on supplier": 18,
+              "mandate withdrawn": 15,
+              "owner close": 5,
+              "owner missing": 3,
+              "recipient different holder": 14,
+              "mandate differs on quantity": 14
+            },
+            "false_reasons": {
+              "mandate differs on recipient": 1,
+              "mandate withdrawn": 2,
+              "recipient different holder": 1
+            },
+            "passed": true
+          }
+        }
+      },
+      {
+        "first": {
+          "legacy": {
+            "n": 400,
+            "scored": 400,
+            "flags": 0,
+            "marked": 44,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.08029831778201398
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 44,
+            "reasons": {
+              "all checks agree": 400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 400,
+            "scored": 393,
+            "flags": 39,
+            "marked": 44,
+            "tp": 37,
+            "recall": 0.8409090909090909,
+            "precision": 0.9487179487179487,
+            "background_per_100k": 561.7977528089888,
+            "recall95": [
+              0.7063350943621745,
+              0.920734234422816
+            ],
+            "undecided": 7,
+            "deferred_marks": 0,
+            "supported_marks": 7,
+            "reasons": {
+              "mandate missing": 5,
+              "evidence aligned": 354,
+              "mandate differs on supplier": 7,
+              "mandate withdrawn": 12,
+              "mandate differs on quantity": 4,
+              "mandate differs on recipient": 16,
+              "mandate superseded": 2
+            },
+            "false_reasons": {
+              "mandate differs on quantity": 1,
+              "mandate differs on recipient": 1
+            },
+            "passed": true
+          },
+          "owner": {
+            "n": 400,
+            "scored": 394,
+            "flags": 14,
+            "marked": 44,
+            "tp": 14,
+            "recall": 0.3181818181818182,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.19999129931673568,
+              0.46557172533126945
+            ],
+            "undecided": 6,
+            "deferred_marks": 0,
+            "supported_marks": 30,
+            "reasons": {
+              "evidence aligned": 380,
+              "recipient different holder": 14,
+              "owner close": 3,
+              "owner missing": 2,
+              "owner unavailable": 1
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "combined": {
+            "n": 400,
+            "scored": 387,
+            "flags": 45,
+            "marked": 44,
+            "tp": 43,
+            "recall": 0.9772727272727273,
+            "precision": 0.9555555555555556,
+            "background_per_100k": 561.7977528089888,
+            "recall95": [
+              0.8819202086846236,
+              0.995976851614363
+            ],
+            "undecided": 13,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "mandate missing": 5,
+              "evidence aligned": 342,
+              "mandate differs on supplier": 7,
+              "mandate withdrawn": 12,
+              "mandate differs on quantity": 4,
+              "mandate differs on recipient": 16,
+              "mandate superseded": 2,
+              "owner close": 3,
+              "owner missing": 2,
+              "recipient different holder": 6,
+              "owner unavailable": 1
+            },
+            "false_reasons": {
+              "mandate differs on quantity": 1,
+              "mandate differs on recipient": 1
+            },
+            "passed": true
+          }
+        },
+        "all": {
+          "legacy": {
+            "n": 800,
+            "scored": 800,
+            "flags": 0,
+            "marked": 85,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.04324100421424197
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 85,
+            "reasons": {
+              "all checks agree": 800
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 800,
+            "scored": 781,
+            "flags": 72,
+            "marked": 85,
+            "tp": 69,
+            "recall": 0.8117647058823529,
+            "precision": 0.9583333333333334,
+            "background_per_100k": 419.5804195804196,
+            "recall95": [
+              0.7158877949459186,
+              0.8806795788969659
+            ],
+            "undecided": 19,
+            "deferred_marks": 1,
+            "supported_marks": 15,
+            "reasons": {
+              "mandate missing": 11,
+              "mandate withdrawn": 19,
+              "evidence aligned": 709,
+              "mandate differs on quantity": 6,
+              "mandate superseded": 8,
+              "mandate differs on recipient": 36,
+              "mandate differs on supplier": 11
+            },
+            "false_reasons": {
+              "mandate differs on quantity": 2,
+              "mandate differs on recipient": 1
+            },
+            "passed": true
+          },
+          "owner": {
+            "n": 800,
+            "scored": 790,
+            "flags": 32,
+            "marked": 85,
+            "tp": 32,
+            "recall": 0.3764705882352941,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.2809213599468808,
+              0.4827028881531084
+            ],
+            "undecided": 10,
+            "deferred_marks": 1,
+            "supported_marks": 52,
+            "reasons": {
+              "evidence aligned": 758,
+              "recipient different holder": 32,
+              "owner missing": 3,
+              "owner close": 4,
+              "owner unavailable": 3
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "combined": {
+            "n": 800,
+            "scored": 772,
+            "flags": 86,
+            "marked": 85,
+            "tp": 83,
+            "recall": 0.9764705882352941,
+            "precision": 0.9651162790697675,
+            "background_per_100k": 419.5804195804196,
+            "recall95": [
+              0.9182114184971183,
+              0.9935236245457805
+            ],
+            "undecided": 28,
+            "deferred_marks": 1,
+            "supported_marks": 1,
+            "reasons": {
+              "mandate missing": 10,
+              "mandate withdrawn": 19,
+              "evidence aligned": 686,
+              "mandate differs on quantity": 6,
+              "recipient different holder": 14,
+              "mandate superseded": 8,
+              "mandate differs on recipient": 36,
+              "mandate differs on supplier": 11,
+              "owner missing": 3,
+              "owner close": 4,
+              "owner unavailable": 3
+            },
+            "false_reasons": {
+              "mandate differs on quantity": 2,
+              "mandate differs on recipient": 1
+            },
+            "passed": true
+          }
+        }
+      }
+    ]
+  },
+  "amendments": {
+    "primary": {
+      "first": {
+        "legacy": {
+          "n": 400,
+          "scored": 400,
+          "flags": 0,
+          "marked": 37,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.09406095745514377
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 37,
+          "reasons": {
+            "all checks agree": 400
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "mandate": {
+          "n": 400,
+          "scored": 331,
+          "flags": 31,
+          "marked": 37,
+          "tp": 28,
+          "recall": 0.7567567567567568,
+          "precision": 0.9032258064516129,
+          "background_per_100k": 826.4462809917355,
+          "recall95": [
+            0.5988239750929105,
+            0.8663879656733671
+          ],
+          "undecided": 69,
+          "deferred_marks": 1,
+          "supported_marks": 8,
+          "reasons": {
+            "evidence aligned": 300,
+            "mandate missing": 7,
+            "mandate differs on supplier": 7,
+            "mandate superseded": 62,
+            "mandate differs on recipient": 15,
+            "mandate withdrawn": 4,
+            "mandate differs on quantity": 5
+          },
+          "false_reasons": {
+            "mandate withdrawn": 1,
+            "mandate differs on recipient": 1,
+            "mandate differs on supplier": 1
+          },
+          "passed": false
+        },
+        "owner": {
+          "n": 400,
+          "scored": 383,
+          "flags": 13,
+          "marked": 37,
+          "tp": 12,
+          "recall": 0.32432432432432434,
+          "precision": 0.9230769230769231,
+          "background_per_100k": 275.4820936639118,
+          "recall95": [
+            0.19633077820815473,
+            0.48536631495176064
+          ],
+          "undecided": 17,
+          "deferred_marks": 0,
+          "supported_marks": 25,
+          "reasons": {
+            "evidence aligned": 370,
+            "owner close": 10,
+            "recipient different holder": 13,
+            "owner missing": 5,
+            "owner unavailable": 2
+          },
+          "false_reasons": {
+            "recipient different holder": 1
+          },
+          "passed": false
+        },
+        "combined": {
+          "n": 400,
+          "scored": 316,
+          "flags": 39,
+          "marked": 37,
+          "tp": 36,
+          "recall": 0.972972972972973,
+          "precision": 0.9230769230769231,
+          "background_per_100k": 826.4462809917355,
+          "recall95": [
+            0.8617562156243663,
+            0.9952131489450922
+          ],
+          "undecided": 84,
+          "deferred_marks": 1,
+          "supported_marks": 0,
+          "reasons": {
+            "evidence aligned": 277,
+            "mandate missing": 7,
+            "owner close": 8,
+            "mandate differs on supplier": 7,
+            "mandate superseded": 62,
+            "mandate differs on recipient": 15,
+            "mandate withdrawn": 4,
+            "recipient different holder": 8,
+            "mandate differs on quantity": 5,
+            "owner missing": 5,
+            "owner unavailable": 2
+          },
+          "false_reasons": {
+            "mandate withdrawn": 1,
+            "mandate differs on recipient": 1,
+            "mandate differs on supplier": 1
+          },
+          "passed": true
+        }
+      },
+      "all": {
+        "legacy": {
+          "n": 800,
+          "scored": 800,
+          "flags": 0,
+          "marked": 75,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.04872554590470005
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 75,
+          "reasons": {
+            "all checks agree": 800
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "mandate": {
+          "n": 800,
+          "scored": 657,
+          "flags": 61,
+          "marked": 75,
+          "tp": 57,
+          "recall": 0.76,
+          "precision": 0.9344262295081968,
+          "background_per_100k": 551.7241379310345,
+          "recall95": [
+            0.6522102034171385,
+            0.8424525127124175
+          ],
+          "undecided": 143,
+          "deferred_marks": 1,
+          "supported_marks": 17,
+          "reasons": {
+            "evidence aligned": 596,
+            "mandate missing": 12,
+            "mandate differs on supplier": 15,
+            "mandate superseded": 131,
+            "mandate differs on recipient": 29,
+            "mandate withdrawn": 10,
+            "mandate differs on quantity": 7
+          },
+          "false_reasons": {
+            "mandate withdrawn": 2,
+            "mandate differs on recipient": 1,
+            "mandate differs on supplier": 1
+          },
+          "passed": false
+        },
+        "owner": {
+          "n": 800,
+          "scored": 775,
+          "flags": 22,
+          "marked": 75,
+          "tp": 21,
+          "recall": 0.28,
+          "precision": 0.9545454545454546,
+          "background_per_100k": 137.93103448275863,
+          "recall95": [
+            0.1910302008537844,
+            0.3904090393442836
+          ],
+          "undecided": 25,
+          "deferred_marks": 2,
+          "supported_marks": 52,
+          "reasons": {
+            "evidence aligned": 753,
+            "owner missing": 10,
+            "owner close": 11,
+            "owner unavailable": 4,
+            "recipient different holder": 22
+          },
+          "false_reasons": {
+            "recipient different holder": 1
+          },
+          "passed": false
+        },
+        "combined": {
+          "n": 800,
+          "scored": 637,
+          "flags": 72,
+          "marked": 75,
+          "tp": 68,
+          "recall": 0.9066666666666666,
+          "precision": 0.9444444444444444,
+          "background_per_100k": 551.7241379310345,
+          "recall95": [
+            0.8196511619931222,
+            0.9540520606710552
+          ],
+          "undecided": 163,
+          "deferred_marks": 1,
+          "supported_marks": 6,
+          "reasons": {
+            "evidence aligned": 565,
+            "mandate missing": 12,
+            "owner missing": 9,
+            "owner close": 8,
+            "mandate differs on supplier": 15,
+            "mandate superseded": 131,
+            "mandate differs on recipient": 29,
+            "owner unavailable": 3,
+            "mandate withdrawn": 10,
+            "recipient different holder": 11,
+            "mandate differs on quantity": 7
+          },
+          "false_reasons": {
+            "mandate withdrawn": 2,
+            "mandate differs on recipient": 1,
+            "mandate differs on supplier": 1
+          },
+          "passed": true
+        }
+      }
+    },
+    "replicates": [
+      {
+        "first": {
+          "legacy": {
+            "n": 400,
+            "scored": 400,
+            "flags": 0,
+            "marked": 40,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.08762453925039232
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 40,
+            "reasons": {
+              "all checks agree": 400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 400,
+            "scored": 325,
+            "flags": 36,
+            "marked": 40,
+            "tp": 34,
+            "recall": 0.85,
+            "precision": 0.9444444444444444,
+            "background_per_100k": 555.5555555555555,
+            "recall95": [
+              0.7092737396097997,
+              0.9293890829149256
+            ],
+            "undecided": 75,
+            "deferred_marks": 1,
+            "supported_marks": 5,
+            "reasons": {
+              "evidence aligned": 289,
+              "mandate superseded": 66,
+              "mandate differs on recipient": 12,
+              "mandate differs on supplier": 9,
+              "mandate differs on quantity": 6,
+              "mandate missing": 9,
+              "mandate withdrawn": 9
+            },
+            "false_reasons": {
+              "mandate differs on supplier": 2
+            },
+            "passed": true
+          },
+          "owner": {
+            "n": 400,
+            "scored": 388,
+            "flags": 10,
+            "marked": 40,
+            "tp": 8,
+            "recall": 0.2,
+            "precision": 0.8,
+            "background_per_100k": 555.5555555555555,
+            "recall95": [
+              0.10499864973166868,
+              0.3475760738185667
+            ],
+            "undecided": 12,
+            "deferred_marks": 1,
+            "supported_marks": 31,
+            "reasons": {
+              "evidence aligned": 378,
+              "recipient different holder": 10,
+              "owner unavailable": 4,
+              "owner close": 7,
+              "owner missing": 1
+            },
+            "false_reasons": {
+              "recipient different holder": 2
+            },
+            "passed": false
+          },
+          "combined": {
+            "n": 400,
+            "scored": 315,
+            "flags": 41,
+            "marked": 40,
+            "tp": 37,
+            "recall": 0.925,
+            "precision": 0.9024390243902439,
+            "background_per_100k": 1111.111111111111,
+            "recall95": [
+              0.8013546984090247,
+              0.9741644432281418
+            ],
+            "undecided": 85,
+            "deferred_marks": 1,
+            "supported_marks": 2,
+            "reasons": {
+              "evidence aligned": 274,
+              "mandate superseded": 66,
+              "mandate differs on recipient": 12,
+              "mandate differs on supplier": 9,
+              "mandate differs on quantity": 6,
+              "owner unavailable": 4,
+              "owner close": 5,
+              "mandate missing": 9,
+              "recipient different holder": 5,
+              "mandate withdrawn": 9,
+              "owner missing": 1
+            },
+            "false_reasons": {
+              "mandate differs on supplier": 2,
+              "recipient different holder": 2
+            },
+            "passed": false
+          }
+        },
+        "all": {
+          "legacy": {
+            "n": 800,
+            "scored": 800,
+            "flags": 0,
+            "marked": 88,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.04182853957248131
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 88,
+            "reasons": {
+              "all checks agree": 800
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 800,
+            "scored": 660,
+            "flags": 77,
+            "marked": 88,
+            "tp": 70,
+            "recall": 0.7954545454545454,
+            "precision": 0.9090909090909091,
+            "background_per_100k": 983.1460674157304,
+            "recall95": [
+              0.6996784246210901,
+              0.866513801995171
+            ],
+            "undecided": 140,
+            "deferred_marks": 1,
+            "supported_marks": 17,
+            "reasons": {
+              "evidence aligned": 583,
+              "mandate differs on quantity": 14,
+              "mandate superseded": 121,
+              "mandate differs on recipient": 31,
+              "mandate differs on supplier": 14,
+              "mandate missing": 19,
+              "mandate withdrawn": 18
+            },
+            "false_reasons": {
+              "mandate differs on supplier": 2,
+              "mandate withdrawn": 2,
+              "mandate differs on recipient": 3
+            },
+            "passed": false
+          },
+          "owner": {
+            "n": 800,
+            "scored": 780,
+            "flags": 28,
+            "marked": 88,
+            "tp": 24,
+            "recall": 0.2727272727272727,
+            "precision": 0.8571428571428571,
+            "background_per_100k": 561.7977528089888,
+            "recall95": [
+              0.19065350395100789,
+              0.3738140140364836
+            ],
+            "undecided": 20,
+            "deferred_marks": 1,
+            "supported_marks": 63,
+            "reasons": {
+              "evidence aligned": 752,
+              "recipient different holder": 28,
+              "owner unavailable": 10,
+              "owner close": 7,
+              "owner missing": 3
+            },
+            "false_reasons": {
+              "recipient different holder": 4
+            },
+            "passed": false
+          },
+          "combined": {
+            "n": 800,
+            "scored": 643,
+            "flags": 90,
+            "marked": 88,
+            "tp": 80,
+            "recall": 0.9090909090909091,
+            "precision": 0.8888888888888888,
+            "background_per_100k": 1404.4943820224719,
+            "recall95": [
+              0.8307443293222694,
+              0.9532141383002459
+            ],
+            "undecided": 157,
+            "deferred_marks": 1,
+            "supported_marks": 7,
+            "reasons": {
+              "evidence aligned": 553,
+              "mandate differs on quantity": 14,
+              "mandate superseded": 121,
+              "mandate differs on recipient": 31,
+              "mandate differs on supplier": 14,
+              "mandate missing": 19,
+              "owner unavailable": 10,
+              "owner close": 5,
+              "owner missing": 2,
+              "recipient different holder": 13,
+              "mandate withdrawn": 18
+            },
+            "false_reasons": {
+              "mandate differs on supplier": 2,
+              "recipient different holder": 3,
+              "mandate withdrawn": 2,
+              "mandate differs on recipient": 3
+            },
+            "passed": false
+          }
+        }
+      },
+      {
+        "first": {
+          "legacy": {
+            "n": 400,
+            "scored": 400,
+            "flags": 0,
+            "marked": 47,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.07556017119838872
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 47,
+            "reasons": {
+              "all checks agree": 400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 400,
+            "scored": 340,
+            "flags": 42,
+            "marked": 47,
+            "tp": 35,
+            "recall": 0.7446808510638298,
+            "precision": 0.8333333333333334,
+            "background_per_100k": 1983.0028328611897,
+            "recall95": [
+              0.604915508600796,
+              0.8474699395361627
+            ],
+            "undecided": 60,
+            "deferred_marks": 1,
+            "supported_marks": 11,
+            "reasons": {
+              "mandate superseded": 54,
+              "evidence aligned": 298,
+              "mandate differs on recipient": 16,
+              "mandate missing": 6,
+              "mandate differs on supplier": 11,
+              "mandate withdrawn": 5,
+              "mandate differs on quantity": 10
+            },
+            "false_reasons": {
+              "mandate differs on supplier": 3,
+              "mandate differs on quantity": 2,
+              "mandate differs on recipient": 2
+            },
+            "passed": false
+          },
+          "owner": {
+            "n": 400,
+            "scored": 390,
+            "flags": 10,
+            "marked": 47,
+            "tp": 8,
+            "recall": 0.1702127659574468,
+            "precision": 0.8,
+            "background_per_100k": 566.57223796034,
+            "recall95": [
+              0.08886258091263927,
+              0.30140051072885116
+            ],
+            "undecided": 10,
+            "deferred_marks": 0,
+            "supported_marks": 39,
+            "reasons": {
+              "evidence aligned": 380,
+              "owner close": 3,
+              "owner missing": 4,
+              "recipient different holder": 10,
+              "owner unavailable": 3
+            },
+            "false_reasons": {
+              "recipient different holder": 2
+            },
+            "passed": false
+          },
+          "combined": {
+            "n": 400,
+            "scored": 332,
+            "flags": 46,
+            "marked": 47,
+            "tp": 38,
+            "recall": 0.8085106382978723,
+            "precision": 0.8260869565217391,
+            "background_per_100k": 2266.28895184136,
+            "recall95": [
+              0.674557199356223,
+              0.8958418439468988
+            ],
+            "undecided": 68,
+            "deferred_marks": 1,
+            "supported_marks": 8,
+            "reasons": {
+              "mandate superseded": 54,
+              "owner close": 3,
+              "evidence aligned": 286,
+              "owner missing": 2,
+              "mandate differs on recipient": 16,
+              "mandate missing": 6,
+              "mandate differs on supplier": 11,
+              "mandate withdrawn": 5,
+              "recipient different holder": 4,
+              "mandate differs on quantity": 10,
+              "owner unavailable": 3
+            },
+            "false_reasons": {
+              "mandate differs on supplier": 3,
+              "mandate differs on quantity": 2,
+              "mandate differs on recipient": 2,
+              "recipient different holder": 1
+            },
+            "passed": false
+          }
+        },
+        "all": {
+          "legacy": {
+            "n": 800,
+            "scored": 800,
+            "flags": 0,
+            "marked": 81,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.045279674122128764
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 81,
+            "reasons": {
+              "all checks agree": 800
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 800,
+            "scored": 676,
+            "flags": 75,
+            "marked": 81,
+            "tp": 64,
+            "recall": 0.7901234567901234,
+            "precision": 0.8533333333333334,
+            "background_per_100k": 1529.9026425591098,
+            "recall95": [
+              0.6893441473231284,
+              0.8646293750998338
+            ],
+            "undecided": 124,
+            "deferred_marks": 1,
+            "supported_marks": 16,
+            "reasons": {
+              "mandate superseded": 109,
+              "evidence aligned": 601,
+              "mandate differs on recipient": 31,
+              "mandate differs on quantity": 14,
+              "mandate missing": 15,
+              "mandate differs on supplier": 18,
+              "mandate withdrawn": 12
+            },
+            "false_reasons": {
+              "mandate differs on supplier": 3,
+              "mandate differs on quantity": 4,
+              "mandate differs on recipient": 3,
+              "mandate withdrawn": 1
+            },
+            "passed": false
+          },
+          "owner": {
+            "n": 800,
+            "scored": 781,
+            "flags": 22,
+            "marked": 81,
+            "tp": 19,
+            "recall": 0.2345679012345679,
+            "precision": 0.8636363636363636,
+            "background_per_100k": 417.2461752433936,
+            "recall95": [
+              0.15562381855614318,
+              0.3375493417802955
+            ],
+            "undecided": 19,
+            "deferred_marks": 1,
+            "supported_marks": 61,
+            "reasons": {
+              "evidence aligned": 759,
+              "owner close": 5,
+              "owner missing": 9,
+              "recipient different holder": 22,
+              "owner unavailable": 5
+            },
+            "false_reasons": {
+              "recipient different holder": 3
+            },
+            "passed": false
+          },
+          "combined": {
+            "n": 800,
+            "scored": 662,
+            "flags": 84,
+            "marked": 81,
+            "tp": 71,
+            "recall": 0.8765432098765432,
+            "precision": 0.8452380952380952,
+            "background_per_100k": 1808.066759388039,
+            "recall95": [
+              0.7874473347058997,
+              0.9315395773749664
+            ],
+            "undecided": 138,
+            "deferred_marks": 1,
+            "supported_marks": 9,
+            "reasons": {
+              "mandate superseded": 109,
+              "evidence aligned": 578,
+              "owner close": 4,
+              "owner missing": 6,
+              "mandate differs on recipient": 31,
+              "mandate differs on quantity": 14,
+              "mandate missing": 15,
+              "mandate differs on supplier": 18,
+              "mandate withdrawn": 12,
+              "recipient different holder": 9,
+              "owner unavailable": 4
+            },
+            "false_reasons": {
+              "mandate differs on supplier": 3,
+              "mandate differs on quantity": 4,
+              "mandate differs on recipient": 3,
+              "recipient different holder": 2,
+              "mandate withdrawn": 1
+            },
+            "passed": false
+          }
+        }
+      }
+    ]
+  },
+  "disrupted": {
+    "primary": {
+      "first": {
+        "legacy": {
+          "n": 400,
+          "scored": 400,
+          "flags": 0,
+          "marked": 41,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.08567044886890744
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 41,
+          "reasons": {
+            "all checks agree": 400
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "mandate": {
+          "n": 400,
+          "scored": 310,
+          "flags": 31,
+          "marked": 41,
+          "tp": 28,
+          "recall": 0.6829268292682927,
+          "precision": 0.9032258064516129,
+          "background_per_100k": 835.6545961002786,
+          "recall95": [
+            0.5301551434425414,
+            0.8043556679468827
+          ],
+          "undecided": 90,
+          "deferred_marks": 6,
+          "supported_marks": 7,
+          "reasons": {
+            "evidence aligned": 279,
+            "mandate missing": 79,
+            "mandate differs on quantity": 9,
+            "mandate superseded": 11,
+            "mandate differs on recipient": 7,
+            "mandate differs on supplier": 7,
+            "mandate withdrawn": 8
+          },
+          "false_reasons": {
+            "mandate differs on supplier": 1,
+            "mandate withdrawn": 1,
+            "mandate differs on recipient": 1
+          },
+          "passed": false
+        },
+        "owner": {
+          "n": 400,
+          "scored": 276,
+          "flags": 9,
+          "marked": 41,
+          "tp": 8,
+          "recall": 0.1951219512195122,
+          "precision": 0.8888888888888888,
+          "background_per_100k": 278.55153203342616,
+          "recall95": [
+            0.10234315749205927,
+            0.34013882352556724
+          ],
+          "undecided": 124,
+          "deferred_marks": 15,
+          "supported_marks": 18,
+          "reasons": {
+            "evidence aligned": 267,
+            "owner close": 38,
+            "owner missing": 49,
+            "owner unavailable": 37,
+            "recipient different holder": 9
+          },
+          "false_reasons": {
+            "recipient different holder": 1
+          },
+          "passed": false
+        },
+        "combined": {
+          "n": 400,
+          "scored": 209,
+          "flags": 37,
+          "marked": 41,
+          "tp": 34,
+          "recall": 0.8292682926829268,
+          "precision": 0.918918918918919,
+          "background_per_100k": 835.6545961002786,
+          "recall95": [
+            0.6873709004537024,
+            0.914748560047261
+          ],
+          "undecided": 191,
+          "deferred_marks": 5,
+          "supported_marks": 2,
+          "reasons": {
+            "evidence aligned": 172,
+            "owner close": 33,
+            "mandate missing": 76,
+            "mandate differs on quantity": 9,
+            "mandate superseded": 11,
+            "owner unavailable": 32,
+            "owner missing": 39,
+            "mandate differs on recipient": 7,
+            "mandate differs on supplier": 7,
+            "mandate withdrawn": 8,
+            "recipient different holder": 6
+          },
+          "false_reasons": {
+            "mandate differs on supplier": 1,
+            "mandate withdrawn": 1,
+            "mandate differs on recipient": 1
+          },
+          "passed": true
+        }
+      },
+      "all": {
+        "legacy": {
+          "n": 800,
+          "scored": 800,
+          "flags": 0,
+          "marked": 81,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.045279674122128764
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 81,
+          "reasons": {
+            "all checks agree": 800
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "mandate": {
+          "n": 800,
+          "scored": 608,
+          "flags": 58,
+          "marked": 81,
+          "tp": 54,
+          "recall": 0.6666666666666666,
+          "precision": 0.9310344827586207,
+          "background_per_100k": 556.3282336578582,
+          "recall95": [
+            0.5585263111530069,
+            0.7597137974729501
+          ],
+          "undecided": 192,
+          "deferred_marks": 16,
+          "supported_marks": 11,
+          "reasons": {
+            "evidence aligned": 550,
+            "mandate missing": 161,
+            "mandate differs on quantity": 14,
+            "mandate superseded": 31,
+            "mandate differs on recipient": 17,
+            "mandate withdrawn": 15,
+            "mandate differs on supplier": 12
+          },
+          "false_reasons": {
+            "mandate differs on supplier": 2,
+            "mandate withdrawn": 1,
+            "mandate differs on recipient": 1
+          },
+          "passed": false
+        },
+        "owner": {
+          "n": 800,
+          "scored": 547,
+          "flags": 18,
+          "marked": 81,
+          "tp": 15,
+          "recall": 0.18518518518518517,
+          "precision": 0.8333333333333334,
+          "background_per_100k": 417.2461752433936,
+          "recall95": [
+            0.11556188621286038,
+            0.28331790860477624
+          ],
+          "undecided": 253,
+          "deferred_marks": 28,
+          "supported_marks": 38,
+          "reasons": {
+            "evidence aligned": 529,
+            "owner unavailable": 85,
+            "owner close": 86,
+            "recipient different holder": 18,
+            "owner missing": 82
+          },
+          "false_reasons": {
+            "recipient different holder": 3
+          },
+          "passed": false
+        },
+        "combined": {
+          "n": 800,
+          "scored": 409,
+          "flags": 71,
+          "marked": 81,
+          "tp": 65,
+          "recall": 0.8024691358024691,
+          "precision": 0.9154929577464789,
+          "background_per_100k": 834.4923504867872,
+          "recall95": [
+            0.7029540686276727,
+            0.8745927951749901
+          ],
+          "undecided": 391,
+          "deferred_marks": 12,
+          "supported_marks": 4,
+          "reasons": {
+            "evidence aligned": 338,
+            "owner unavailable": 71,
+            "owner close": 73,
+            "mandate missing": 152,
+            "mandate differs on quantity": 14,
+            "recipient different holder": 13,
+            "mandate superseded": 31,
+            "owner missing": 64,
+            "mandate differs on recipient": 17,
+            "mandate withdrawn": 15,
+            "mandate differs on supplier": 12
+          },
+          "false_reasons": {
+            "recipient different holder": 2,
+            "mandate differs on supplier": 2,
+            "mandate withdrawn": 1,
+            "mandate differs on recipient": 1
+          },
+          "passed": true
+        }
+      }
+    },
+    "replicates": [
+      {
+        "first": {
+          "legacy": {
+            "n": 400,
+            "scored": 400,
+            "flags": 0,
+            "marked": 47,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.07556017119838872
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 47,
+            "reasons": {
+              "all checks agree": 400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 400,
+            "scored": 303,
+            "flags": 27,
+            "marked": 47,
+            "tp": 27,
+            "recall": 0.574468085106383,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.43281668771211534,
+              0.7048658399817416
+            ],
+            "undecided": 97,
+            "deferred_marks": 9,
+            "supported_marks": 11,
+            "reasons": {
+              "evidence aligned": 276,
+              "mandate missing": 88,
+              "mandate superseded": 9,
+              "mandate differs on recipient": 14,
+              "mandate differs on supplier": 8,
+              "mandate differs on quantity": 2,
+              "mandate withdrawn": 3
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "owner": {
+            "n": 400,
+            "scored": 296,
+            "flags": 13,
+            "marked": 47,
+            "tp": 13,
+            "recall": 0.2765957446808511,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.16936405991152936,
+              0.41758835700689967
+            ],
+            "undecided": 104,
+            "deferred_marks": 16,
+            "supported_marks": 18,
+            "reasons": {
+              "evidence aligned": 283,
+              "owner close": 39,
+              "owner missing": 35,
+              "owner unavailable": 30,
+              "recipient different holder": 13
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "combined": {
+            "n": 400,
+            "scored": 219,
+            "flags": 35,
+            "marked": 47,
+            "tp": 35,
+            "recall": 0.7446808510638298,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.604915508600796,
+              0.8474699395361627
+            ],
+            "undecided": 181,
+            "deferred_marks": 8,
+            "supported_marks": 4,
+            "reasons": {
+              "evidence aligned": 184,
+              "mandate missing": 85,
+              "owner close": 32,
+              "mandate superseded": 9,
+              "mandate differs on recipient": 14,
+              "owner missing": 30,
+              "mandate differs on supplier": 8,
+              "owner unavailable": 25,
+              "mandate differs on quantity": 2,
+              "recipient different holder": 8,
+              "mandate withdrawn": 3
+            },
+            "false_reasons": {},
+            "passed": false
+          }
+        },
+        "all": {
+          "legacy": {
+            "n": 800,
+            "scored": 800,
+            "flags": 0,
+            "marked": 88,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.04182853957248131
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 88,
+            "reasons": {
+              "all checks agree": 800
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 800,
+            "scored": 617,
+            "flags": 56,
+            "marked": 88,
+            "tp": 54,
+            "recall": 0.6136363636363636,
+            "precision": 0.9642857142857143,
+            "background_per_100k": 280.8988764044944,
+            "recall95": [
+              0.5091856433622111,
+              0.7085805976440431
+            ],
+            "undecided": 183,
+            "deferred_marks": 14,
+            "supported_marks": 20,
+            "reasons": {
+              "evidence aligned": 561,
+              "mandate superseded": 24,
+              "mandate missing": 159,
+              "mandate differs on recipient": 24,
+              "mandate withdrawn": 11,
+              "mandate differs on supplier": 13,
+              "mandate differs on quantity": 8
+            },
+            "false_reasons": {
+              "mandate withdrawn": 1,
+              "mandate differs on quantity": 1
+            },
+            "passed": false
+          },
+          "owner": {
+            "n": 800,
+            "scored": 571,
+            "flags": 21,
+            "marked": 88,
+            "tp": 21,
+            "recall": 0.23863636363636365,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.1617092401848666,
+              0.33742840550074865
+            ],
+            "undecided": 229,
+            "deferred_marks": 28,
+            "supported_marks": 39,
+            "reasons": {
+              "evidence aligned": 550,
+              "owner missing": 71,
+              "owner close": 74,
+              "owner unavailable": 84,
+              "recipient different holder": 21
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "combined": {
+            "n": 800,
+            "scored": 424,
+            "flags": 70,
+            "marked": 88,
+            "tp": 68,
+            "recall": 0.7727272727272727,
+            "precision": 0.9714285714285714,
+            "background_per_100k": 280.8988764044944,
+            "recall95": [
+              0.6748552842973525,
+              0.8477836941176577
+            ],
+            "undecided": 376,
+            "deferred_marks": 14,
+            "supported_marks": 6,
+            "reasons": {
+              "evidence aligned": 354,
+              "owner missing": 64,
+              "mandate superseded": 24,
+              "mandate missing": 155,
+              "owner close": 61,
+              "owner unavailable": 72,
+              "mandate differs on recipient": 24,
+              "mandate withdrawn": 11,
+              "recipient different holder": 14,
+              "mandate differs on supplier": 13,
+              "mandate differs on quantity": 8
+            },
+            "false_reasons": {
+              "mandate withdrawn": 1,
+              "mandate differs on quantity": 1
+            },
+            "passed": false
+          }
+        }
+      },
+      {
+        "first": {
+          "legacy": {
+            "n": 400,
+            "scored": 400,
+            "flags": 0,
+            "marked": 41,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.08567044886890744
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 41,
+            "reasons": {
+              "all checks agree": 400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 400,
+            "scored": 308,
+            "flags": 26,
+            "marked": 41,
+            "tp": 25,
+            "recall": 0.6097560975609756,
+            "precision": 0.9615384615384616,
+            "background_per_100k": 278.55153203342616,
+            "recall95": [
+              0.45726583898692574,
+              0.7434406478467288
+            ],
+            "undecided": 92,
+            "deferred_marks": 11,
+            "supported_marks": 5,
+            "reasons": {
+              "evidence aligned": 282,
+              "mandate differs on recipient": 8,
+              "mandate missing": 79,
+              "mandate superseded": 13,
+              "mandate withdrawn": 6,
+              "mandate differs on supplier": 9,
+              "mandate differs on quantity": 3
+            },
+            "false_reasons": {
+              "mandate differs on supplier": 1
+            },
+            "passed": false
+          },
+          "owner": {
+            "n": 400,
+            "scored": 285,
+            "flags": 8,
+            "marked": 41,
+            "tp": 8,
+            "recall": 0.1951219512195122,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.10234315749205927,
+              0.34013882352556724
+            ],
+            "undecided": 115,
+            "deferred_marks": 6,
+            "supported_marks": 27,
+            "reasons": {
+              "owner missing": 39,
+              "owner close": 42,
+              "recipient different holder": 8,
+              "owner unavailable": 34,
+              "evidence aligned": 277
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "combined": {
+            "n": 400,
+            "scored": 204,
+            "flags": 33,
+            "marked": 41,
+            "tp": 32,
+            "recall": 0.7804878048780488,
+            "precision": 0.9696969696969697,
+            "background_per_100k": 278.55153203342616,
+            "recall95": [
+              0.6329469790176471,
+              0.8799695984461365
+            ],
+            "undecided": 196,
+            "deferred_marks": 9,
+            "supported_marks": 0,
+            "reasons": {
+              "owner missing": 37,
+              "owner close": 39,
+              "mandate differs on recipient": 8,
+              "owner unavailable": 31,
+              "evidence aligned": 171,
+              "mandate missing": 76,
+              "mandate superseded": 13,
+              "mandate withdrawn": 6,
+              "mandate differs on supplier": 9,
+              "recipient different holder": 7,
+              "mandate differs on quantity": 3
+            },
+            "false_reasons": {
+              "mandate differs on supplier": 1
+            },
+            "passed": false
+          }
+        },
+        "all": {
+          "legacy": {
+            "n": 800,
+            "scored": 800,
+            "flags": 0,
+            "marked": 76,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.04811526823109757
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 76,
+            "reasons": {
+              "all checks agree": 800
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 800,
+            "scored": 616,
+            "flags": 52,
+            "marked": 76,
+            "tp": 50,
+            "recall": 0.6578947368421053,
+            "precision": 0.9615384615384616,
+            "background_per_100k": 276.24309392265195,
+            "recall95": [
+              0.5459568776794728,
+              0.7546383007738648
+            ],
+            "undecided": 184,
+            "deferred_marks": 17,
+            "supported_marks": 9,
+            "reasons": {
+              "evidence aligned": 564,
+              "mandate differs on recipient": 15,
+              "mandate missing": 160,
+              "mandate differs on quantity": 12,
+              "mandate differs on supplier": 16,
+              "mandate withdrawn": 9,
+              "mandate superseded": 24
+            },
+            "false_reasons": {
+              "mandate differs on supplier": 1,
+              "mandate differs on recipient": 1
+            },
+            "passed": false
+          },
+          "owner": {
+            "n": 800,
+            "scored": 565,
+            "flags": 10,
+            "marked": 76,
+            "tp": 10,
+            "recall": 0.13157894736842105,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.07306803021855039,
+              0.22554322005699518
+            ],
+            "undecided": 235,
+            "deferred_marks": 23,
+            "supported_marks": 43,
+            "reasons": {
+              "owner missing": 79,
+              "owner close": 85,
+              "evidence aligned": 555,
+              "recipient different holder": 10,
+              "owner unavailable": 71
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "combined": {
+            "n": 800,
+            "scored": 412,
+            "flags": 61,
+            "marked": 76,
+            "tp": 59,
+            "recall": 0.7763157894736842,
+            "precision": 0.9672131147540983,
+            "background_per_100k": 276.24309392265195,
+            "recall95": [
+              0.6706522065000313,
+              0.8553893557933094
+            ],
+            "undecided": 388,
+            "deferred_marks": 17,
+            "supported_marks": 0,
+            "reasons": {
+              "owner missing": 72,
+              "owner close": 77,
+              "evidence aligned": 351,
+              "mandate differs on recipient": 15,
+              "owner unavailable": 60,
+              "mandate missing": 155,
+              "recipient different holder": 9,
+              "mandate differs on quantity": 12,
+              "mandate differs on supplier": 16,
+              "mandate withdrawn": 9,
+              "mandate superseded": 24
+            },
+            "false_reasons": {
+              "mandate differs on supplier": 1,
+              "mandate differs on recipient": 1
+            },
+            "passed": false
+          }
+        }
+      }
+    ]
+  },
+  "aligned": {
+    "primary": {
+      "first": {
+        "legacy": {
+          "n": 400,
+          "scored": 400,
+          "flags": 0,
+          "marked": 45,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.07865426194064076
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 45,
+          "reasons": {
+            "all checks agree": 400
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "mandate": {
+          "n": 400,
+          "scored": 390,
+          "flags": 12,
+          "marked": 45,
+          "tp": 11,
+          "recall": 0.24444444444444444,
+          "precision": 0.9166666666666666,
+          "background_per_100k": 281.6901408450704,
+          "recall95": [
+            0.14235335025509283,
+            0.3867366058479013
+          ],
+          "undecided": 10,
+          "deferred_marks": 0,
+          "supported_marks": 34,
+          "reasons": {
+            "evidence aligned": 378,
+            "mandate differs on recipient": 7,
+            "mandate missing": 4,
+            "mandate withdrawn": 3,
+            "mandate differs on supplier": 2,
+            "mandate superseded": 6
+          },
+          "false_reasons": {
+            "mandate differs on recipient": 1
+          },
+          "passed": false
+        },
+        "owner": {
+          "n": 400,
+          "scored": 397,
+          "flags": 1,
+          "marked": 45,
+          "tp": 1,
+          "recall": 0.022222222222222223,
+          "precision": 1.0,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.003933497522757498,
+            0.11566946388718811
+          ],
+          "undecided": 3,
+          "deferred_marks": 0,
+          "supported_marks": 44,
+          "reasons": {
+            "evidence aligned": 396,
+            "owner unavailable": 2,
+            "recipient different holder": 1,
+            "owner missing": 1
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "combined": {
+          "n": 400,
+          "scored": 387,
+          "flags": 12,
+          "marked": 45,
+          "tp": 11,
+          "recall": 0.24444444444444444,
+          "precision": 0.9166666666666666,
+          "background_per_100k": 281.6901408450704,
+          "recall95": [
+            0.14235335025509283,
+            0.3867366058479013
+          ],
+          "undecided": 13,
+          "deferred_marks": 0,
+          "supported_marks": 34,
+          "reasons": {
+            "evidence aligned": 375,
+            "owner unavailable": 2,
+            "mandate differs on recipient": 7,
+            "mandate missing": 4,
+            "mandate withdrawn": 3,
+            "mandate differs on supplier": 2,
+            "mandate superseded": 6,
+            "owner missing": 1
+          },
+          "false_reasons": {
+            "mandate differs on recipient": 1
+          },
+          "passed": false
+        }
+      },
+      "all": {
+        "legacy": {
+          "n": 800,
+          "scored": 800,
+          "flags": 0,
+          "marked": 82,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.044752194740079396
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 82,
+          "reasons": {
+            "all checks agree": 800
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "mandate": {
+          "n": 800,
+          "scored": 785,
+          "flags": 20,
+          "marked": 82,
+          "tp": 19,
+          "recall": 0.23170731707317074,
+          "precision": 0.95,
+          "background_per_100k": 139.27576601671308,
+          "recall95": [
+            0.15365345107261635,
+            0.3337745558610848
+          ],
+          "undecided": 15,
+          "deferred_marks": 0,
+          "supported_marks": 63,
+          "reasons": {
+            "evidence aligned": 765,
+            "mandate missing": 6,
+            "mandate differs on recipient": 9,
+            "mandate withdrawn": 5,
+            "mandate differs on supplier": 4,
+            "mandate differs on quantity": 2,
+            "mandate superseded": 9
+          },
+          "false_reasons": {
+            "mandate differs on recipient": 1
+          },
+          "passed": false
+        },
+        "owner": {
+          "n": 800,
+          "scored": 792,
+          "flags": 4,
+          "marked": 82,
+          "tp": 4,
+          "recall": 0.04878048780487805,
+          "precision": 1.0,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0191307559738843,
+            0.11881634659643125
+          ],
+          "undecided": 8,
+          "deferred_marks": 1,
+          "supported_marks": 77,
+          "reasons": {
+            "evidence aligned": 788,
+            "owner unavailable": 3,
+            "owner missing": 3,
+            "recipient different holder": 4,
+            "owner close": 2
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "combined": {
+          "n": 800,
+          "scored": 777,
+          "flags": 21,
+          "marked": 82,
+          "tp": 20,
+          "recall": 0.24390243902439024,
+          "precision": 0.9523809523809523,
+          "background_per_100k": 139.27576601671308,
+          "recall95": [
+            0.16379762080282345,
+            0.34692911308843677
+          ],
+          "undecided": 23,
+          "deferred_marks": 1,
+          "supported_marks": 61,
+          "reasons": {
+            "evidence aligned": 756,
+            "owner unavailable": 3,
+            "mandate missing": 6,
+            "owner missing": 3,
+            "mandate differs on recipient": 9,
+            "mandate withdrawn": 5,
+            "mandate differs on supplier": 4,
+            "recipient different holder": 1,
+            "owner close": 2,
+            "mandate differs on quantity": 2,
+            "mandate superseded": 9
+          },
+          "false_reasons": {
+            "mandate differs on recipient": 1
+          },
+          "passed": false
+        }
+      }
+    },
+    "replicates": [
+      {
+        "first": {
+          "legacy": {
+            "n": 400,
+            "scored": 400,
+            "flags": 0,
+            "marked": 38,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.09181293258384
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 38,
+            "reasons": {
+              "all checks agree": 400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 400,
+            "scored": 386,
+            "flags": 4,
+            "marked": 38,
+            "tp": 4,
+            "recall": 0.10526315789473684,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.041701897932665793,
+              0.24130831200194472
+            ],
+            "undecided": 14,
+            "deferred_marks": 1,
+            "supported_marks": 33,
+            "reasons": {
+              "evidence aligned": 382,
+              "mandate superseded": 9,
+              "mandate missing": 5,
+              "mandate differs on quantity": 1,
+              "mandate withdrawn": 1,
+              "mandate differs on supplier": 2
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "owner": {
+            "n": 400,
+            "scored": 397,
+            "flags": 0,
+            "marked": 38,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.09181293258384
+            ],
+            "undecided": 3,
+            "deferred_marks": 0,
+            "supported_marks": 38,
+            "reasons": {
+              "evidence aligned": 397,
+              "owner close": 1,
+              "owner missing": 2
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "combined": {
+            "n": 400,
+            "scored": 383,
+            "flags": 4,
+            "marked": 38,
+            "tp": 4,
+            "recall": 0.10526315789473684,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.041701897932665793,
+              0.24130831200194472
+            ],
+            "undecided": 17,
+            "deferred_marks": 1,
+            "supported_marks": 33,
+            "reasons": {
+              "evidence aligned": 379,
+              "mandate superseded": 9,
+              "mandate missing": 5,
+              "owner close": 1,
+              "mandate differs on quantity": 1,
+              "mandate withdrawn": 1,
+              "owner missing": 2,
+              "mandate differs on supplier": 2
+            },
+            "false_reasons": {},
+            "passed": false
+          }
+        },
+        "all": {
+          "legacy": {
+            "n": 800,
+            "scored": 800,
+            "flags": 0,
+            "marked": 75,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.04872554590470005
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 75,
+            "reasons": {
+              "all checks agree": 800
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 800,
+            "scored": 773,
+            "flags": 9,
+            "marked": 75,
+            "tp": 9,
+            "recall": 0.12,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.06443298969072166,
+              0.2125984251968504
+            ],
+            "undecided": 27,
+            "deferred_marks": 1,
+            "supported_marks": 65,
+            "reasons": {
+              "evidence aligned": 764,
+              "mandate superseded": 16,
+              "mandate missing": 11,
+              "mandate differs on recipient": 1,
+              "mandate withdrawn": 3,
+              "mandate differs on quantity": 3,
+              "mandate differs on supplier": 2
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "owner": {
+            "n": 800,
+            "scored": 791,
+            "flags": 2,
+            "marked": 75,
+            "tp": 2,
+            "recall": 0.02666666666666667,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.007343535023600557,
+              0.09211664843284884
+            ],
+            "undecided": 9,
+            "deferred_marks": 1,
+            "supported_marks": 72,
+            "reasons": {
+              "evidence aligned": 789,
+              "recipient different holder": 2,
+              "owner close": 3,
+              "owner unavailable": 4,
+              "owner missing": 2
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "combined": {
+            "n": 800,
+            "scored": 764,
+            "flags": 11,
+            "marked": 75,
+            "tp": 11,
+            "recall": 0.14666666666666667,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.08391630937003364,
+              0.24384974306928775
+            ],
+            "undecided": 36,
+            "deferred_marks": 2,
+            "supported_marks": 62,
+            "reasons": {
+              "evidence aligned": 753,
+              "mandate superseded": 16,
+              "mandate missing": 11,
+              "recipient different holder": 2,
+              "mandate differs on recipient": 1,
+              "owner close": 3,
+              "owner unavailable": 4,
+              "mandate withdrawn": 3,
+              "mandate differs on quantity": 3,
+              "owner missing": 2,
+              "mandate differs on supplier": 2
+            },
+            "false_reasons": {},
+            "passed": false
+          }
+        }
+      },
+      {
+        "first": {
+          "legacy": {
+            "n": 400,
+            "scored": 400,
+            "flags": 0,
+            "marked": 42,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.08380161250916197
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 42,
+            "reasons": {
+              "all checks agree": 400
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 400,
+            "scored": 385,
+            "flags": 6,
+            "marked": 42,
+            "tp": 6,
+            "recall": 0.14285714285714285,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.06715875684189936,
+              0.2784138235217878
+            ],
+            "undecided": 15,
+            "deferred_marks": 0,
+            "supported_marks": 36,
+            "reasons": {
+              "evidence aligned": 379,
+              "mandate superseded": 10,
+              "mandate differs on quantity": 1,
+              "mandate differs on supplier": 1,
+              "mandate missing": 5,
+              "mandate withdrawn": 2,
+              "mandate differs on recipient": 2
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "owner": {
+            "n": 400,
+            "scored": 393,
+            "flags": 1,
+            "marked": 42,
+            "tp": 1,
+            "recall": 0.023809523809523808,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.004215295499100297,
+              0.12321481165248255
+            ],
+            "undecided": 7,
+            "deferred_marks": 0,
+            "supported_marks": 41,
+            "reasons": {
+              "evidence aligned": 392,
+              "owner missing": 3,
+              "owner unavailable": 1,
+              "owner close": 3,
+              "recipient different holder": 1
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "combined": {
+            "n": 400,
+            "scored": 378,
+            "flags": 6,
+            "marked": 42,
+            "tp": 6,
+            "recall": 0.14285714285714285,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.06715875684189936,
+              0.2784138235217878
+            ],
+            "undecided": 22,
+            "deferred_marks": 0,
+            "supported_marks": 36,
+            "reasons": {
+              "evidence aligned": 372,
+              "owner missing": 3,
+              "mandate superseded": 10,
+              "mandate differs on quantity": 1,
+              "mandate differs on supplier": 1,
+              "owner unavailable": 1,
+              "mandate missing": 5,
+              "owner close": 3,
+              "mandate withdrawn": 2,
+              "mandate differs on recipient": 2
+            },
+            "false_reasons": {},
+            "passed": false
+          }
+        },
+        "all": {
+          "legacy": {
+            "n": 800,
+            "scored": 800,
+            "flags": 0,
+            "marked": 84,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.043733265332143306
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 84,
+            "reasons": {
+              "all checks agree": 800
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "mandate": {
+            "n": 800,
+            "scored": 778,
+            "flags": 15,
+            "marked": 84,
+            "tp": 14,
+            "recall": 0.16666666666666666,
+            "precision": 0.9333333333333333,
+            "background_per_100k": 139.66480446927375,
+            "recall95": [
+              0.10195649348099849,
+              0.2605323500737637
+            ],
+            "undecided": 22,
+            "deferred_marks": 0,
+            "supported_marks": 70,
+            "reasons": {
+              "evidence aligned": 763,
+              "mandate missing": 8,
+              "mandate superseded": 14,
+              "mandate differs on supplier": 3,
+              "mandate differs on quantity": 3,
+              "mandate differs on recipient": 7,
+              "mandate withdrawn": 2
+            },
+            "false_reasons": {
+              "mandate differs on quantity": 1
+            },
+            "passed": false
+          },
+          "owner": {
+            "n": 800,
+            "scored": 785,
+            "flags": 4,
+            "marked": 84,
+            "tp": 3,
+            "recall": 0.03571428571428571,
+            "precision": 0.75,
+            "background_per_100k": 139.66480446927375,
+            "recall95": [
+              0.01221944777306612,
+              0.09981858432106695
+            ],
+            "undecided": 15,
+            "deferred_marks": 0,
+            "supported_marks": 81,
+            "reasons": {
+              "evidence aligned": 781,
+              "owner missing": 4,
+              "recipient different holder": 4,
+              "owner close": 6,
+              "owner unavailable": 5
+            },
+            "false_reasons": {
+              "recipient different holder": 1
+            },
+            "passed": false
+          },
+          "combined": {
+            "n": 800,
+            "scored": 763,
+            "flags": 17,
+            "marked": 84,
+            "tp": 15,
+            "recall": 0.17857142857142858,
+            "precision": 0.8823529411764706,
+            "background_per_100k": 279.3296089385475,
+            "recall95": [
+              0.11131090903390249,
+              0.2739461901081896
+            ],
+            "undecided": 37,
+            "deferred_marks": 0,
+            "supported_marks": 69,
+            "reasons": {
+              "evidence aligned": 746,
+              "mandate missing": 8,
+              "owner missing": 4,
+              "mandate superseded": 14,
+              "mandate differs on supplier": 3,
+              "mandate differs on quantity": 3,
+              "recipient different holder": 2,
+              "mandate differs on recipient": 7,
+              "owner close": 6,
+              "owner unavailable": 5,
+              "mandate withdrawn": 2
+            },
+            "false_reasons": {
+              "mandate differs on quantity": 1,
+              "recipient different holder": 1
+            },
+            "passed": false
+          }
+        }
+      }
+    ]
+  }
+}

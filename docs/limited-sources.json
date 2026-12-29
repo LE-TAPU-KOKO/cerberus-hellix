@@ -1,0 +1,26 @@
+{
+  "nfunswnb15": {
+    "url": "https://api.kaggle.com/v1/datasets/download/dhoogla/nfunswnb15",
+    "file": "NF-UNSW-NB15.parquet",
+    "bytes": 17493582,
+    "sha256": "52d88c98a31220b61b391f25a0ab7602ffc246fdfe0df9e6ba989e64dbc9268e"
+  },
+  "nftoniot": {
+    "url": "https://api.kaggle.com/v1/datasets/download/dhoogla/nftoniot",
+    "file": "NF-ToN-IoT.parquet",
+    "bytes": 9491578,
+    "sha256": "6b98ba3619fa66f8eb3ea91d67a00af0405e73dea93f37b4e84b706c46c59e55"
+  },
+  "nfbotiot": {
+    "url": "https://api.kaggle.com/v1/datasets/download/dhoogla/nfbotiot",
+    "file": "NF-BoT-IoT.parquet",
+    "bytes": 2251385,
+    "sha256": "0490e1afaf070592619a6c1fca2f34acb96952106a130501267042a18337adfc"
+  },
+  "nf-cse-cic-ids2018": {
+    "url": "https://api.kaggle.com/v1/datasets/download/dhoogla/nf-cse-cic-ids2018",
+    "file": "NF-CSE-CIC-IDS2018.parquet",
+    "bytes": 61777852,
+    "sha256": "3f698d6f8c1673afcc77262d98d8433bdf419ee31f567eb026518c5a074e2bdf"
+  }
+}

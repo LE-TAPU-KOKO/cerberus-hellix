@@ -1,0 +1,17 @@
+# 0.14 | Local protocol before outcome scoring
+
+The archive schemas, readme and a sample row were inspected. No external preregistration. Freeze rules before computing target performance. Report failures and abstentions. No enforcement.
+
+## Transfer
+
+Use Imhof and Wallimann's three-firm coalition summaries. Split Swiss coalition identifiers by SHA-256 modulo five (0–2 train, 3 calibration, 4 holdout). Evaluate all Japanese and Italian rows without refitting. Compare a balanced logistic model on mean3cvbid alone to balanced logistic and random forest models on the 36 common screens. Exclude IDs, country, project count and outcome from predictors. Median-impute nonfinite inputs using training rows. Standardize for logistic regression. Use 300 trees, minimum leaf 5, balanced classes, seed 14. Per model use strict exceedance of the higher 99th percentile on calibration negatives. Report hits, false alerts, average precision and strata of up to five projects. These are historical cartel-period labels. Even the sparse stratum already aggregates bids.
+
+Separately test Toloka relevance-2 gold tasks. Select five distinct workers by deterministic hash of task and worker, exclude tasks without five unambiguous worker answers. Compare simple majority with a fixed three-source quorum. Repeat each individual answer five extra times and invert each one- and two-worker subset. Report flips, errors and recovery conditional on an initially unanimous correct panel. This tests pooling on real human judgments under artificial perturbations. No worker is presumed malicious.
+
+## Signed policy
+
+Five locally pinned sources attest independent control maps and prior witness audits. Resolve common upstream roots transitively before counting votes. Require three distinct groups to corroborate the same supplier conflict, or adverse history for a role completing a 2–5 person time-ordered approval cycle. A cycle by itself cannot warrant review. A clean decision requires reliable positive coverage, no dissent and earlier support. Preserve 0.12 decisions and display 0.13 separately. Test omitted control, incomplete provenance, correlated operators, stale and transplanted evidence, closed and broken rings, and compromised majorities.
+
+Each run uses 120 independent groups. One focal first payment per group, 0–4 earlier approvals. One in five focal payments is marked in expectation, split equally between omitted ownership and a 3–5 person ring with adverse history. 5% of incidents have no observable conflict. Ordinary cases include a 0.5% incidental controller overlap and 4% benign completed cycles. Other ordinary groups have no chain or a broken chain. Profiles use 0, 2, or 3 falsely reassuring issuers, two issuers copying a third root, or independent 30% report loss. Three seeds per profile (1400, 1401, 1402). Pair events across profiles. Compare 0.13, map quorum alone and full policy. Include earlier approvals separately, report first-time payers with no prior witness appearance separately and never count unresolved as detection. Targets per run for focal payments are at least 80% recall, at most 1% ordinary reviews and at least 80% decisions. Stress all placements of up to three dishonest reports with both favorable and adverse misstatements.
+
+Simulated actions do not represent unseen deployments. No external source has the joint signed approval histories required for end-to-end validation.

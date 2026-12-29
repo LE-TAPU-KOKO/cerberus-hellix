@@ -1,0 +1,12 @@
+{
+  "coalitions.zip": {
+    "url": "https://data.mendeley.com/public-api/zip/x8jwmbcpgn/download/1",
+    "bytes": 4964850,
+    "sha256": "0e7d11825cee66fc35aa972cd9e9bb3ba63116581bd266b035ca88880ae5db99"
+  },
+  "relevance.zip": {
+    "url": "https://tlk.s3.yandex.net/dataset/crowd-kit/relevance-2.zip",
+    "bytes": 2753627,
+    "sha256": "0d8b5c4ffdb042cc1435ac20933bcf3218310e0bcc6dd27baef5bcfe64973bef"
+  }
+}

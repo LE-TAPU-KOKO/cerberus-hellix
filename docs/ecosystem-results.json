@@ -1,0 +1,43 @@
+[
+  {
+    "source": "https://github.com/mitmproxy/mitmproxy/blob/4422de24fe8bc6e1729144975a002656f1a02134/test/mitmproxy/data/flows/successful_log.har",
+    "sha256": "b3c61f878a0392977abb3aa3dad475da05ef261f4302bd94cc57a1a8737377ca",
+    "events": 4,
+    "investigations": 2,
+    "outcomes": [
+      "Inconclusive",
+      "Inconclusive"
+    ]
+  },
+  {
+    "source": "https://github.com/mitmproxy/mitmproxy/blob/4422de24fe8bc6e1729144975a002656f1a02134/test/mitmproxy/data/flows/error_log.har",
+    "sha256": "f2e82b67b92de7ae91c01e1019b2967205b174b6802b3c66b89dfed29132363a",
+    "events": 3,
+    "investigations": 2,
+    "outcomes": [
+      "Inconclusive",
+      "Inconclusive"
+    ]
+  },
+  {
+    "source": "https://github.com/mitmproxy/mitmproxy/blob/4422de24fe8bc6e1729144975a002656f1a02134/test/mitmproxy/data/flows/incomplete_log.har",
+    "sha256": "e1cad5aee8cfeefd098d148691d1dc01f4d875ed786f55f979af6681f655cbeb",
+    "events": 4,
+    "investigations": 4,
+    "outcomes": [
+      "Inconclusive",
+      "Inconclusive",
+      "Inconclusive",
+      "Inconclusive"
+    ]
+  },
+  {
+    "source": "https://github.com/open-telemetry/opentelemetry-proto/blob/0373fe874d44dc914aff4d7e9bc1e064d4a10a50/examples/trace.json",
+    "sha256": "f8f2870852b247f734a53ca7f022d4d942bd29732df54440494948af181bd373",
+    "linked_spans": 1,
+    "investigations": 1,
+    "outcomes": [
+      "Inconclusive"
+    ]
+  }
+]

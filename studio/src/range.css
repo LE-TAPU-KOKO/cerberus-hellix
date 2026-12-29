@@ -1,0 +1,775 @@
+.rxBanner {
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 24px;
+  padding: 32px 5%;
+  color: white;
+  background:
+    radial-gradient(ellipse at 79% 20%, #735feb 0%, transparent 47%),
+    linear-gradient(110deg, #191d49, #352d89 65%, #5540ce);
+}
+.rxBanner:before,
+.rxIllustration:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(currentColor 0.8px, transparent 1px) center/17px
+    17px;
+  opacity: 0.15;
+}
+.rxBanner:before {
+  mask-image: linear-gradient(90deg, transparent 24%, black);
+}
+.rxBanner h1 {
+  font-size: clamp(36px, 4vw, 54px);
+  margin: 7px 0;
+}
+.rxBanner p {
+  color: #e4e2ff;
+  max-width: 430px;
+  font-size: 16px;
+  margin-bottom: 21px;
+}
+.rxKicker,
+.rxMeta,
+.rxMeta b,
+.rxPath,
+.rxPath span,
+.rxDone,
+.rxInfo small,
+.rxIntro span,
+.rxPrivacy,
+.rxBar,
+.rxChange,
+.rxData strong {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.rxKicker {
+  letter-spacing: 0.17em;
+  font-size: 11px;
+  font-weight: 800;
+  color: #cdcbff;
+}
+.rxBanner a.pSolid {
+  background: white;
+  color: #392fa1;
+  border-color: white;
+  padding: 12px 19px;
+}
+.rxBanner a.pSolid:hover {
+  color: #221c70;
+  background: #eeeefe;
+  transform: translateY(-2px);
+}
+.rxDiagram {
+  width: 41%;
+  height: 240px;
+  position: relative;
+  flex: none;
+}
+.rxCenter,
+.rxDiagram span,
+.rxTracks,
+.rxTracks:before,
+.rxTracks:after {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid #ffffff44;
+  border-radius: 50%;
+}
+.rxTracks {
+  width: 80%;
+  height: 84%;
+  transform: translate(-50%, -50%) rotate(-1deg);
+}
+.rxTracks:before,
+.rxTracks:after {
+  content: "";
+  height: 78%;
+  width: 138%;
+  transform: translate(-50%, -50%) rotate(-24deg);
+  border-color: #ffffff2b;
+}
+.rxTracks:after {
+  transform: translate(-50%, -50%) rotate(24deg);
+}
+.rxCenter,
+.rxDiagram span {
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 32px #15144b4d;
+  background: linear-gradient(145deg, #a29aff, #5643c8 65%);
+  width: 46px;
+  height: 46px;
+  border-radius: 15px;
+}
+.rxCenter {
+  width: 94px;
+  height: 94px;
+  border-radius: 30px;
+  box-shadow:
+    0 0 0 12px #ffffff10,
+    0 0 0 26px #ffffff0a,
+    0 18px 50px #1e10544d;
+  background: linear-gradient(135deg, white, #dcdfff);
+  color: #4738be;
+}
+.rxIntro {
+  margin: 30px 0 18px;
+  flex-wrap: wrap;
+}
+.rxIntro h2,
+.rxResult h2,
+.rxSaved h2 {
+  font-size: 23px;
+}
+.rxIntro span,
+.rxPrivacy {
+  color: var(--muted);
+  font-size: 12px;
+}
+.rxRooms {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.rxRooms a,
+.rxDevice {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px #1d205204;
+}
+.rxRooms a {
+  width: 100%;
+  display: block;
+  color: var(--room);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+.rxIllustration,
+.rxWaiting > div,
+.rxGuide,
+.rxProduct > div,
+.rxAmounts button[aria-pressed="true"],
+.rxChange {
+  color: var(--room);
+  background: color-mix(in srgb, var(--room) 8%, white);
+}
+.rxRooms a:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 32px #25195412;
+}
+.rxIllustration {
+  isolation: isolate;
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+}
+.rxIllustration span {
+  position: absolute;
+  top: 16px;
+  left: 20px;
+  font: 600 12px var(--mono);
+}
+.rxArt {
+  width: 100%;
+  max-width: 320px;
+  display: block;
+  margin: auto;
+  color: var(--room);
+}
+.rxInfo {
+  padding: 17px 22px 20px;
+  display: flex;
+  flex-direction: column;
+}
+.rxInfo strong {
+  font-size: 19px;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+  font-weight: 800;
+}
+.rxInfo p {
+  margin: 4px 0 13px;
+  font-weight: 500;
+  min-height: 3.3em;
+}
+.rxInfo small {
+  color: var(--room);
+  font-size: 12px;
+}
+.rxPlay {
+  --primary: var(--room);
+  --tint: color-mix(in srgb, var(--room) 7%, white);
+}
+.rxCrumb,
+.rxTitle,
+.rxAfter,
+.rxResult .pRow,
+.rxSaved .pRow {
+  flex-wrap: wrap;
+}
+.rxCrumb {
+  margin-bottom: 20px;
+}
+.rxCrumb button {
+  font-size: 13px;
+  color: var(--muted);
+  padding: 6px;
+}
+.rxSteps {
+  margin: 24px 0 20px;
+  list-style: none;
+  padding: 0;
+  display: flex;
+}
+.rxSteps li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 750;
+  color: var(--muted);
+  font-size: 13px;
+}
+.rxSteps li:not(:last-child) {
+  flex: 1;
+}
+.rxSteps li:not(:last-child):after {
+  content: "";
+  height: 1px;
+  background: #dfe0ee;
+  flex: 1;
+  margin: 0 14px;
+}
+.rxSteps i {
+  font-style: normal;
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  background: white;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+}
+.rxSteps :is([data-past="true"], [aria-current]) {
+  color: var(--room);
+}
+.rxSteps :is([data-past="true"], [aria-current]) i {
+  color: white;
+  background: var(--room);
+  border-color: transparent;
+}
+.rxGuide {
+  padding: 14px 20px;
+  border-radius: 14px;
+  display: flex;
+  gap: 11px;
+  margin-bottom: 20px;
+  align-items: flex-start;
+}
+.rxGuide svg {
+  flex: none;
+  margin-top: 2px;
+}
+.rxGuide p {
+  color: var(--ink);
+  margin: 1px 0 0;
+}
+.rxWorkbench {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  gap: 24px;
+  align-items: start;
+  scroll-margin: 16px;
+}
+.rxWorkbench > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.rxDevice {
+  padding-bottom: 23px;
+}
+.rxBar {
+  background: var(--room);
+  color: white;
+  font-weight: 800;
+  font-size: 18px;
+  padding: 16px 24px;
+  gap: 10px;
+}
+.rxBar small {
+  color: #fffe;
+  font-size: 10px;
+  margin-left: auto;
+  letter-spacing: 0.1em;
+}
+.rxScreen,
+.rxLab,
+.rxBatch {
+  padding: 23px;
+}
+.rxBalance,
+.rxInvoice,
+.rxProduct {
+  padding: 20px 22px;
+  border-radius: 14px;
+  background: var(--tint);
+  margin-bottom: 12px;
+}
+.rxBalance {
+  background:
+    radial-gradient(circle at right top, #867ffd, transparent 70%),
+    linear-gradient(125deg, #22205a, #4033ad);
+  color: white;
+}
+.rxBalance strong,
+.rxInvoice strong,
+.rxProduct strong {
+  display: block;
+  font-size: 32px;
+  letter-spacing: -0.045em;
+  margin: 1px 0;
+}
+.rxBalance small {
+  color: #dad9ff;
+}
+.rxProduct {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.rxProduct > div {
+  display: grid;
+  place-items: center;
+  min-width: 76px;
+  aspect-ratio: 1;
+  background: white;
+  border-radius: 12px;
+}
+.rxProduct strong {
+  font-size: 20px;
+}
+.rxData {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 0;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.rxData > span {
+  color: var(--muted);
+}
+.rxData small {
+  display: block;
+}
+.rxData strong,
+.rxData code {
+  text-align: right;
+  max-width: 62%;
+  white-space: normal;
+}
+.rxScreen label,
+.rxLog label {
+  display: block;
+  font-weight: 700;
+  font-size: 13px;
+  margin-top: 17px;
+}
+.rxScreen select,
+.rxLog select,
+.rxAmounts button {
+  background: white;
+  border: 1px solid #dcddec;
+  color: var(--ink);
+  border-radius: 10px;
+  padding: 11px 12px;
+  width: 100%;
+  font: inherit;
+  font-size: 14px;
+  text-overflow: ellipsis;
+}
+.rxScreen select,
+.rxLog select {
+  text-align: left;
+  margin-top: 6px;
+  height: 46px;
+}
+.rxAmounts {
+  display: flex;
+  gap: 10px;
+  margin-top: 7px;
+}
+.rxAmounts button[aria-pressed="true"] {
+  border-color: var(--room);
+  box-shadow: inset 0 0 0 0.5px var(--room);
+}
+.rxPlay button.rxAction,
+.rxDone {
+  color: white;
+  background: var(--room);
+  padding: 14px;
+  font-weight: 800;
+  border-radius: 12px;
+  width: 100%;
+  justify-content: center;
+  margin-top: 20px;
+}
+.rxPlay .rxDevice :is(.rxAction, .rxDone) {
+  width: calc(100% - 46px);
+  margin: 0 auto;
+}
+.rxPlay button:disabled {
+  opacity: 0.58;
+  cursor: default;
+}
+.rxPlay button.rxAction:enabled:hover {
+  background: color-mix(in srgb, var(--room), black 18%);
+}
+.rxDone {
+  color: var(--room);
+  background: var(--tint);
+  font-size: 13px;
+}
+.rxColumn button.rxDiscard {
+  margin: 13px auto;
+  color: var(--muted);
+  font-size: 13px;
+}
+.rxLab {
+  text-align: center;
+}
+.rxLab h2 {
+  justify-content: center;
+  margin: 14px 0;
+}
+.rxLab p,
+.rxBatch p {
+  margin: 6px auto;
+}
+.rxBatch .pSolid {
+  margin-top: 17px;
+  width: 100%;
+}
+.rxFlow {
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+}
+.rxFlow button {
+  padding: 7px;
+}
+.rxWaiting {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  align-content: center;
+  min-height: 344px;
+}
+.rxWaiting > div {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 78px;
+  height: 78px;
+  outline: 1px dashed color-mix(in srgb, var(--room) 27%, white);
+  outline-offset: 9px;
+}
+.rxWaiting strong {
+  margin: 28px 0 2px;
+  font-size: 17px;
+}
+.rxWaiting p {
+  max-width: 310px;
+}
+.rxPrivacy {
+  padding-top: 16px;
+  margin-top: 18px;
+  border-top: 1px solid var(--border);
+  align-items: baseline;
+}
+.rxPrivacy svg {
+  flex: none;
+  align-self: start;
+  margin-top: 2px;
+}
+.rxControls {
+  margin: 14px 0;
+}
+.rxControls button,
+.rxToggle {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.rxRecords {
+  padding-left: 12px;
+  margin-top: 18px;
+}
+.rxRecord {
+  position: relative;
+  border-left: 2px solid var(--border);
+  padding: 0 0 16px 19px;
+  display: flex;
+  gap: 8px;
+  align-items: start;
+}
+.rxRecord:before {
+  position: absolute;
+  content: "";
+  height: 9px;
+  width: 9px;
+  background: var(--room);
+  border-radius: 50%;
+  left: -5.5px;
+  top: 6px;
+  box-shadow: 0 0 0 4px var(--tint);
+}
+.rxRecord:last-child {
+  border-color: transparent;
+  padding-bottom: 0;
+}
+.rxRecord details {
+  flex: 1;
+  min-width: 0;
+}
+.rxRecord summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: start;
+}
+.rxRecord summary > svg {
+  flex: none;
+  margin-top: 3px;
+}
+.rxRecord details[open] summary > svg {
+  transform: rotate(180deg);
+}
+.rxRecord summary p {
+  color: var(--ink);
+  margin: 3px 0;
+  font-size: 13px;
+}
+.rxMeta,
+.rxPath,
+.rxChange,
+.rxResult .pActions {
+  flex-wrap: wrap;
+}
+.rxMeta {
+  font-size: 12px;
+}
+.rxMeta span {
+  font-weight: 800;
+  color: var(--room);
+}
+.rxMeta b {
+  color: #007461;
+  gap: 3px;
+}
+.rxMeta code,
+.rxFacts {
+  color: var(--muted);
+}
+.rxFacts {
+  font-size: 12px;
+  margin: 7px 0;
+  padding: 9px;
+  background: #f6f7fb;
+  border-radius: 9px;
+}
+.rxRecord .rxToggle {
+  font-size: 12px;
+  color: var(--room);
+}
+.rxRecord.removed .rxMeta b {
+  color: #a0440a;
+}
+.rxRecord.removed p {
+  text-decoration: line-through;
+}
+.rxResult h2,
+.rxSaved h2 {
+  margin: 16px 0 8px;
+}
+.rxResult details,
+.rxSaved details,
+.rxResult .pActions,
+.rxAfter,
+.rxPath {
+  margin-top: 18px;
+}
+.rxResult summary,
+.rxSaved summary {
+  cursor: pointer;
+  font-weight: 750;
+  color: var(--primary);
+}
+.rxPath code,
+.rxPath span,
+.rxChange {
+  padding: 6px 9px;
+  border-radius: 7px;
+  font-size: 12px;
+  background: var(--pane);
+  color: var(--ink);
+}
+.rxChange {
+  font-weight: 800;
+}
+.rxAfter a {
+  margin-left: auto;
+}
+@media (max-width: 960px) {
+  .pHeader .pNav {
+    gap: 11px;
+  }
+  .pHeader .pNav a {
+    font-size: 13px;
+    padding-inline: 0;
+  }
+  .pHeader .pNav svg {
+    display: none;
+  }
+  .rxRooms {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .rxWorkbench {
+    gap: 15px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  }
+  .rxRecord {
+    flex-direction: column;
+  }
+  .rxRecord details {
+    width: 100%;
+  }
+}
+@media (max-width: 800px) {
+  .rxWorkbench {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .rxBanner p {
+    font-size: 14px;
+  }
+  .rxDiagram {
+    height: 190px;
+  }
+  .rxSteps li {
+    flex: 1;
+    text-align: center;
+    flex-direction: column;
+    font-size: 12px;
+    gap: 5px;
+  }
+  .rxSteps li:after {
+    display: none;
+  }
+  .rxWaiting {
+    min-height: 215px;
+  }
+}
+@media (max-width: 620px) {
+  .rxBanner {
+    padding: 25px 21px;
+  }
+  .rxDiagram {
+    display: none;
+  }
+  .rxRooms {
+    grid-template-columns: 1fr;
+  }
+  .rxInfo p {
+    min-height: 0;
+  }
+  .rxCrumb,
+  .rxTitle,
+  .rxIntro {
+    gap: 6px;
+  }
+  .rxCrumb .pActions {
+    gap: 4px;
+  }
+  .rxGuide {
+    padding: 12px;
+  }
+  .rxLog h2,
+  .rxBar {
+    font-size: 16px;
+  }
+  .rxScreen,
+  .rxBatch,
+  .rxLab {
+    padding: 16px;
+  }
+  .rxProduct {
+    padding: 12px;
+    gap: 10px;
+  }
+  .rxProduct > div {
+    min-width: 54px;
+  }
+  .rxProduct strong {
+    font-size: 17px;
+  }
+  .rxData {
+    font-size: 12px;
+  }
+  .rxDone {
+    font-size: 11px;
+  }
+  .rxSteps {
+    margin: 17px 0;
+  }
+  .rxMeta {
+    gap: 5px;
+  }
+  .rxLog > .pRow,
+  .rxAfter {
+    flex-wrap: wrap;
+  }
+  .rxIntro h2 {
+    width: 100%;
+  }
+}
+@media (max-width: 400px) {
+  .pHeader .pNav {
+    gap: 4px;
+  }
+  .pHeader .pNav a {
+    font-size: 12px;
+  }
+  .rxCrumb :is(a, button) {
+    font-size: 11px;
+    gap: 3px;
+  }
+  .rxCrumb button {
+    padding: 3px;
+  }
+  .rxControls {
+    gap: 6px;
+  }
+  .rxControls button {
+    font-size: 12px;
+  }
+  .rxBar small {
+    font-size: 9px;
+  }
+}

@@ -1,0 +1,392 @@
+1
+00:00:00,000 --> 00:00:02,390
+A bank says a transfer was denied.
+
+2
+00:00:02,560 --> 00:00:04,830
+The customer sees a success message.
+
+3
+00:00:04,880 --> 00:00:07,310
+And the money has left the account.
+
+4
+00:00:07,620 --> 00:00:09,310
+Which record would you trust?
+
+5
+00:00:09,600 --> 00:00:12,800
+In the next few minutes, we'll investigate that question with Cerberus
+
+6
+00:00:12,800 --> 00:00:16,780
+Hellix. Then, we'll take one piece of evidence away and watch
+
+7
+00:00:16,780 --> 00:00:18,290
+the decision change.
+
+8
+00:00:18,600 --> 00:00:20,390
+There are three places to work.
+
+9
+00:00:20,820 --> 00:00:22,930
+Protect is where you monitor this computer.
+
+10
+00:00:23,320 --> 00:00:26,130
+Range is where you can repeat a controlled experiment.
+
+11
+00:00:26,340 --> 00:00:29,940
+And Studio lets you examine the technical evidence behind a decision.
+
+12
+00:00:29,940 --> 00:00:33,090
+Let's begin with real activity on this laptop.
+
+13
+00:00:33,220 --> 00:00:37,290
+In Protect, we check the selected source and choose Start Protection.
+
+14
+00:00:37,420 --> 00:00:40,370
+As the computer communicates, the graph updates.
+
+15
+00:00:40,620 --> 00:00:42,940
+Each group tells us something about the traffic,
+
+16
+00:00:42,940 --> 00:00:45,450
+such as the protocol or the remote port.
+
+17
+00:00:45,540 --> 00:00:49,030
+A spike on this chart might be a perfectly ordinary download.
+
+18
+00:00:49,100 --> 00:00:51,880
+On its own, it tells us very little about the person
+
+19
+00:00:51,880 --> 00:00:53,050
+behind a request.
+
+20
+00:00:53,420 --> 00:00:55,530
+Now, we stop and investigate.
+
+21
+00:00:55,680 --> 00:00:59,100
+The application closes the sensor and preserves a snapshot of the
+
+22
+00:00:59,100 --> 00:01:01,520
+session. We can inspect the counts,
+
+23
+00:01:01,520 --> 00:01:04,800
+review the evidence, and ask the assistant for a plain English
+
+24
+00:01:04,800 --> 00:01:07,970
+explanation. Notice the limits of this view.
+
+25
+00:01:08,060 --> 00:01:11,330
+We can't read an encrypted bank statement from a packet count.
+
+26
+00:01:11,360 --> 00:01:13,260
+To establish that a payment happened,
+
+27
+00:01:13,260 --> 00:01:15,590
+we need records from the systems involved.
+
+28
+00:01:15,720 --> 00:01:17,700
+That's where Range comes in.
+
+29
+00:01:17,700 --> 00:01:20,840
+The following bank is fictional, and the records are signed training
+
+30
+00:01:20,840 --> 00:01:25,100
+examples. We can safely repeat exactly the same transaction while
+
+31
+00:01:25,100 --> 00:01:27,790
+changing the evidence available to the investigator.
+
+32
+00:01:27,940 --> 00:01:29,670
+No real money will move.
+
+33
+00:01:29,800 --> 00:01:32,900
+Let's open Nova Bank and choose a transfer of 10,000
+
+34
+00:01:32,900 --> 00:01:35,470
+rupees. The recipient has changed.
+
+35
+00:01:35,540 --> 00:01:38,750
+We start the simulation, then confirm the transfer.
+
+36
+00:01:38,820 --> 00:01:41,940
+On the right, the timeline tells the story one source at
+
+37
+00:01:41,940 --> 00:01:44,170
+a time. A request arrives.
+
+38
+00:01:44,340 --> 00:01:46,790
+A detector notices the different recipient.
+
+39
+00:01:46,860 --> 00:01:49,360
+The authorization service denies the transfer,
+
+40
+00:01:49,360 --> 00:01:52,250
+but the application accepts it anyway.
+
+41
+00:01:52,540 --> 00:01:55,190
+Here comes a web response with status 200.
+
+42
+00:01:55,520 --> 00:01:57,650
+Would you call that proof of a debit?
+
+43
+00:01:57,780 --> 00:02:00,450
+Think about what the web server actually knows.
+
+44
+00:02:00,600 --> 00:02:02,830
+It can tell us that it handled a request.
+
+45
+00:02:03,060 --> 00:02:06,470
+The ledger is the system that records the financial change.
+
+46
+00:02:06,480 --> 00:02:09,380
+And here, the audit entry records a debit for the same
+
+47
+00:02:09,380 --> 00:02:10,890
+amount and recipient.
+
+48
+00:02:11,180 --> 00:02:15,290
+Let's predict impact confirmed, then stop and investigate.
+
+49
+00:02:15,420 --> 00:02:18,560
+The verifier checks the signatures, the order of events,
+
+50
+00:02:18,560 --> 00:02:21,530
+and whether the records refer to the same action.
+
+51
+00:02:21,540 --> 00:02:25,450
+It also checks that the evidence comes from independent signing domains.
+
+52
+00:02:25,660 --> 00:02:29,060
+These checks connect the policy decision to the action and its
+
+53
+00:02:29,060 --> 00:02:32,540
+effect. Now, for the most important part of the experiment,
+
+54
+00:02:32,540 --> 00:02:35,090
+we'll withhold just the audit record.
+
+55
+00:02:35,140 --> 00:02:36,710
+The alert is still here.
+
+56
+00:02:36,740 --> 00:02:39,150
+The application still accepted the transfer.
+
+57
+00:02:39,280 --> 00:02:40,730
+But look at the result.
+
+58
+00:02:41,000 --> 00:02:44,590
+Attempted. The original debit hasn't been reversed.
+
+59
+00:02:44,760 --> 00:02:47,960
+What's changed is what an investigator can prove with the remaining
+
+60
+00:02:47,960 --> 00:02:50,590
+evidence. Let's restore the record.
+
+61
+00:02:51,120 --> 00:02:52,730
+Impact confirmed returns.
+
+62
+00:02:52,940 --> 00:02:55,970
+This time, we'll remove the application record instead.
+
+63
+00:02:56,140 --> 00:02:58,530
+The result is impact suspected.
+
+64
+00:02:58,860 --> 00:03:01,900
+We still see a debit, but one link between the decision
+
+65
+00:03:01,900 --> 00:03:03,750
+and the outcome is missing.
+
+66
+00:03:04,220 --> 00:03:06,910
+Restore everything and the original finding returns.
+
+67
+00:03:07,180 --> 00:03:09,850
+In Protect, we'll ask, what happened?
+
+68
+00:03:09,940 --> 00:03:13,390
+The assistant explains the result and points back to the records.
+
+69
+00:03:13,600 --> 00:03:15,480
+Open a citation to check it.
+
+70
+00:03:15,480 --> 00:03:17,310
+The assistant helps us navigate.
+
+71
+00:03:17,420 --> 00:03:20,670
+The verification rules remain responsible for the finding.
+
+72
+00:03:20,860 --> 00:03:23,450
+Now, let's take the same case into Studio.
+
+73
+00:03:23,620 --> 00:03:26,820
+The investigation desk shows the stages that ran and the evidence
+
+74
+00:03:26,820 --> 00:03:28,270
+each stage used.
+
+75
+00:03:28,320 --> 00:03:31,180
+The research view lets us compare what happens when a source
+
+76
+00:03:31,180 --> 00:03:35,020
+disappears. For a review, this is a useful question to ask
+
+77
+00:03:35,020 --> 00:03:38,550
+the audience. Which source would you remove and why?
+
+78
+00:03:38,620 --> 00:03:41,010
+There are other ways to test the same idea.
+
+79
+00:03:41,100 --> 00:03:44,090
+In Parcel, a harmless training file has a marker.
+
+80
+00:03:44,280 --> 00:03:47,210
+A matching fingerprint links it to a device inventory.
+
+81
+00:03:47,320 --> 00:03:50,110
+That still doesn't prove somebody opened the file.
+
+82
+00:03:50,220 --> 00:03:53,180
+In Keyline, we can check a first sign-in against device
+
+83
+00:03:53,180 --> 00:03:55,370
+enrollment and recent account recovery.
+
+84
+00:03:55,460 --> 00:03:58,900
+In Atlas Finance, we can see why two organizations with the
+
+85
+00:03:58,900 --> 00:04:01,810
+same owner may be weak witnesses for each other.
+
+86
+00:04:01,960 --> 00:04:06,170
+Finally, in Relay Lab, we label eight examples in two rounds.
+
+87
+00:04:06,200 --> 00:04:08,960
+The model uses the first answers to help choose the next
+
+88
+00:04:08,960 --> 00:04:12,610
+examples. A separate audit checks the resulting candidates.
+
+89
+00:04:12,840 --> 00:04:15,380
+Even when the student gets every label right,
+
+90
+00:04:15,380 --> 00:04:17,710
+the audit may release nothing for review.
+
+91
+00:04:17,820 --> 00:04:19,850
+That score belongs to the student.
+
+92
+00:04:19,880 --> 00:04:22,750
+It isn't a measure of accuracy on real attacks.
+
+93
+00:04:23,040 --> 00:04:24,750
+So, did the money move?
+
+94
+00:04:24,880 --> 00:04:29,230
+In our controlled banking example, the complete evidence supports that conclusion.
+
+95
+00:04:29,320 --> 00:04:32,870
+With only network activity, the answer would be unknown.
+
+96
+00:04:33,060 --> 00:04:35,190
+That's the principle behind Hellix.
+
+97
+00:04:35,360 --> 00:04:37,730
+Show the evidence, explain the decision,
+
+98
+00:04:37,740 --> 00:04:40,260
+and make it possible for someone else to test it.
+

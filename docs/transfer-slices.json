@@ -1,0 +1,630 @@
+{
+  "ECML": {
+    "all": {
+      "shared": {
+        "Valid": {
+          "rows": 35006,
+          "groups": 35006,
+          "flagged": 4010,
+          "row_rate": 0.11455179112152203,
+          "group_rate": 0.11455179112152203
+        },
+        "XPathInjection": {
+          "rows": 2279,
+          "groups": 2279,
+          "flagged": 1612,
+          "row_rate": 0.7073277753400614,
+          "group_rate": 0.7073277753400614
+        },
+        "OsCommanding": {
+          "rows": 1962,
+          "groups": 1244,
+          "flagged": 871,
+          "row_rate": 0.4439347604485219,
+          "group_rate": 0.4445337620578778
+        },
+        "LdapInjection": {
+          "rows": 2279,
+          "groups": 2279,
+          "flagged": 418,
+          "row_rate": 0.1834137779727951,
+          "group_rate": 0.1834137779727951
+        },
+        "SSI": {
+          "rows": 1856,
+          "groups": 1856,
+          "flagged": 1330,
+          "row_rate": 0.7165948275862069,
+          "group_rate": 0.7165948275862069
+        },
+        "PathTransversal": {
+          "rows": 2267,
+          "groups": 2051,
+          "flagged": 926,
+          "row_rate": 0.40846934274371416,
+          "group_rate": 0.4514870794734276
+        },
+        "SqlInjection": {
+          "rows": 2274,
+          "groups": 2274,
+          "flagged": 1420,
+          "row_rate": 0.6244503078276166,
+          "group_rate": 0.6244503078276166
+        },
+        "XSS": {
+          "rows": 1807,
+          "groups": 1730,
+          "flagged": 1332,
+          "row_rate": 0.7371333702268954,
+          "group_rate": 0.7254335260115607
+        }
+      },
+      "union": {
+        "Valid": {
+          "rows": 35006,
+          "groups": 35006,
+          "flagged": 1135,
+          "row_rate": 0.03242301319773753,
+          "group_rate": 0.03242301319773753
+        },
+        "XPathInjection": {
+          "rows": 2279,
+          "groups": 2279,
+          "flagged": 1527,
+          "row_rate": 0.6700307152259763,
+          "group_rate": 0.6700307152259763
+        },
+        "OsCommanding": {
+          "rows": 1962,
+          "groups": 1244,
+          "flagged": 601,
+          "row_rate": 0.30632008154943935,
+          "group_rate": 0.4364951768488746
+        },
+        "LdapInjection": {
+          "rows": 2279,
+          "groups": 2279,
+          "flagged": 271,
+          "row_rate": 0.11891180342255375,
+          "group_rate": 0.11891180342255375
+        },
+        "SSI": {
+          "rows": 1856,
+          "groups": 1856,
+          "flagged": 1286,
+          "row_rate": 0.6928879310344828,
+          "group_rate": 0.6928879310344828
+        },
+        "PathTransversal": {
+          "rows": 2267,
+          "groups": 2051,
+          "flagged": 931,
+          "row_rate": 0.4106749007498897,
+          "group_rate": 0.4539249146757679
+        },
+        "SqlInjection": {
+          "rows": 2274,
+          "groups": 2274,
+          "flagged": 1063,
+          "row_rate": 0.46745822339489884,
+          "group_rate": 0.46745822339489884
+        },
+        "XSS": {
+          "rows": 1807,
+          "groups": 1730,
+          "flagged": 1265,
+          "row_rate": 0.7000553403431101,
+          "group_rate": 0.6953757225433526
+        }
+      }
+    },
+    "before": {
+      "shared": {
+        "Valid": {
+          "rows": 27980,
+          "groups": 27980,
+          "flagged": 3205,
+          "row_rate": 0.11454610436025732,
+          "group_rate": 0.11454610436025732
+        },
+        "OsCommanding": {
+          "rows": 1549,
+          "groups": 986,
+          "flagged": 688,
+          "row_rate": 0.44415752098127825,
+          "group_rate": 0.4482758620689655
+        },
+        "LdapInjection": {
+          "rows": 1846,
+          "groups": 1846,
+          "flagged": 354,
+          "row_rate": 0.19176598049837487,
+          "group_rate": 0.19176598049837487
+        },
+        "XPathInjection": {
+          "rows": 1790,
+          "groups": 1790,
+          "flagged": 1267,
+          "row_rate": 0.7078212290502793,
+          "group_rate": 0.7078212290502793
+        },
+        "SSI": {
+          "rows": 1493,
+          "groups": 1493,
+          "flagged": 1055,
+          "row_rate": 0.7066309444072337,
+          "group_rate": 0.7066309444072337
+        },
+        "PathTransversal": {
+          "rows": 1856,
+          "groups": 1640,
+          "flagged": 743,
+          "row_rate": 0.40032327586206895,
+          "group_rate": 0.4530487804878049
+        },
+        "SqlInjection": {
+          "rows": 1788,
+          "groups": 1788,
+          "flagged": 1128,
+          "row_rate": 0.6308724832214765,
+          "group_rate": 0.6308724832214765
+        },
+        "XSS": {
+          "rows": 1480,
+          "groups": 1403,
+          "flagged": 1100,
+          "row_rate": 0.7432432432432432,
+          "group_rate": 0.729151817533856
+        }
+      },
+      "union": {
+        "Valid": {
+          "rows": 27980,
+          "groups": 27980,
+          "flagged": 906,
+          "row_rate": 0.03238027162258756,
+          "group_rate": 0.03238027162258756
+        },
+        "OsCommanding": {
+          "rows": 1549,
+          "groups": 986,
+          "flagged": 493,
+          "row_rate": 0.3182698515171078,
+          "group_rate": 0.4411764705882353
+        },
+        "LdapInjection": {
+          "rows": 1846,
+          "groups": 1846,
+          "flagged": 225,
+          "row_rate": 0.1218851570964247,
+          "group_rate": 0.1218851570964247
+        },
+        "XPathInjection": {
+          "rows": 1790,
+          "groups": 1790,
+          "flagged": 1199,
+          "row_rate": 0.6698324022346369,
+          "group_rate": 0.6698324022346369
+        },
+        "SSI": {
+          "rows": 1493,
+          "groups": 1493,
+          "flagged": 1024,
+          "row_rate": 0.6858673811118553,
+          "group_rate": 0.6858673811118553
+        },
+        "PathTransversal": {
+          "rows": 1856,
+          "groups": 1640,
+          "flagged": 749,
+          "row_rate": 0.4035560344827586,
+          "group_rate": 0.45670731707317075
+        },
+        "SqlInjection": {
+          "rows": 1788,
+          "groups": 1788,
+          "flagged": 860,
+          "row_rate": 0.4809843400447427,
+          "group_rate": 0.4809843400447427
+        },
+        "XSS": {
+          "rows": 1480,
+          "groups": 1403,
+          "flagged": 1035,
+          "row_rate": 0.6993243243243243,
+          "group_rate": 0.6935138987883107
+        }
+      }
+    },
+    "after": {
+      "shared": {
+        "Valid": {
+          "rows": 27980,
+          "groups": 27980,
+          "flagged": 214,
+          "row_rate": 0.007648320228734811,
+          "group_rate": 0.007648320228734811
+        },
+        "OsCommanding": {
+          "rows": 1549,
+          "groups": 986,
+          "flagged": 153,
+          "row_rate": 0.0987734021949645,
+          "group_rate": 0.15517241379310345
+        },
+        "LdapInjection": {
+          "rows": 1846,
+          "groups": 1846,
+          "flagged": 26,
+          "row_rate": 0.014084507042253521,
+          "group_rate": 0.014084507042253521
+        },
+        "XPathInjection": {
+          "rows": 1790,
+          "groups": 1790,
+          "flagged": 737,
+          "row_rate": 0.411731843575419,
+          "group_rate": 0.411731843575419
+        },
+        "SSI": {
+          "rows": 1493,
+          "groups": 1493,
+          "flagged": 981,
+          "row_rate": 0.6570663094440723,
+          "group_rate": 0.6570663094440723
+        },
+        "PathTransversal": {
+          "rows": 1856,
+          "groups": 1640,
+          "flagged": 295,
+          "row_rate": 0.15894396551724138,
+          "group_rate": 0.1798780487804878
+        },
+        "SqlInjection": {
+          "rows": 1788,
+          "groups": 1788,
+          "flagged": 662,
+          "row_rate": 0.37024608501118567,
+          "group_rate": 0.37024608501118567
+        },
+        "XSS": {
+          "rows": 1480,
+          "groups": 1403,
+          "flagged": 1051,
+          "row_rate": 0.7101351351351352,
+          "group_rate": 0.6942266571632216
+        }
+      },
+      "union": {
+        "Valid": {
+          "rows": 27980,
+          "groups": 27980,
+          "flagged": 322,
+          "row_rate": 0.011508220157255182,
+          "group_rate": 0.011508220157255182
+        },
+        "OsCommanding": {
+          "rows": 1549,
+          "groups": 986,
+          "flagged": 320,
+          "row_rate": 0.2065848934796643,
+          "group_rate": 0.32454361054766734
+        },
+        "LdapInjection": {
+          "rows": 1846,
+          "groups": 1846,
+          "flagged": 88,
+          "row_rate": 0.047670639219934995,
+          "group_rate": 0.047670639219934995
+        },
+        "XPathInjection": {
+          "rows": 1790,
+          "groups": 1790,
+          "flagged": 1094,
+          "row_rate": 0.6111731843575419,
+          "group_rate": 0.6111731843575419
+        },
+        "SSI": {
+          "rows": 1493,
+          "groups": 1493,
+          "flagged": 996,
+          "row_rate": 0.667113194909578,
+          "group_rate": 0.667113194909578
+        },
+        "PathTransversal": {
+          "rows": 1856,
+          "groups": 1640,
+          "flagged": 571,
+          "row_rate": 0.3076508620689655,
+          "group_rate": 0.34817073170731705
+        },
+        "SqlInjection": {
+          "rows": 1788,
+          "groups": 1788,
+          "flagged": 745,
+          "row_rate": 0.4166666666666667,
+          "group_rate": 0.4166666666666667
+        },
+        "XSS": {
+          "rows": 1480,
+          "groups": 1403,
+          "flagged": 1008,
+          "row_rate": 0.6810810810810811,
+          "group_rate": 0.6742694226657163
+        }
+      }
+    }
+  },
+  "WordPress": {
+    "all": {
+      "shared": {
+        "normal": {
+          "rows": 12136,
+          "groups": 1054,
+          "flagged": 1602,
+          "row_rate": 0.13200395517468688,
+          "group_rate": 0.33206831119544594
+        },
+        "rce": {
+          "rows": 4172,
+          "groups": 472,
+          "flagged": 2274,
+          "row_rate": 0.5450623202301055,
+          "group_rate": 0.548728813559322
+        },
+        "fileinclusion-ldf": {
+          "rows": 6290,
+          "groups": 821,
+          "flagged": 4565,
+          "row_rate": 0.7257551669316376,
+          "group_rate": 0.7222898903775883
+        },
+        "xss": {
+          "rows": 8625,
+          "groups": 1247,
+          "flagged": 7922,
+          "row_rate": 0.9184927536231884,
+          "group_rate": 0.9494787489975942
+        },
+        "sqli": {
+          "rows": 69631,
+          "groups": 12693,
+          "flagged": 69001,
+          "row_rate": 0.990952305725898,
+          "group_rate": 0.9876309777042465
+        },
+        "bruteforce": {
+          "rows": 7568,
+          "groups": 2,
+          "flagged": 0,
+          "row_rate": 0.0,
+          "group_rate": 0.0
+        }
+      },
+      "union": {
+        "normal": {
+          "rows": 12136,
+          "groups": 1054,
+          "flagged": 2625,
+          "row_rate": 0.21629861568885958,
+          "group_rate": 0.5104364326375711
+        },
+        "rce": {
+          "rows": 4172,
+          "groups": 472,
+          "flagged": 2255,
+          "row_rate": 0.5405081495685522,
+          "group_rate": 0.461864406779661
+        },
+        "fileinclusion-ldf": {
+          "rows": 6290,
+          "groups": 821,
+          "flagged": 5477,
+          "row_rate": 0.8707472178060414,
+          "group_rate": 0.8282582216808769
+        },
+        "xss": {
+          "rows": 8625,
+          "groups": 1247,
+          "flagged": 7695,
+          "row_rate": 0.8921739130434783,
+          "group_rate": 0.9318364073777065
+        },
+        "sqli": {
+          "rows": 69631,
+          "groups": 12693,
+          "flagged": 68762,
+          "row_rate": 0.9875199264695322,
+          "group_rate": 0.985267470259198
+        },
+        "bruteforce": {
+          "rows": 7568,
+          "groups": 2,
+          "flagged": 0,
+          "row_rate": 0.0,
+          "group_rate": 0.0
+        }
+      }
+    },
+    "before": {
+      "shared": {
+        "normal": {
+          "rows": 6502,
+          "groups": 835,
+          "flagged": 1263,
+          "row_rate": 0.19424792371577976,
+          "group_rate": 0.3317365269461078
+        },
+        "rce": {
+          "rows": 3437,
+          "groups": 380,
+          "flagged": 1786,
+          "row_rate": 0.5196392202502182,
+          "group_rate": 0.5368421052631579
+        },
+        "fileinclusion-ldf": {
+          "rows": 5009,
+          "groups": 651,
+          "flagged": 3639,
+          "row_rate": 0.7264923138350968,
+          "group_rate": 0.7235023041474654
+        },
+        "xss": {
+          "rows": 7109,
+          "groups": 1012,
+          "flagged": 6472,
+          "row_rate": 0.910395273596849,
+          "group_rate": 0.9535573122529645
+        },
+        "sqli": {
+          "rows": 55902,
+          "groups": 10194,
+          "flagged": 55404,
+          "row_rate": 0.9910915530750242,
+          "group_rate": 0.9878359819501668
+        },
+        "bruteforce": {
+          "rows": 7080,
+          "groups": 1,
+          "flagged": 0,
+          "row_rate": 0.0,
+          "group_rate": 0.0
+        }
+      },
+      "union": {
+        "normal": {
+          "rows": 6502,
+          "groups": 835,
+          "flagged": 2109,
+          "row_rate": 0.32436173485081515,
+          "group_rate": 0.511377245508982
+        },
+        "rce": {
+          "rows": 3437,
+          "groups": 380,
+          "flagged": 1873,
+          "row_rate": 0.5449519930171661,
+          "group_rate": 0.46578947368421053
+        },
+        "fileinclusion-ldf": {
+          "rows": 5009,
+          "groups": 651,
+          "flagged": 4329,
+          "row_rate": 0.8642443601517269,
+          "group_rate": 0.8233486943164362
+        },
+        "xss": {
+          "rows": 7109,
+          "groups": 1012,
+          "flagged": 6254,
+          "row_rate": 0.8797299198199465,
+          "group_rate": 0.9337944664031621
+        },
+        "sqli": {
+          "rows": 55902,
+          "groups": 10194,
+          "flagged": 55186,
+          "row_rate": 0.9871918714893921,
+          "group_rate": 0.9853835589562487
+        },
+        "bruteforce": {
+          "rows": 7080,
+          "groups": 1,
+          "flagged": 0,
+          "row_rate": 0.0,
+          "group_rate": 0.0
+        }
+      }
+    },
+    "after": {
+      "shared": {
+        "normal": {
+          "rows": 6502,
+          "groups": 835,
+          "flagged": 245,
+          "row_rate": 0.03768071362657644,
+          "group_rate": 0.06347305389221557
+        },
+        "rce": {
+          "rows": 3437,
+          "groups": 380,
+          "flagged": 479,
+          "row_rate": 0.13936572592377072,
+          "group_rate": 0.11052631578947368
+        },
+        "fileinclusion-ldf": {
+          "rows": 5009,
+          "groups": 651,
+          "flagged": 152,
+          "row_rate": 0.030345378319025753,
+          "group_rate": 0.03225806451612903
+        },
+        "xss": {
+          "rows": 7109,
+          "groups": 1012,
+          "flagged": 1770,
+          "row_rate": 0.24898016598677733,
+          "group_rate": 0.20059288537549408
+        },
+        "sqli": {
+          "rows": 55902,
+          "groups": 10194,
+          "flagged": 45941,
+          "row_rate": 0.8218131730528425,
+          "group_rate": 0.8097900725917206
+        },
+        "bruteforce": {
+          "rows": 7080,
+          "groups": 1,
+          "flagged": 0,
+          "row_rate": 0.0,
+          "group_rate": 0.0
+        }
+      },
+      "union": {
+        "normal": {
+          "rows": 6502,
+          "groups": 835,
+          "flagged": 190,
+          "row_rate": 0.02922177791448785,
+          "group_rate": 0.05389221556886228
+        },
+        "rce": {
+          "rows": 3437,
+          "groups": 380,
+          "flagged": 226,
+          "row_rate": 0.06575501891184173,
+          "group_rate": 0.04736842105263158
+        },
+        "fileinclusion-ldf": {
+          "rows": 5009,
+          "groups": 651,
+          "flagged": 139,
+          "row_rate": 0.02775004991016171,
+          "group_rate": 0.029185867895545316
+        },
+        "xss": {
+          "rows": 7109,
+          "groups": 1012,
+          "flagged": 85,
+          "row_rate": 0.011956674637783092,
+          "group_rate": 0.009881422924901186
+        },
+        "sqli": {
+          "rows": 55902,
+          "groups": 10194,
+          "flagged": 33258,
+          "row_rate": 0.5949339916282065,
+          "group_rate": 0.5768098881695115
+        },
+        "bruteforce": {
+          "rows": 7080,
+          "groups": 1,
+          "flagged": 0,
+          "row_rate": 0.0,
+          "group_rate": 0.0
+        }
+      }
+    }
+  }
+}

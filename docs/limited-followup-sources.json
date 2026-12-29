@@ -1,0 +1,27 @@
+{
+  "ctu": {
+    "url": "https://api.kaggle.com/v1/datasets/download/dhoogla/ctu13",
+    "bytes": 106892232,
+    "sha256": "dc559eebdddd49f524ca43da9556246ae2932dea0f34e44c5e15b9a425767411"
+  },
+  "zeek": {
+    "url": "https://api.kaggle.com/v1/datasets/download/srifqi/iot-23-cleaned-data",
+    "bytes": 16700354,
+    "sha256": "fb29a04c91d594b522593e85c5e79d038dbc97c09636d248d44302d052582715"
+  },
+  "cic": {
+    "url": "https://api.kaggle.com/v1/datasets/download/dhoogla/cicids2017",
+    "bytes": 237925705,
+    "sha256": "26483cdbf9128e4689e0a6907e8f3c4a1d36541bf186021a253c14026282a0e5"
+  },
+  "hikari": {
+    "url": "https://api.kaggle.com/v1/datasets/download/kk0105/allflowmeter-hikari2021",
+    "bytes": 77148573,
+    "sha256": "cdc605aaeb52adae9dc3a75886ca6d3c41e06aafe649809a5847483cc85ba75d"
+  },
+  "bccc": {
+    "url": "https://api.kaggle.com/v1/datasets/download/dhoogla/bccc-cpacket-cloud-ddos-2024",
+    "bytes": 25963229,
+    "sha256": "fa080e740d9f5827c25e3347e250b68d48a98f20cf8d625260a4bf0306b46b3b"
+  }
+}

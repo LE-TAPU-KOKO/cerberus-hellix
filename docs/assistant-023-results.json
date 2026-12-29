@@ -1,0 +1,147 @@
+{
+  "set": "English developer prompts, no production accuracy claim",
+  "correct": 28,
+  "total": 28,
+  "rows": [
+    {
+      "question": "Where do I begin monitoring?",
+      "expected": "start_monitoring",
+      "predicted": "start_monitoring"
+    },
+    {
+      "question": "Help me start my first scan",
+      "expected": "start_monitoring",
+      "predicted": "start_monitoring"
+    },
+    {
+      "question": "Can you read encrypted pages?",
+      "expected": "capture_scope",
+      "predicted": "capture_scope"
+    },
+    {
+      "question": "Which sites can Hellix see?",
+      "expected": "capture_scope",
+      "predicted": "capture_scope"
+    },
+    {
+      "question": "Is anything stored on my computer?",
+      "expected": "storage_privacy",
+      "predicted": "storage_privacy"
+    },
+    {
+      "question": "Can I delete a saved session?",
+      "expected": "storage_privacy",
+      "predicted": "storage_privacy"
+    },
+    {
+      "question": "Is the demo real?",
+      "expected": "simulation",
+      "predicted": "simulation"
+    },
+    {
+      "question": "Can I try an example investigation?",
+      "expected": "simulation",
+      "predicted": "simulation"
+    },
+    {
+      "question": "Did I get hacked today?",
+      "expected": "summary",
+      "predicted": "summary"
+    },
+    {
+      "question": "Summarize the findings for me",
+      "expected": "summary",
+      "predicted": "summary"
+    },
+    {
+      "question": "Please put that in plain English",
+      "expected": "simple",
+      "predicted": "simple"
+    },
+    {
+      "question": "Explain this to a beginner",
+      "expected": "simple",
+      "predicted": "simple"
+    },
+    {
+      "question": "How can you prove that?",
+      "expected": "evidence",
+      "predicted": "evidence"
+    },
+    {
+      "question": "Which records back up the conclusion?",
+      "expected": "evidence",
+      "predicted": "evidence"
+    },
+    {
+      "question": "Would removing the ledger change the result?",
+      "expected": "missing_sources",
+      "predicted": "missing_sources"
+    },
+    {
+      "question": "How would missing evidence affect things?",
+      "expected": "missing_sources",
+      "predicted": "missing_sources"
+    },
+    {
+      "question": "Explain your pipeline to an engineer",
+      "expected": "technical",
+      "predicted": "technical"
+    },
+    {
+      "question": "Which models did you run?",
+      "expected": "technical",
+      "predicted": "technical"
+    },
+    {
+      "question": "What triggered those rules?",
+      "expected": "rules",
+      "predicted": "rules"
+    },
+    {
+      "question": "List the detections",
+      "expected": "rules",
+      "predicted": "rules"
+    },
+    {
+      "question": "How should I fix the problem?",
+      "expected": "next_steps",
+      "predicted": "next_steps"
+    },
+    {
+      "question": "What do you recommend I do next?",
+      "expected": "next_steps",
+      "predicted": "next_steps"
+    },
+    {
+      "question": "Tell me the number of packets",
+      "expected": "traffic",
+      "predicted": "traffic"
+    },
+    {
+      "question": "Were any connections dropped?",
+      "expected": "traffic",
+      "predicted": "traffic"
+    },
+    {
+      "question": "Give me tomorrow's weather forecast",
+      "expected": "unknown",
+      "predicted": "unknown"
+    },
+    {
+      "question": "Recommend a film",
+      "expected": "unknown",
+      "predicted": "unknown"
+    },
+    {
+      "question": "Compute 15 plus 12",
+      "expected": "unknown",
+      "predicted": "unknown"
+    },
+    {
+      "question": "Tell me a fun fact about turtles",
+      "expected": "unknown",
+      "predicted": "unknown"
+    }
+  ]
+}

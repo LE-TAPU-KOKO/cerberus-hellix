@@ -1,0 +1,128 @@
+.toolAttach label,
+.toolAttach input {
+  margin: 10px 0;
+  min-width: 0;
+}
+.toolLine,
+.toolSummary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.toolSummary {
+  width: 100%;
+  border: 1px solid var(--edge);
+  background: var(--pane);
+  border-radius: 9px;
+  padding: 13px;
+  justify-content: flex-start;
+  text-align: left;
+  margin: 16px 0;
+}
+.toolSummary span {
+  flex: 1;
+}
+.toolSummary svg,
+.toolLine a,
+.ruleLevel {
+  color: var(--accent);
+}
+.stageGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+  gap: 10px;
+}
+.stageGrid button {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: 5px 10px;
+  border-radius: 10px;
+  background: var(--pane);
+  border: 1px solid var(--edge);
+  text-align: left;
+  padding: 14px;
+}
+.stageGrid button small {
+  grid-column: 2;
+}
+.stageGrid button[data-state="done"] code {
+  color: #53bf9a;
+}
+.stageGrid button[data-state="running"] strong {
+  color: var(--accent);
+}
+.stageGrid button[aria-pressed="true"] {
+  border-color: var(--accent);
+}
+.stageNote,
+.ruleCard {
+  margin: 12px 0;
+  padding: 14px;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+}
+.ruleLevel {
+  font: 12px var(--mono);
+  text-transform: uppercase;
+}
+.ruleCard .pipeLinks {
+  margin: 8px 0;
+}
+.toolView code {
+  display: block;
+  margin: 8px 0;
+}
+.toolView pre,
+.recipe textarea {
+  display: block;
+  background: var(--bg);
+  color: var(--soft);
+  padding: 10px;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  width: 100%;
+  font: 12px var(--mono);
+  white-space: pre-wrap;
+}
+.recipe select {
+  width: auto;
+}
+.safeReport {
+  padding: 25px;
+  color: #111827;
+  background: #fff;
+  line-height: 1.6;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+.safeReport h2 {
+  margin-top: 15px;
+}
+.pipeline .safeReport p {
+  white-space: pre-line;
+  color: #29364b;
+}
+.safeReport small {
+  color: #455567;
+}
+@media print {
+  body:has(.safeReport) *:not(:has(.safeReport), .safeReport, .safeReport *) {
+    display: none !important;
+  }
+  body:has(.safeReport),
+  body:has(.safeReport) *:has(.safeReport) {
+    display: block !important;
+    background: white !important;
+    overflow: visible !important;
+    width: 100% !important;
+    padding: 0 !important;
+    border: none !important;
+  }
+  .safeReport h3 {
+    break-after: avoid;
+  }
+  .safeReport {
+    padding: 0;
+  }
+}

@@ -1,0 +1,44 @@
+CERBERUS HELLIX    /    REVIEW I    /    INTRUSION DETECTION
+
+Extract the whole ZIP to a fresh writable folder. On a second laptop test
+the sound, the video and Protect.cmd before entering the room. Keep the
+printed report. No extra printing is required.
+
+1. Read Start-Here.pdf. The first page is the opening story.
+2. Open Hellix-IDS.pptx. Slides 1 to 3 introduce the project.
+3. Play Hellix-IDS.mp4 locally with sound. Captions are already visible.
+   00:51   Normal timetable access
+   00:59   First refusal
+   01:12   Three refusals but only two different pages
+   01:18   Suspected unauthorized access
+   01:38   Outcome and next steps
+   01:57   Open the actual HTTP response
+   02:14   Studio and the model score
+   02:27   Second test
+4. Use slide 7 for the conclusion or slide 10 for the live test.
+5. Practise.html runs offline in a browser. Try the ten short questions.
+   Viva-Guide.pdf contains all sixty questions. Page 11 is a worksheet.
+   Printed-Report-Notes.pdf explains the earlier banking example.
+
+LIVE TEST
+
+Stop any previous monitoring and close the older Hellix console before
+running this version. Use the fresh portable app. Do not overwrite an old
+installation with saved work. The optional installer is unsigned.
+
+Open Hellix-0.25 / Protect.cmd. Keep the console running.
+On Overview choose Intrusion detection lab above the 3D illustration.
+Choose Start monitoring inside the lab. The separate Start protection
+button on Overview is for network metadata and is not part of this test.
+Open My timetable, Grade editor twice, Exam papers, then Student records.
+Complete the restricted requests within one minute. Point out the alert.
+Stop & investigate. Ask What happened? Click the final reference.
+Show the same case in Studio. Close with Ctrl+C in the console when done.
+
+No sign-in, packet capture, online model or real school is required.
+Use a private laptop. Local history is unencrypted. Keep the ZIP clean.
+If the console is blocked by policy, use the film. No need to disable
+security features. See the app's READ ME.txt for Windows prerequisites.
+The narration uses ElevenLabs. The browser walkthrough was automated.
+The access rule runs on live local server responses. No student data,
+successful break-in or attack against a third party was involved.

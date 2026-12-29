@@ -1,0 +1,592 @@
+{
+  "source": {
+    "evidence": 4147992,
+    "split": [
+      {
+        "organizations": 2664,
+        "incidents": 176911
+      },
+      {
+        "organizations": 874,
+        "incidents": 59063
+      },
+      {
+        "organizations": 862,
+        "incidents": 67246
+      }
+    ]
+  },
+  "policies": {
+    "none": {
+      "n": 67246,
+      "scored": 67246,
+      "flags": 17,
+      "marked": 14715,
+      "tp": 1,
+      "recall": 6.795786612300373e-05,
+      "precision": 0.058823529411764705,
+      "background_per_100k": 30.458205630960766,
+      "ap": 0.26296959662496033,
+      "recall95": [
+        1.1996024221728096e-05,
+        0.0003848830345215904
+      ],
+      "asked": 0,
+      "answered": 0,
+      "selected_marks": 0,
+      "background_asked": 0,
+      "brier": 0.1695815117851816,
+      "ece": 0.03903121917645475,
+      "cutoff": 0.3448416401713557,
+      "conformal": {
+        "coverage": 0.9600124914493056,
+        "class_coverage": [
+          0.9996954179436904,
+          0.818348623853211
+        ],
+        "singleton": 14467,
+        "empty": 0,
+        "double": 52779,
+        "singleton_error": 0.1858712932881731
+      },
+      "organizations": {
+        "both_classes": 291,
+        "meet_screen": 0,
+        "macro_recall": 5.542622769094335e-05,
+        "macro_background": 0.0017473354182966285
+      },
+      "detector": 0,
+      "first": {
+        "n": 862,
+        "scored": 862,
+        "flags": 0,
+        "marked": 172,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.23818520207825933,
+        "recall95": [
+          0.0,
+          0.021846934968744597
+        ],
+        "asked": 0,
+        "answered": 0,
+        "selected_marks": 0,
+        "background_asked": 0,
+        "brier": 0.16035230908681317,
+        "ece": 0.04161280513043128
+      }
+    },
+    "random": {
+      "n": 67246,
+      "scored": 67246,
+      "flags": 257,
+      "marked": 14715,
+      "tp": 183,
+      "recall": 0.012436289500509684,
+      "precision": 0.7120622568093385,
+      "background_per_100k": 140.86920104319356,
+      "ap": 0.2550514830997483,
+      "recall95": [
+        0.010768638118478484,
+        0.014358447969600618
+      ],
+      "asked": 13141,
+      "answered": 13141,
+      "selected_marks": 2903,
+      "background_asked": 10238,
+      "brier": 0.17499334079053133,
+      "ece": 0.05419992887328739,
+      "cutoff": 0.5133643979789151,
+      "conformal": {
+        "coverage": 0.9171697944859174,
+        "class_coverage": [
+          0.9535512364127848,
+          0.7872918790349983
+        ],
+        "singleton": 19534,
+        "empty": 0,
+        "double": 47712,
+        "singleton_error": 0.2851438517456742
+      },
+      "organizations": {
+        "both_classes": 291,
+        "meet_screen": 0,
+        "macro_recall": 0.008259766666267978,
+        "macro_background": 0.002492996416524876
+      },
+      "detector": 9076,
+      "first": {
+        "n": 862,
+        "scored": 862,
+        "flags": 2,
+        "marked": 172,
+        "tp": 1,
+        "recall": 0.005813953488372093,
+        "precision": 0.5,
+        "background_per_100k": 144.92753623188406,
+        "ap": 0.24457044224904825,
+        "recall95": [
+          0.0010270174299284191,
+          0.03219379038801682
+        ],
+        "asked": 72,
+        "answered": 72,
+        "selected_marks": 15,
+        "background_asked": 57,
+        "brier": 0.16040030101997102,
+        "ece": 0.04175422339880511
+      }
+    },
+    "entropy": {
+      "n": 67246,
+      "scored": 67246,
+      "flags": 462,
+      "marked": 14715,
+      "tp": 310,
+      "recall": 0.021066938498131158,
+      "precision": 0.670995670995671,
+      "background_per_100k": 289.3529534941273,
+      "ap": 0.25362739201975515,
+      "recall95": [
+        0.018868529136600948,
+        0.02351534976865203
+      ],
+      "asked": 13141,
+      "answered": 13141,
+      "selected_marks": 2796,
+      "background_asked": 10345,
+      "brier": 0.17802909854881363,
+      "ece": 0.06376893942351676,
+      "cutoff": 0.5133643979789151,
+      "conformal": {
+        "coverage": 0.8979121434732177,
+        "class_coverage": [
+          0.9258533056671299,
+          0.7981651376146789
+        ],
+        "singleton": 20935,
+        "empty": 0,
+        "double": 46311,
+        "singleton_error": 0.32791975161213277
+      },
+      "organizations": {
+        "both_classes": 291,
+        "meet_screen": 2,
+        "macro_recall": 0.022606896574170053,
+        "macro_background": 0.002839762892090084
+      },
+      "detector": 6333,
+      "first": {
+        "n": 862,
+        "scored": 862,
+        "flags": 15,
+        "marked": 172,
+        "tp": 11,
+        "recall": 0.06395348837209303,
+        "precision": 0.7333333333333333,
+        "background_per_100k": 579.7101449275362,
+        "ap": 0.2921463821144286,
+        "recall95": [
+          0.03608213881071923,
+          0.11087739749923245
+        ],
+        "asked": 89,
+        "answered": 89,
+        "selected_marks": 31,
+        "background_asked": 58,
+        "brier": 0.15574951707241774,
+        "ece": 0.05527529224865458
+      }
+    },
+    "risk": {
+      "n": 67246,
+      "scored": 67246,
+      "flags": 462,
+      "marked": 14715,
+      "tp": 310,
+      "recall": 0.021066938498131158,
+      "precision": 0.670995670995671,
+      "background_per_100k": 289.3529534941273,
+      "ap": 0.25362739201975515,
+      "recall95": [
+        0.018868529136600948,
+        0.02351534976865203
+      ],
+      "asked": 13141,
+      "answered": 13141,
+      "selected_marks": 2796,
+      "background_asked": 10345,
+      "brier": 0.17802909854881363,
+      "ece": 0.06376893942351676,
+      "cutoff": 0.5133643979789151,
+      "conformal": {
+        "coverage": 0.8979121434732177,
+        "class_coverage": [
+          0.9258533056671299,
+          0.7981651376146789
+        ],
+        "singleton": 20935,
+        "empty": 0,
+        "double": 46311,
+        "singleton_error": 0.32791975161213277
+      },
+      "organizations": {
+        "both_classes": 291,
+        "meet_screen": 2,
+        "macro_recall": 0.022606896574170053,
+        "macro_background": 0.002839762892090084
+      },
+      "detector": 6333,
+      "first": {
+        "n": 862,
+        "scored": 862,
+        "flags": 15,
+        "marked": 172,
+        "tp": 11,
+        "recall": 0.06395348837209303,
+        "precision": 0.7333333333333333,
+        "background_per_100k": 579.7101449275362,
+        "ap": 0.2921463821144286,
+        "recall95": [
+          0.03608213881071923,
+          0.11087739749923245
+        ],
+        "asked": 89,
+        "answered": 89,
+        "selected_marks": 31,
+        "background_asked": 58,
+        "brier": 0.15574951707241774,
+        "ece": 0.05527529224865458
+      }
+    },
+    "value": {
+      "n": 67246,
+      "scored": 67246,
+      "flags": 537,
+      "marked": 14715,
+      "tp": 412,
+      "recall": 0.02799864084267754,
+      "precision": 0.7672253258845437,
+      "background_per_100k": 237.95473149188098,
+      "ap": 0.2823511523711952,
+      "recall95": [
+        0.025453839997518025,
+        0.03078982526483523
+      ],
+      "asked": 13141,
+      "answered": 13141,
+      "selected_marks": 2982,
+      "background_asked": 10159,
+      "brier": 0.16990606178065687,
+      "ece": 0.040688557204783815,
+      "cutoff": 0.5133643979789151,
+      "conformal": {
+        "coverage": 0.9329328138476638,
+        "class_coverage": [
+          0.97626163598637,
+          0.7782534828406388
+        ],
+        "singleton": 18696,
+        "empty": 0,
+        "double": 48550,
+        "singleton_error": 0.2412280701754386
+      },
+      "organizations": {
+        "both_classes": 291,
+        "meet_screen": 2,
+        "macro_recall": 0.026262594752239136,
+        "macro_background": 0.0029595533042658406
+      },
+      "detector": 11499,
+      "first": {
+        "n": 862,
+        "scored": 862,
+        "flags": 16,
+        "marked": 172,
+        "tp": 12,
+        "recall": 0.06976744186046512,
+        "precision": 0.75,
+        "background_per_100k": 579.7101449275362,
+        "ap": 0.28724383422917465,
+        "recall95": [
+          0.04035676980018864,
+          0.1179766393589637
+        ],
+        "asked": 96,
+        "answered": 96,
+        "selected_marks": 28,
+        "background_asked": 68,
+        "brier": 0.1552197321140607,
+        "ece": 0.05573252416343977
+      }
+    },
+    "small": {
+      "n": 67246,
+      "scored": 67246,
+      "flags": 402,
+      "marked": 14715,
+      "tp": 228,
+      "recall": 0.015494393476044852,
+      "precision": 0.5671641791044776,
+      "background_per_100k": 331.2329862366983,
+      "ap": 0.2742697663160395,
+      "recall95": [
+        0.013621511601639874,
+        0.017620186114571702
+      ],
+      "asked": 3109,
+      "answered": 3109,
+      "selected_marks": 725,
+      "background_asked": 2384,
+      "brier": 0.16838044243619124,
+      "ece": 0.038011928062804616,
+      "cutoff": 0.3448416401713557,
+      "conformal": {
+        "coverage": 0.9566814383011629,
+        "class_coverage": [
+          0.996687670137633,
+          0.8138634046890928
+        ],
+        "singleton": 15267,
+        "empty": 0,
+        "double": 51979,
+        "singleton_error": 0.19080369424248378
+      },
+      "organizations": {
+        "both_classes": 291,
+        "meet_screen": 1,
+        "macro_recall": 0.01082811827101189,
+        "macro_background": 0.006535364423256996
+      },
+      "detector": 3021,
+      "first": {
+        "n": 862,
+        "scored": 862,
+        "flags": 7,
+        "marked": 172,
+        "tp": 5,
+        "recall": 0.029069767441860465,
+        "precision": 0.7142857142857143,
+        "background_per_100k": 289.8550724637681,
+        "ap": 0.2531585791655585,
+        "recall95": [
+          0.012479266745217179,
+          0.06623703246953064
+        ],
+        "asked": 22,
+        "answered": 22,
+        "selected_marks": 8,
+        "background_asked": 14,
+        "brier": 0.15847801500755682,
+        "ece": 0.047002522442753644
+      }
+    },
+    "full": {
+      "n": 67246,
+      "scored": 67246,
+      "flags": 791,
+      "marked": 14715,
+      "tp": 590,
+      "recall": 0.04009514101257221,
+      "precision": 0.7458912768647282,
+      "background_per_100k": 382.6312082389446,
+      "ap": 0.2521375671812506,
+      "recall95": [
+        0.03704348758721588,
+        0.043386863670861385
+      ],
+      "asked": 67246,
+      "answered": 67246,
+      "selected_marks": 14715,
+      "background_asked": 52531,
+      "brier": 0.19686498910199912,
+      "ece": 0.14314745653066197,
+      "cutoff": 0.7093742422877967,
+      "conformal": {
+        "coverage": 0.7961365731790738,
+        "class_coverage": [
+          0.7656621804267956,
+          0.9049269452939178
+        ],
+        "singleton": 27145,
+        "empty": 0,
+        "double": 40101,
+        "singleton_error": 0.5050285503776017
+      },
+      "organizations": {
+        "both_classes": 291,
+        "meet_screen": 3,
+        "macro_recall": 0.03210700334062477,
+        "macro_background": 0.0019093601121956804
+      },
+      "detector": 46747,
+      "first": {
+        "n": 862,
+        "scored": 862,
+        "flags": 8,
+        "marked": 172,
+        "tp": 7,
+        "recall": 0.040697674418604654,
+        "precision": 0.875,
+        "background_per_100k": 144.92753623188406,
+        "ap": 0.43927490380458545,
+        "recall95": [
+          0.01985124375524365,
+          0.08161280115790545
+        ],
+        "asked": 862,
+        "answered": 862,
+        "selected_marks": 172,
+        "background_asked": 690,
+        "brier": 0.13691062111167354,
+        "ece": 0.04702878251073608
+      }
+    },
+    "outage": {
+      "n": 67246,
+      "scored": 67246,
+      "flags": 934,
+      "marked": 14715,
+      "tp": 311,
+      "recall": 0.021134896364254162,
+      "precision": 0.3329764453961456,
+      "background_per_100k": 1185.966381755535,
+      "ap": 0.27196192570272815,
+      "recall95": [
+        0.01893281717321864,
+        0.02358694199043728
+      ],
+      "asked": 13141,
+      "answered": 6557,
+      "selected_marks": 2982,
+      "background_asked": 10159,
+      "brier": 0.1697856493450974,
+      "ece": 0.03797865831837636,
+      "cutoff": 0.3448416401713557,
+      "conformal": {
+        "coverage": 0.9464503464890105,
+        "class_coverage": [
+          0.9881403361824447,
+          0.7976214746856949
+        ],
+        "singleton": 16582,
+        "empty": 0,
+        "double": 50664,
+        "singleton_error": 0.2171631890001206
+      },
+      "organizations": {
+        "both_classes": 291,
+        "meet_screen": 2,
+        "macro_recall": 0.026068270774541595,
+        "macro_background": 0.0091959430401034
+      },
+      "detector": 11499,
+      "first": {
+        "n": 862,
+        "scored": 862,
+        "flags": 14,
+        "marked": 172,
+        "tp": 10,
+        "recall": 0.05813953488372093,
+        "precision": 0.7142857142857143,
+        "background_per_100k": 579.7101449275362,
+        "ap": 0.27320457065626774,
+        "recall95": [
+          0.031883088656559554,
+          0.10370257480419148
+        ],
+        "asked": 96,
+        "answered": 49,
+        "selected_marks": 28,
+        "background_asked": 68,
+        "brier": 0.1564687592721095,
+        "ece": 0.04947553010690193
+      }
+    },
+    "missing": {
+      "n": 67246,
+      "scored": 67246,
+      "flags": 17,
+      "marked": 14715,
+      "tp": 1,
+      "recall": 6.795786612300373e-05,
+      "precision": 0.058823529411764705,
+      "background_per_100k": 30.458205630960766,
+      "ap": 0.26296959662496033,
+      "recall95": [
+        1.1996024221728096e-05,
+        0.0003848830345215904
+      ],
+      "asked": 13141,
+      "answered": 0,
+      "selected_marks": 2982,
+      "background_asked": 10159,
+      "brier": 0.1695815117851816,
+      "ece": 0.03903121917645475,
+      "cutoff": 0.3448416401713557,
+      "conformal": {
+        "coverage": 0.9600124914493056,
+        "class_coverage": [
+          0.9996954179436904,
+          0.818348623853211
+        ],
+        "singleton": 14467,
+        "empty": 0,
+        "double": 52779,
+        "singleton_error": 0.1858712932881731
+      },
+      "organizations": {
+        "both_classes": 291,
+        "meet_screen": 0,
+        "macro_recall": 5.542622769094335e-05,
+        "macro_background": 0.0017473354182966285
+      },
+      "detector": 11499,
+      "first": {
+        "n": 862,
+        "scored": 862,
+        "flags": 0,
+        "marked": 172,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.23818520207825933,
+        "recall95": [
+          0.0,
+          0.021846934968744597
+        ],
+        "asked": 96,
+        "answered": 0,
+        "selected_marks": 28,
+        "background_asked": 68,
+        "brier": 0.16035230908681317,
+        "ece": 0.04161280513043128
+      }
+    }
+  },
+  "brier_difference": {
+    "none": [
+      0.0003245499954752747,
+      -0.0036925292591705005,
+      0.004437903592387871
+    ],
+    "random": [
+      -0.005087279009874461,
+      -0.01177997590444333,
+      0.0017253752622217362
+    ],
+    "entropy": [
+      -0.008123036768156773,
+      -0.016918845205344417,
+      5.453751159994079e-05
+    ],
+    "risk": [
+      -0.008123036768156773,
+      -0.016918845205344417,
+      5.453751159994079e-05
+    ]
+  }
+}

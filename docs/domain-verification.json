@@ -1,0 +1,698 @@
+{
+  "stable": {
+    "before": {
+      "requests": 655,
+      "prior": {
+        "n": 2400,
+        "scored": 2238,
+        "flags": 81,
+        "marked": 187,
+        "tp": 79,
+        "recall": 0.42245989304812837,
+        "precision": 0.9753086419753086,
+        "background_per_100k": 90.37505648441031,
+        "ap": 0.7839225406220226,
+        "recall95": [
+          0.3539218828565648,
+          0.49411963429692796
+        ],
+        "brier": 0.02702125261189638,
+        "undecided": 817,
+        "missed_low": 9,
+        "applied": 0,
+        "states": {
+          "no check": 2238,
+          "context unavailable": 162
+        }
+      },
+      "fixed": {
+        "n": 2400,
+        "scored": 2238,
+        "flags": 178,
+        "marked": 187,
+        "tp": 169,
+        "recall": 0.9037433155080213,
+        "precision": 0.949438202247191,
+        "background_per_100k": 406.68775417984637,
+        "ap": 0.9350908206790945,
+        "recall95": [
+          0.8529877832083337,
+          0.9382443171303765
+        ],
+        "brier": 0.009160797314507172,
+        "undecided": 288,
+        "missed_low": 10,
+        "applied": 621,
+        "states": {
+          "consistent": 524,
+          "not requested": 1583,
+          "context unavailable": 162,
+          "conflict": 97,
+          "unavailable": 34
+        }
+      },
+      "guarded": {
+        "n": 2400,
+        "scored": 2238,
+        "flags": 131,
+        "marked": 187,
+        "tp": 128,
+        "recall": 0.6844919786096256,
+        "precision": 0.9770992366412213,
+        "background_per_100k": 135.56258472661546,
+        "ap": 0.9034997301415798,
+        "recall95": [
+          0.6147397617700695,
+          0.7468166284509304
+        ],
+        "brier": 0.014612234486347148,
+        "undecided": 501,
+        "missed_low": 10,
+        "applied": 399,
+        "states": {
+          "no prior audit": 16,
+          "not requested": 1583,
+          "context unavailable": 162,
+          "insufficient audit": 206,
+          "unavailable": 34,
+          "audit supported": 399
+        }
+      }
+    },
+    "after": {
+      "requests": 689,
+      "prior": {
+        "n": 2400,
+        "scored": 2225,
+        "flags": 74,
+        "marked": 199,
+        "tp": 72,
+        "recall": 0.36180904522613067,
+        "precision": 0.972972972972973,
+        "background_per_100k": 90.86778736937755,
+        "ap": 0.7711597925854137,
+        "recall95": [
+          0.2982453656318184,
+          0.43060709855698703
+        ],
+        "brier": 0.02783932386765316,
+        "undecided": 864,
+        "missed_low": 5,
+        "applied": 0,
+        "states": {
+          "no check": 2225,
+          "context unavailable": 175
+        }
+      },
+      "fixed": {
+        "n": 2400,
+        "scored": 2225,
+        "flags": 169,
+        "marked": 199,
+        "tp": 164,
+        "recall": 0.8241206030150754,
+        "precision": 0.9704142011834319,
+        "background_per_100k": 227.1694684234439,
+        "ap": 0.9500314296108958,
+        "recall95": [
+          0.7652298773792113,
+          0.8707343429779538
+        ],
+        "brier": 0.008203984266425669,
+        "undecided": 314,
+        "missed_low": 6,
+        "applied": 644,
+        "states": {
+          "conflict": 95,
+          "context unavailable": 175,
+          "consistent": 549,
+          "not requested": 1536,
+          "unavailable": 45
+        }
+      },
+      "guarded": {
+        "n": 2400,
+        "scored": 2225,
+        "flags": 147,
+        "marked": 199,
+        "tp": 144,
+        "recall": 0.7236180904522613,
+        "precision": 0.9795918367346939,
+        "background_per_100k": 136.30168105406634,
+        "ap": 0.9515361650521265,
+        "recall95": [
+          0.6576932707463053,
+          0.781072741748173
+        ],
+        "brier": 0.008770138891615157,
+        "undecided": 336,
+        "missed_low": 6,
+        "applied": 644,
+        "states": {
+          "audit supported": 644,
+          "context unavailable": 175,
+          "not requested": 1536,
+          "unavailable": 45
+        }
+      }
+    },
+    "lag": {
+      "requests": 11,
+      "prior": {
+        "n": 50,
+        "scored": 41,
+        "flags": 2,
+        "marked": 5,
+        "tp": 2,
+        "recall": 0.4,
+        "precision": 1.0,
+        "background_per_100k": 0.0,
+        "ap": 0.8269230769230769,
+        "recall95": [
+          0.11761823115925318,
+          0.769280067791163
+        ],
+        "brier": 0.02577840584848687,
+        "undecided": 20,
+        "missed_low": 0,
+        "applied": 0,
+        "states": {
+          "no check": 41,
+          "context unavailable": 9
+        }
+      },
+      "fixed": {
+        "n": 50,
+        "scored": 41,
+        "flags": 4,
+        "marked": 5,
+        "tp": 4,
+        "recall": 0.8,
+        "precision": 1.0,
+        "background_per_100k": 0.0,
+        "ap": 1.0,
+        "recall95": [
+          0.37552826411853873,
+          0.9637768390302126
+        ],
+        "brier": 0.0007398050366170231,
+        "undecided": 11,
+        "missed_low": 0,
+        "applied": 10,
+        "states": {
+          "conflict": 2,
+          "context unavailable": 9,
+          "consistent": 8,
+          "not requested": 30,
+          "unavailable": 1
+        }
+      },
+      "guarded": {
+        "n": 50,
+        "scored": 41,
+        "flags": 3,
+        "marked": 5,
+        "tp": 3,
+        "recall": 0.6,
+        "precision": 1.0,
+        "background_per_100k": 0.0,
+        "ap": 1.0,
+        "recall95": [
+          0.23071993220883702,
+          0.8823817688407468
+        ],
+        "brier": 0.005245723205863641,
+        "undecided": 12,
+        "missed_low": 0,
+        "applied": 10,
+        "states": {
+          "audit supported": 10,
+          "context unavailable": 9,
+          "not requested": 30,
+          "unavailable": 1
+        }
+      }
+    }
+  },
+  "reversal": {
+    "before": {
+      "requests": 655,
+      "prior": {
+        "n": 2400,
+        "scored": 2238,
+        "flags": 81,
+        "marked": 187,
+        "tp": 79,
+        "recall": 0.42245989304812837,
+        "precision": 0.9753086419753086,
+        "background_per_100k": 90.37505648441031,
+        "ap": 0.7839225406220226,
+        "recall95": [
+          0.3539218828565648,
+          0.49411963429692796
+        ],
+        "brier": 0.02702125261189638,
+        "undecided": 817,
+        "missed_low": 9,
+        "applied": 0,
+        "states": {
+          "no check": 2238,
+          "context unavailable": 162
+        }
+      },
+      "fixed": {
+        "n": 2400,
+        "scored": 2238,
+        "flags": 178,
+        "marked": 187,
+        "tp": 169,
+        "recall": 0.9037433155080213,
+        "precision": 0.949438202247191,
+        "background_per_100k": 406.68775417984637,
+        "ap": 0.9350908206790945,
+        "recall95": [
+          0.8529877832083337,
+          0.9382443171303765
+        ],
+        "brier": 0.009160797314507172,
+        "undecided": 288,
+        "missed_low": 10,
+        "applied": 621,
+        "states": {
+          "consistent": 524,
+          "not requested": 1583,
+          "context unavailable": 162,
+          "conflict": 97,
+          "unavailable": 34
+        }
+      },
+      "guarded": {
+        "n": 2400,
+        "scored": 2238,
+        "flags": 131,
+        "marked": 187,
+        "tp": 128,
+        "recall": 0.6844919786096256,
+        "precision": 0.9770992366412213,
+        "background_per_100k": 135.56258472661546,
+        "ap": 0.9034997301415798,
+        "recall95": [
+          0.6147397617700695,
+          0.7468166284509304
+        ],
+        "brier": 0.014612234486347148,
+        "undecided": 501,
+        "missed_low": 10,
+        "applied": 399,
+        "states": {
+          "no prior audit": 16,
+          "not requested": 1583,
+          "context unavailable": 162,
+          "insufficient audit": 206,
+          "unavailable": 34,
+          "audit supported": 399
+        }
+      }
+    },
+    "after": {
+      "requests": 689,
+      "prior": {
+        "n": 2400,
+        "scored": 2225,
+        "flags": 74,
+        "marked": 199,
+        "tp": 72,
+        "recall": 0.36180904522613067,
+        "precision": 0.972972972972973,
+        "background_per_100k": 90.86778736937755,
+        "ap": 0.7711597925854137,
+        "recall95": [
+          0.2982453656318184,
+          0.43060709855698703
+        ],
+        "brier": 0.02783932386765316,
+        "undecided": 864,
+        "missed_low": 5,
+        "applied": 0,
+        "states": {
+          "no check": 2225,
+          "context unavailable": 175
+        }
+      },
+      "fixed": {
+        "n": 2400,
+        "scored": 2225,
+        "flags": 517,
+        "marked": 199,
+        "tp": 75,
+        "recall": 0.3768844221105528,
+        "precision": 0.1450676982591876,
+        "background_per_100k": 20081.78100863244,
+        "ap": 0.327499545288631,
+        "recall95": [
+          0.31248454520647256,
+          0.44594765016173593
+        ],
+        "brier": 0.2148961735059832,
+        "undecided": 316,
+        "missed_low": 26,
+        "applied": 644,
+        "states": {
+          "consistent": 201,
+          "context unavailable": 175,
+          "conflict": 443,
+          "not requested": 1536,
+          "unavailable": 45
+        }
+      },
+      "guarded": {
+        "n": 2400,
+        "scored": 2225,
+        "flags": 76,
+        "marked": 199,
+        "tp": 72,
+        "recall": 0.36180904522613067,
+        "precision": 0.9473684210526315,
+        "background_per_100k": 181.7355747387551,
+        "ap": 0.7564823823200866,
+        "recall95": [
+          0.2982453656318184,
+          0.43060709855698703
+        ],
+        "brier": 0.031784908973968524,
+        "undecided": 853,
+        "missed_low": 7,
+        "applied": 34,
+        "states": {
+          "audit supported": 34,
+          "context unavailable": 175,
+          "not requested": 1536,
+          "unavailable": 45,
+          "recent drift": 539,
+          "inconclusive audit": 71
+        }
+      }
+    },
+    "lag": {
+      "requests": 11,
+      "prior": {
+        "n": 50,
+        "scored": 41,
+        "flags": 2,
+        "marked": 5,
+        "tp": 2,
+        "recall": 0.4,
+        "precision": 1.0,
+        "background_per_100k": 0.0,
+        "ap": 0.8269230769230769,
+        "recall95": [
+          0.11761823115925318,
+          0.769280067791163
+        ],
+        "brier": 0.02577840584848687,
+        "undecided": 20,
+        "missed_low": 0,
+        "applied": 0,
+        "states": {
+          "no check": 41,
+          "context unavailable": 9
+        }
+      },
+      "fixed": {
+        "n": 50,
+        "scored": 41,
+        "flags": 8,
+        "marked": 5,
+        "tp": 2,
+        "recall": 0.4,
+        "precision": 0.25,
+        "background_per_100k": 13333.333333333334,
+        "ap": 0.4410569105691057,
+        "recall95": [
+          0.11761823115925318,
+          0.769280067791163
+        ],
+        "brier": 0.16391989076710026,
+        "undecided": 11,
+        "missed_low": 1,
+        "applied": 10,
+        "states": {
+          "consistent": 4,
+          "context unavailable": 9,
+          "conflict": 6,
+          "not requested": 30,
+          "unavailable": 1
+        }
+      },
+      "guarded": {
+        "n": 50,
+        "scored": 41,
+        "flags": 3,
+        "marked": 5,
+        "tp": 2,
+        "recall": 0.4,
+        "precision": 0.6666666666666666,
+        "background_per_100k": 2222.222222222222,
+        "ap": 0.6602564102564102,
+        "recall95": [
+          0.11761823115925318,
+          0.769280067791163
+        ],
+        "brier": 0.10011475631685576,
+        "undecided": 16,
+        "missed_low": 1,
+        "applied": 10,
+        "states": {
+          "audit supported": 10,
+          "context unavailable": 9,
+          "not requested": 30,
+          "unavailable": 1
+        }
+      }
+    }
+  },
+  "outage": {
+    "before": {
+      "requests": 655,
+      "prior": {
+        "n": 2400,
+        "scored": 2238,
+        "flags": 81,
+        "marked": 187,
+        "tp": 79,
+        "recall": 0.42245989304812837,
+        "precision": 0.9753086419753086,
+        "background_per_100k": 90.37505648441031,
+        "ap": 0.7839225406220226,
+        "recall95": [
+          0.3539218828565648,
+          0.49411963429692796
+        ],
+        "brier": 0.02702125261189638,
+        "undecided": 817,
+        "missed_low": 9,
+        "applied": 0,
+        "states": {
+          "no check": 2238,
+          "context unavailable": 162
+        }
+      },
+      "fixed": {
+        "n": 2400,
+        "scored": 2238,
+        "flags": 81,
+        "marked": 187,
+        "tp": 79,
+        "recall": 0.42245989304812837,
+        "precision": 0.9753086419753086,
+        "background_per_100k": 90.37505648441031,
+        "ap": 0.7839225406220226,
+        "recall95": [
+          0.3539218828565648,
+          0.49411963429692796
+        ],
+        "brier": 0.02702125261189638,
+        "undecided": 817,
+        "missed_low": 9,
+        "applied": 0,
+        "states": {
+          "unavailable": 655,
+          "not requested": 1583,
+          "context unavailable": 162
+        }
+      },
+      "guarded": {
+        "n": 2400,
+        "scored": 2238,
+        "flags": 81,
+        "marked": 187,
+        "tp": 79,
+        "recall": 0.42245989304812837,
+        "precision": 0.9753086419753086,
+        "background_per_100k": 90.37505648441031,
+        "ap": 0.7839225406220226,
+        "recall95": [
+          0.3539218828565648,
+          0.49411963429692796
+        ],
+        "brier": 0.02702125261189638,
+        "undecided": 817,
+        "missed_low": 9,
+        "applied": 0,
+        "states": {
+          "unavailable": 655,
+          "not requested": 1583,
+          "context unavailable": 162
+        }
+      }
+    },
+    "after": {
+      "requests": 689,
+      "prior": {
+        "n": 2400,
+        "scored": 2225,
+        "flags": 74,
+        "marked": 199,
+        "tp": 72,
+        "recall": 0.36180904522613067,
+        "precision": 0.972972972972973,
+        "background_per_100k": 90.86778736937755,
+        "ap": 0.7711597925854137,
+        "recall95": [
+          0.2982453656318184,
+          0.43060709855698703
+        ],
+        "brier": 0.02783932386765316,
+        "undecided": 864,
+        "missed_low": 5,
+        "applied": 0,
+        "states": {
+          "no check": 2225,
+          "context unavailable": 175
+        }
+      },
+      "fixed": {
+        "n": 2400,
+        "scored": 2225,
+        "flags": 74,
+        "marked": 199,
+        "tp": 72,
+        "recall": 0.36180904522613067,
+        "precision": 0.972972972972973,
+        "background_per_100k": 90.86778736937755,
+        "ap": 0.7711597925854137,
+        "recall95": [
+          0.2982453656318184,
+          0.43060709855698703
+        ],
+        "brier": 0.02783932386765316,
+        "undecided": 864,
+        "missed_low": 5,
+        "applied": 0,
+        "states": {
+          "unavailable": 689,
+          "context unavailable": 175,
+          "not requested": 1536
+        }
+      },
+      "guarded": {
+        "n": 2400,
+        "scored": 2225,
+        "flags": 74,
+        "marked": 199,
+        "tp": 72,
+        "recall": 0.36180904522613067,
+        "precision": 0.972972972972973,
+        "background_per_100k": 90.86778736937755,
+        "ap": 0.7711597925854137,
+        "recall95": [
+          0.2982453656318184,
+          0.43060709855698703
+        ],
+        "brier": 0.02783932386765316,
+        "undecided": 864,
+        "missed_low": 5,
+        "applied": 0,
+        "states": {
+          "unavailable": 689,
+          "context unavailable": 175,
+          "not requested": 1536
+        }
+      }
+    },
+    "lag": {
+      "requests": 11,
+      "prior": {
+        "n": 50,
+        "scored": 41,
+        "flags": 2,
+        "marked": 5,
+        "tp": 2,
+        "recall": 0.4,
+        "precision": 1.0,
+        "background_per_100k": 0.0,
+        "ap": 0.8269230769230769,
+        "recall95": [
+          0.11761823115925318,
+          0.769280067791163
+        ],
+        "brier": 0.02577840584848687,
+        "undecided": 20,
+        "missed_low": 0,
+        "applied": 0,
+        "states": {
+          "no check": 41,
+          "context unavailable": 9
+        }
+      },
+      "fixed": {
+        "n": 50,
+        "scored": 41,
+        "flags": 2,
+        "marked": 5,
+        "tp": 2,
+        "recall": 0.4,
+        "precision": 1.0,
+        "background_per_100k": 0.0,
+        "ap": 0.8269230769230769,
+        "recall95": [
+          0.11761823115925318,
+          0.769280067791163
+        ],
+        "brier": 0.02577840584848687,
+        "undecided": 20,
+        "missed_low": 0,
+        "applied": 0,
+        "states": {
+          "unavailable": 11,
+          "context unavailable": 9,
+          "not requested": 30
+        }
+      },
+      "guarded": {
+        "n": 50,
+        "scored": 41,
+        "flags": 2,
+        "marked": 5,
+        "tp": 2,
+        "recall": 0.4,
+        "precision": 1.0,
+        "background_per_100k": 0.0,
+        "ap": 0.8269230769230769,
+        "recall95": [
+          0.11761823115925318,
+          0.769280067791163
+        ],
+        "brier": 0.02577840584848687,
+        "undecided": 20,
+        "missed_low": 0,
+        "applied": 0,
+        "states": {
+          "unavailable": 11,
+          "context unavailable": 9,
+          "not requested": 30
+        }
+      }
+    }
+  }
+}

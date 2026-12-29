@@ -1,0 +1,65 @@
+{
+  "encoder": "e6305ce41d9b39cf5d8dd66885533c7b2ddc4995998506f20f55e1f5bf520371",
+  "targets": {
+    "sdn": {
+      "natural": {
+        "ap": 0.43497432915016426,
+        "expected_hits": 4.0,
+        "prevalence": 0.5869140625
+      },
+      "scarce": {
+        "ap": 0.0779841726935471,
+        "expected_hits": 0.0,
+        "prevalence": 0.0115
+      }
+    },
+    "iot": {
+      "natural": {
+        "ap": 0.8019935785310012,
+        "expected_hits": 20.0,
+        "prevalence": 0.822265625
+      },
+      "scarce": {
+        "ap": 0.2358096975719365,
+        "expected_hits": 4.0,
+        "prevalence": 0.01
+      }
+    },
+    "lab": {
+      "natural": {
+        "ap": 0.11253113012876036,
+        "expected_hits": 2.0,
+        "prevalence": 0.01904296875
+      },
+      "scarce": {
+        "ap": 0.30724235182371734,
+        "expected_hits": 3.0,
+        "prevalence": 0.0115
+      }
+    },
+    "lu": {
+      "natural": {
+        "ap": 0.25101972614967544,
+        "expected_hits": 14.0,
+        "prevalence": 0.076171875
+      },
+      "scarce": {
+        "ap": 0.21444159444173888,
+        "expected_hits": 3.0,
+        "prevalence": 0.009
+      }
+    },
+    "lit": {
+      "natural": {
+        "ap": 0.004139889923501247,
+        "expected_hits": 0.0,
+        "prevalence": 0.001953125
+      },
+      "scarce": {
+        "ap": 0.027551342863225265,
+        "expected_hits": 1.0,
+        "prevalence": 0.0085
+      }
+    }
+  }
+}

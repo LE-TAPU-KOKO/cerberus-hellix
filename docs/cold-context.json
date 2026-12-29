@@ -1,0 +1,134 @@
+{
+  "sessions": {
+    "sha256": "29b786c2bd8335fa6112c5dc097a185254b29ae36f0e4cfb0b049f1dd265b6d9",
+    "events": 50000,
+    "models": {
+      "peer": {
+        "n": 50000,
+        "scored": 49700,
+        "flags": 0,
+        "nll": 0.5571263558178929,
+        "marked": 4977,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.1006055910921012
+      },
+      "backoff": {
+        "n": 50000,
+        "scored": 49985,
+        "flags": 0,
+        "nll": 0.5583213472493619,
+        "marked": 4977,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.10016362356086847
+      },
+      "continual_peer": {
+        "n": 50000,
+        "scored": 49700,
+        "flags": 310,
+        "nll": 0.026237305666236343,
+        "marked": 4977,
+        "tp": 23,
+        "recall": 0.004621257785814748,
+        "precision": 0.07419354838709677,
+        "background_per_100k": 637.4519689936254,
+        "ap": 0.0998250178717496
+      },
+      "continual_backoff": {
+        "n": 50000,
+        "scored": 49985,
+        "flags": 310,
+        "nll": 0.03001028255018961,
+        "marked": 4977,
+        "tp": 23,
+        "recall": 0.004621257785814748,
+        "precision": 0.07419354838709677,
+        "background_per_100k": 637.4519689936254,
+        "ap": 0.09934272024131513
+      },
+      "population": {
+        "n": 50000,
+        "scored": 50000,
+        "flags": 104,
+        "nll": null,
+        "marked": 4977,
+        "tp": 14,
+        "recall": 0.0028129395218002813,
+        "precision": 0.1346153846153846,
+        "background_per_100k": 199.89782999800101,
+        "ap": 0.1008740930046579
+      }
+    }
+  },
+  "cloud": {
+    "sha256": "cfa81bc2503f64f6c4f2b162620a5fedd71741f23df6da5f37d6704c466af800",
+    "events": 600,
+    "models": {
+      "peer": {
+        "n": 447,
+        "scored": 0,
+        "flags": 0,
+        "nll": null,
+        "marked": 76,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null
+      },
+      "backoff": {
+        "n": 447,
+        "scored": 435,
+        "flags": 0,
+        "nll": 0.6802920128340486,
+        "marked": 76,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.1609826664749817
+      },
+      "continual_peer": {
+        "n": 447,
+        "scored": 0,
+        "flags": 0,
+        "nll": null,
+        "marked": 76,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null
+      },
+      "continual_backoff": {
+        "n": 447,
+        "scored": 435,
+        "flags": 0,
+        "nll": 0.6497807334944159,
+        "marked": 76,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.16075497759137997
+      },
+      "population": {
+        "n": 447,
+        "scored": 447,
+        "flags": 8,
+        "nll": null,
+        "marked": 76,
+        "tp": 1,
+        "recall": 0.013157894736842105,
+        "precision": 0.125,
+        "background_per_100k": 1886.7924528301887,
+        "ap": 0.19522285503069178
+      }
+    }
+  }
+}

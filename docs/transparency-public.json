@@ -1,0 +1,29 @@
+{
+  "pypi": {
+    "requested": 20,
+    "absent": 7,
+    "entries": 13,
+    "verified": 13,
+    "changed_rejected": 13,
+    "short_rejected": 13
+  },
+  "npm": {
+    "requested": 20,
+    "absent": 14,
+    "entries": 12,
+    "verified": 12,
+    "changed_rejected": 12,
+    "short_rejected": 12
+  },
+  "go": {
+    "size": 75055378,
+    "tiles": 8,
+    "entries": 2048,
+    "verified": 2048,
+    "omissions": 2048,
+    "survivor_alerts": 0,
+    "range_alerts": 2048,
+    "changed_rejected": 8,
+    "short_rejected": 8
+  }
+}

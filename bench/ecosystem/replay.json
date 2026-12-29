@@ -1,0 +1,37 @@
+[
+  {
+    "tool": "capa",
+    "event": "E-101",
+    "content": "{\"meta\":{\"flavor\":\"static\",\"sample\":{\"sha256\":\"a2b5d0591b049739d4cbe66921f57eeaa3eac1a6434d977972a32fb3124c66ac\"}},\"rules\":{\"demo\":{\"meta\":{\"namespace\":\"communication\",\"att&ck\":[{\"id\":\"T1059\"}]},\"matches\":[[{},{}]]}}}"
+  },
+  {
+    "tool": "yara",
+    "event": "E-101",
+    "content": "SEVMTElYX1NBRkVfVFJBSU5JTkdfQVJUSUZBQ1Q="
+  },
+  {
+    "tool": "osquery",
+    "event": "E-103",
+    "content": "{\"action\":\"added\",\"columns\":{\"sha256\":\"a2b5d0591b049739d4cbe66921f57eeaa3eac1a6434d977972a32fb3124c66ac\"}}"
+  },
+  {
+    "tool": "velociraptor",
+    "event": "E-103",
+    "content": "{\"Hashes\":{\"SHA256\":\"a2b5d0591b049739d4cbe66921f57eeaa3eac1a6434d977972a32fb3124c66ac\"}}"
+  },
+  {
+    "tool": "opa",
+    "event": "E-100",
+    "content": "{\"decision_id\":\"lab-1\",\"input\":{\"transaction\":\"HX-1042\",\"service\":\"payments.api\"},\"result\":false}"
+  },
+  {
+    "tool": "webcheck",
+    "event": "E-104",
+    "content": "{\"content-type\":\"application/json\",\"x-content-type-options\":\"nosniff\"}"
+  },
+  {
+    "tool": "trufflehog",
+    "event": "E-101",
+    "content": "{\"DetectorName\":\"Synthetic marker\",\"Verified\":false}"
+  }
+]

@@ -1,0 +1,183 @@
+{
+  "version": "hellix/0.23",
+  "cases": 140,
+  "collections": {
+    "demo": {
+      "transactions": 8,
+      "outcomes": {
+        "Impact confirmed": 1,
+        "Impact suspected": 1,
+        "Attempted": 2,
+        "Inconclusive": 2,
+        "Blocked": 1,
+        "Benign": 1
+      },
+      "one_read_withheld": 7
+    },
+    "identity": {
+      "transactions": 18,
+      "outcomes": {
+        "Inconclusive": 18
+      },
+      "one_read_withheld": 0
+    },
+    "context": {
+      "transactions": 4,
+      "outcomes": {
+        "Inconclusive": 4
+      },
+      "one_read_withheld": 0
+    },
+    "select": {
+      "transactions": 4,
+      "outcomes": {
+        "Inconclusive": 4
+      },
+      "one_read_withheld": 0
+    },
+    "contact": {
+      "transactions": 5,
+      "outcomes": {
+        "Inconclusive": 5
+      },
+      "one_read_withheld": 0
+    },
+    "intent": {
+      "transactions": 8,
+      "outcomes": {
+        "Inconclusive": 8
+      },
+      "one_read_withheld": 7
+    },
+    "business": {
+      "transactions": 9,
+      "outcomes": {
+        "Inconclusive": 9
+      },
+      "one_read_withheld": 8
+    },
+    "legitimacy": {
+      "transactions": 9,
+      "outcomes": {
+        "Inconclusive": 9
+      },
+      "one_read_withheld": 8
+    },
+    "coordination": {
+      "transactions": 11,
+      "outcomes": {
+        "Inconclusive": 11
+      },
+      "one_read_withheld": 9
+    },
+    "lineage": {
+      "transactions": 32,
+      "outcomes": {
+        "Inconclusive": 32
+      },
+      "one_read_withheld": 16
+    },
+    "transparency": {
+      "transactions": 18,
+      "outcomes": {
+        "Inconclusive": 18
+      },
+      "one_read_withheld": 9
+    },
+    "recovery": {
+      "transactions": 14,
+      "outcomes": {
+        "Inconclusive": 14
+      },
+      "one_read_withheld": 7
+    }
+  },
+  "recovery": {
+    "legacy": {
+      "id": "Y-A-Y-3-1",
+      "decision": "review",
+      "reason": "independent control conflict",
+      "strategy": "legacy",
+      "reads": 3,
+      "audit_head": null
+    },
+    "balanced": {
+      "id": "Y-A-Y-3-1",
+      "decision": "undecided",
+      "reason": "defer at lower modeled cost",
+      "strategy": "balanced",
+      "reads": 1,
+      "audit_head": "15119c9f6f1f749b33eb210524f3e986854a072ca86d16b3f1cec51226c875b5"
+    },
+    "expensive": {
+      "id": "Y-A-Y-3-1",
+      "decision": "undecided",
+      "reason": "defer at lower modeled cost",
+      "strategy": "expensive",
+      "reads": 0,
+      "audit_head": "15119c9f6f1f749b33eb210524f3e986854a072ca86d16b3f1cec51226c875b5"
+    },
+    "urgent": {
+      "id": "Y-A-Y-3-1",
+      "decision": "undecided",
+      "reason": "defer at lower modeled cost",
+      "strategy": "urgent",
+      "reads": 1,
+      "audit_head": "15119c9f6f1f749b33eb210524f3e986854a072ca86d16b3f1cec51226c875b5"
+    },
+    "joint": {
+      "id": "Y-A-Y-3-1",
+      "decision": "undecided",
+      "reason": "no affordable audited pattern",
+      "strategy": "joint",
+      "reads": 1,
+      "audit_head": "15119c9f6f1f749b33eb210524f3e986854a072ca86d16b3f1cec51226c875b5"
+    },
+    "reserve": {
+      "id": "Y-A-Y-3-1",
+      "decision": "review",
+      "reason": "matching reserve evidence",
+      "strategy": "reserve",
+      "reads": 2,
+      "audit_head": "f9eaaffebe9f084242f157a5f8e9e341a55b3fd0e97ab548e36ce949973ec510"
+    },
+    "recheck": {
+      "id": "Y-A-Y-3-1",
+      "decision": "review",
+      "reason": "matching reserve evidence",
+      "strategy": "recheck",
+      "reads": 3,
+      "audit_head": "15119c9f6f1f749b33eb210524f3e986854a072ca86d16b3f1cec51226c875b5"
+    },
+    "batch": {
+      "id": "Y-A-Y-3-1",
+      "decision": "review",
+      "reason": "audited batch conflict",
+      "strategy": "batch",
+      "reads": 2,
+      "audit_head": "4a434016db21224c56f6cdb1ff478d05733e81ee784087ad3e9218b1a541125c"
+    }
+  },
+  "exercised": [
+    "0.1",
+    "0.2",
+    "0.3",
+    "0.4",
+    "0.5",
+    "0.6",
+    "0.7",
+    "0.8",
+    "0.9",
+    "0.10",
+    "0.11",
+    "0.12",
+    "0.13",
+    "0.14",
+    "0.15",
+    "0.16",
+    "0.17",
+    "0.18",
+    "0.19",
+    "0.20"
+  ]
+}

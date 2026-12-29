@@ -1,0 +1,37 @@
+{
+  "Enron": {
+    "url": "https://zenodo.org/api/records/8339691/files/Enron.csv/content",
+    "bytes": 44837129,
+    "sha256": "11f28a5bdd3603f1829681ab6b55071b5f9af781b4e6694e39216b2996a96883"
+  },
+  "TREC_06": {
+    "url": "https://zenodo.org/api/records/8339691/files/TREC_06.csv/content",
+    "bytes": 41922386,
+    "sha256": "8ca6b1249f30f0a74790b8a34d4dbe248d526cfb0b13227b41970a1ebd638be5"
+  },
+  "Ling": {
+    "url": "https://zenodo.org/api/records/8339691/files/Ling.csv/content",
+    "bytes": 9337509,
+    "sha256": "9407c9e022accc6c831e54c5226b99b30ac4ae07682e63f5d483ed0ec17ff23c"
+  },
+  "SpamAssasin": {
+    "url": "https://zenodo.org/api/records/8339691/files/SpamAssasin.csv/content",
+    "bytes": 14879195,
+    "sha256": "3bfe8f8abff89f69a98456be50413c2fcb20a476141116dd84ee1507b980c00e"
+  },
+  "CEAS_08": {
+    "url": "https://zenodo.org/api/records/8339691/files/CEAS_08.csv/content",
+    "bytes": 67902056,
+    "sha256": "22375e7d5f5a8229dbe987914ee9b3705656c590038662a7df6054629b376074"
+  },
+  "YouTube": {
+    "url": "https://archive.ics.uci.edu/static/public/380/youtube+spam+collection.zip",
+    "bytes": 163567,
+    "sha256": "bd6182891adb3cfc8334b82c062176dfbebc563bf0ba07e31c2645f916865a0a"
+  },
+  "TREC_07": {
+    "url": "https://zenodo.org/api/records/8339691/files/TREC_07.csv/content",
+    "bytes": 100246925,
+    "sha256": "48c79ed8bd173587a73d9171d1c315229c44b7ee201f83a95883feed241d6c4b"
+  }
+}

@@ -1,0 +1,312 @@
+1
+00:00:00,000 --> 00:00:02,360
+A bank says a transfer was denied.
+
+2
+00:00:02,565 --> 00:00:04,750
+The customer sees a success message.
+
+3
+00:00:05,075 --> 00:00:06,730
+Which record would you trust?
+
+4
+00:00:07,055 --> 00:00:08,115
+In the next few minutes,
+
+5
+00:00:08,115 --> 00:00:11,210
+we'll investigate that question with Cerberus Hellix.
+
+6
+00:00:11,315 --> 00:00:13,515
+Then, we'll take one piece of evidence away
+
+7
+00:00:13,515 --> 00:00:15,710
+and watch the decision change.
+
+8
+00:00:15,895 --> 00:00:19,010
+Let's begin with real activity on this laptop.
+
+9
+00:00:19,175 --> 00:00:21,175
+In Protect, we check the selected source
+
+10
+00:00:21,175 --> 00:00:23,210
+and choose Start Protection.
+
+11
+00:00:23,375 --> 00:00:26,290
+As the computer communicates, the graph updates.
+
+12
+00:00:26,505 --> 00:00:29,960
+A spike on this chart might be a perfectly ordinary download.
+
+13
+00:00:30,305 --> 00:00:32,380
+Now, we stop and investigate.
+
+14
+00:00:32,565 --> 00:00:34,265
+The application closes the sensor
+
+15
+00:00:34,265 --> 00:00:36,620
+and preserves a snapshot of the session.
+
+16
+00:00:36,805 --> 00:00:38,620
+Notice the limits of this view.
+
+17
+00:00:38,745 --> 00:00:41,980
+We can't read an encrypted bank statement from a packet count.
+
+18
+00:00:42,045 --> 00:00:43,945
+To establish that a payment happened,
+
+19
+00:00:43,945 --> 00:00:46,240
+we need records from the systems involved.
+
+20
+00:00:46,405 --> 00:00:48,380
+That's where Range comes in.
+
+21
+00:00:48,385 --> 00:00:50,025
+The following bank is fictional,
+
+22
+00:00:50,025 --> 00:00:52,360
+and the records are signed training examples.
+
+23
+00:00:52,635 --> 00:00:54,330
+No real money will move.
+
+24
+00:00:54,495 --> 00:00:55,575
+Let's open Nova Bank
+
+25
+00:00:55,575 --> 00:00:58,430
+and choose a transfer of 10,000 rupees.
+
+26
+00:00:58,535 --> 00:01:00,130
+The recipient has changed.
+
+27
+00:01:00,235 --> 00:01:03,410
+We start the simulation, then confirm the transfer.
+
+28
+00:01:03,515 --> 00:01:05,695
+On the right, the timeline tells the story
+
+29
+00:01:05,695 --> 00:01:07,410
+one source at a time.
+
+30
+00:01:07,495 --> 00:01:08,830
+A request arrives.
+
+31
+00:01:09,035 --> 00:01:11,450
+A detector notices the different recipient.
+
+32
+00:01:11,555 --> 00:01:14,055
+The authorization service denies the transfer,
+
+33
+00:01:14,055 --> 00:01:16,910
+but the application accepts it anyway.
+
+34
+00:01:17,235 --> 00:01:19,850
+Here comes a web response with status 200.
+
+35
+00:01:20,215 --> 00:01:22,310
+Would you call that proof of a debit?
+
+36
+00:01:22,475 --> 00:01:25,110
+Think about what the web server actually knows.
+
+37
+00:01:25,295 --> 00:01:27,490
+It can tell us that it handled a request.
+
+38
+00:01:27,755 --> 00:01:31,130
+The ledger is the system that records the financial change.
+
+39
+00:01:31,175 --> 00:01:33,495
+And here, the audit entry records a debit
+
+40
+00:01:33,495 --> 00:01:35,550
+for the same amount and recipient.
+
+41
+00:01:35,875 --> 00:01:37,910
+Let's predict impact confirmed,
+
+42
+00:01:37,955 --> 00:01:39,950
+then stop and investigate.
+
+43
+00:01:40,115 --> 00:01:42,090
+The verifier checks the signatures,
+
+44
+00:01:42,235 --> 00:01:43,255
+the order of events,
+
+45
+00:01:43,255 --> 00:01:46,110
+and whether the records refer to the same action.
+
+46
+00:01:46,325 --> 00:01:48,245
+These checks connect the policy decision
+
+47
+00:01:48,245 --> 00:01:50,440
+to the action and its effect.
+
+48
+00:01:50,465 --> 00:01:53,205
+Now, for the most important part of the experiment,
+
+49
+00:01:53,205 --> 00:01:55,720
+we'll withhold just the audit record.
+
+50
+00:01:55,805 --> 00:01:57,340
+The alert is still here.
+
+51
+00:01:57,405 --> 00:01:59,780
+The application still accepted the transfer.
+
+52
+00:01:59,945 --> 00:02:01,360
+But look at the result.
+
+53
+00:02:01,665 --> 00:02:02,660
+Attempted.
+
+54
+00:02:02,725 --> 00:02:05,220
+The original debit hasn't been reversed.
+
+55
+00:02:05,425 --> 00:02:06,625
+What's changed is what
+
+56
+00:02:06,625 --> 00:02:09,460
+an investigator can prove with the remaining evidence.
+
+57
+00:02:09,905 --> 00:02:11,220
+Let's restore the record.
+
+58
+00:02:11,785 --> 00:02:13,360
+Impact confirmed returns.
+
+59
+00:02:13,655 --> 00:02:16,290
+In Protect, we'll ask, what happened?
+
+60
+00:02:16,415 --> 00:02:18,055
+The assistant explains the result
+
+61
+00:02:18,055 --> 00:02:19,830
+and points back to the records.
+
+62
+00:02:20,075 --> 00:02:21,950
+Open a citation to check it.
+
+63
+00:02:21,955 --> 00:02:23,750
+The assistant helps us navigate.
+
+64
+00:02:23,895 --> 00:02:27,110
+The verification rules remain responsible for the finding.
+
+65
+00:02:27,335 --> 00:02:29,890
+Now, let's take the same case into Studio.
+
+66
+00:02:30,095 --> 00:02:32,575
+The investigation desk shows the stages that ran
+
+67
+00:02:32,575 --> 00:02:34,680
+and the evidence each stage used.
+
+68
+00:02:34,815 --> 00:02:37,170
+There are other ways to test the same idea.
+
+69
+00:02:37,295 --> 00:02:40,250
+In Parcel, a harmless training file has a marker.
+
+70
+00:02:40,475 --> 00:02:43,370
+A matching fingerprint links it to a device inventory.
+
+71
+00:02:43,515 --> 00:02:46,270
+That still doesn't prove somebody opened the file.
+
+72
+00:02:46,515 --> 00:02:48,190
+So, did the money move?
+
+73
+00:02:48,355 --> 00:02:50,215
+In our controlled banking example,
+
+74
+00:02:50,215 --> 00:02:52,670
+the complete evidence supports that conclusion.
+
+75
+00:02:52,795 --> 00:02:56,310
+With only network activity, the answer would be unknown.
+
+76
+00:02:56,535 --> 00:02:58,630
+That's the principle behind Hellix.
+
+77
+00:02:58,835 --> 00:03:01,170
+Show the evidence, explain the decision,
+
+78
+00:03:01,215 --> 00:03:04,050
+and make it possible for someone else to test it.
+

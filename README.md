@@ -1,702 +1,111 @@
-# 🛡️ AEGIS-Ω: Hybrid Multi-Layer Intrusion Detection System
+# Cerberus Hellix
 
-<div align="center">
+**Setting up a second Windows laptop?** Sign in to GitHub with repository access, open [the Windows release](https://github.com/LE-TAPU-KOKO/cerberus-hellix/releases/tag/v0.25-review.1) and download **Hellix-Review-Kit.zip** under Assets. Extract the whole ZIP to a new folder. Open **Hellix-0.25 → Protect.cmd** and keep its console open. Choose **Intrusion detection lab** for the local portal. The kit includes the Python runtime, compiled interface, four model bundles, slides, both captioned films and the updated [seven-page report](review/Final/Hellix-Review-I-ML.pdf). GitHub's automatic source ZIP is for development and requires a separate build.
 
-![AEGIS-Ω Banner](assets/banner_aegis.png)
+Local investigation and replay for web security evidence. Start with one transaction, inspect the records behind a decision and rerun it with a source removed.
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Python](https://img.shields.io/badge/python-3.9+-blue.svg)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2.10-orange.svg)
-![React](https://img.shields.io/badge/React-19-61dafb.svg)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.104+-green.svg)
+**Workstation preview 0.25** • [Presentation and offline setup](docs/review.md) • [Hellix Range](docs/range.md) • [Hellix Protect](docs/protect.md) • [Security tool integrations](docs/ecosystem.md) • [Unified investigation pipeline](docs/pipeline.md) • [Rare attack discovery](docs/rare.md) • [Few-label batch audits](docs/limited.md) • [Calibrated decision recovery](docs/resolution.md) • [Adaptive evidence trust](docs/adaptive.md) • [Independent discovery and evidence recovery](docs/recovery.md) • [Evidence completeness](docs/transparency.md) • [Independent provenance](docs/lineage.md) • [Organizational trust](docs/coordination.md) • [Purchase legitimacy](docs/legitimacy.md) • [Business intent](docs/business.md) • [Action intent](docs/intent.md) • [First contact](docs/contact.md) • [Domain shift and verifier reliability](docs/domain.md) • [Selective verification](docs/selective.md) • [Verified context](docs/context.md) • [Cold-start study](docs/inductive.md) • [Implementation plan](docs/plans/2026-12-27-cerberus-hellix.md) • [Install and formats](INSTALLATION.md) • [Identity behavior](docs/behavior.md) • [HTTP transfer study](docs/generalization.md) • [Experiments](docs/research.md) • [Original AEGIS-Ω project](docs/legacy/README.md)
 
-**Advanced Ensemble Guardian for Intelligent Security - A Next-Generation Network Security Platform Combining Signature Detection, Anomaly Detection, Deep Learning, and Ensemble Methods**
+**Review I** | [PowerPoint](review/Final/Hellix-IDS.pptx), [recorded browser demo](review/Final/Hellix-IDS.mp4), [speaker notes](review/Final/Start-Here.pdf), [viva guide](review/Final/Viva-Guide.pdf) and [practice](review/Final/Practise.html). Open Protect and select **Intrusion detection lab**. The local portal monitors its own access responses. The device monitor checks traffic metadata separately. See [verification and limits](review/Final/Verification.txt) and the [original report](review/Hellix-Review-I-Reference.pdf).
 
-[Features](#-key-features) • [Architecture](#-system-architecture) • [Performance](#-performance-benchmarks) • [Installation](#-installation) • [Documentation](#-documentation)
+**Range in 0.24** · Double-click [Range.cmd](Range.cmd) on a prepared Windows workstation or [start the guided tour](http://127.0.0.1:8731/?v=0.24#range/bank/tour). Choose from six fictional apps and 26 variations. Make a transfer, predict the outcome, withhold the ledger entry and ask Protect what the remaining records prove. Studio can rerun the same investigation and open the related study. Everything in Range runs locally with simulated evidence. [Guide and test results](docs/range.md)
 
-</div>
+**Protect in 0.23** · [Open Protect](http://127.0.0.1:8731/?v=0.23) and choose **Start protection → Stop & investigate** on your own computer. Use **Try a demo** to inspect a signed simulated refund without starting a sensor. Ask a question, inspect the cited events and open that session in Studio. Live monitoring is passive and limited to network metadata. [Setup, privacy and walkthrough](docs/protect.md)
 
----
+**Tool integrations in 0.22** · Choose **AI desk → Run tool demo** in the initial sample. Inspect eight rule matches, compare the refund with a missing ledger entry and export a review draft. **Pipeline map** shows the measured work at each step. Import an approved HAR file or link local tool evidence to a transaction. [All 19 integration decisions and tests](docs/ecosystem.md) · [Setup](INSTALLATION.md#tool-evidence-and-reports)
 
-## 📋 Table of Contents
+**Unified investigations in 0.21** · Open **AI desk → Run pipeline**. Select the transaction to verify, trace the sources that support it, inspect related activity and try a smaller source budget. Save a receipt locally or export the full report. The offline planner is the default. Optional local and hosted planners choose from approved checks. [How it works](docs/pipeline.md) · [Run via API or CLI](INSTALLATION.md#unified-investigations)
 
-- [Overview](#-overview)
-- [Key Features](#-key-features)
-- [System Architecture](#-system-architecture)
-- [Performance Benchmarks](#-performance-benchmarks)
-- [Technology Stack](#-technology-stack)
-- [Installation](#-installation)
-- [Quick Start](#-quick-start)
-- [API Documentation](#-api-documentation)
-- [Project Structure](#-project-structure)
-- [Detection Capabilities](#-detection-capabilities)
-- [Dashboard Features](#-dashboard-features)
-- [Development](#-development)
-- [Contributing](#-contributing)
-- [License](#-license)
-- [Citation](#-citation)
+**Rare attack discovery in 0.20** · Open **Research lab → Rare attacks → Start practice**. Reveal four labels at a time, inspect the held-out ranking and run a separate audit. On ten additional splits of five new 1% benchmark samples, 16 active labels found a positive in 56.8% of runs versus 16% with random selection. No rare-event group passed the review audit. [Results and limitations](docs/rare.md) · [Run on local flows](INSTALLATION.md#active-flow-labeling)
 
----
+**Few-label audits in 0.19** · Open **Research lab → Few labels → Replay batch audit → Verify evidence**. Try copying a witness or cutting the label budget. Inspect the audit sample size, evidence behind a review and the upper error bound on the eligible group. Eight external flow collections show where this worked and where the system deferred. [Study and limitations](docs/limited.md) · [Try a local flow audit](INSTALLATION.md#few-label-flow-audit) · [Provision a signed batch](INSTALLATION.md#signed-batch-review)
 
-## 🎯 Overview
+**Decision recovery in 0.18** · Open **Research lab → Decision recovery → Replay decision recovery → Verify evidence**. Switch between **Adaptive · Balanced**, **Balanced + review recheck** and **Reserve · Calibrated** on the same payment. Compare the signed evidence, read budget and past error counts. Try reversing both reserve sources in the lab. These are opt-in investigation tools. No funds move. [Study and trade-offs](docs/resolution.md) · [Local setup](INSTALLATION.md#calibrated-decision-recovery)
 
-The **AEGIS-Ω (Advanced Ensemble Guardian for Intelligent Security)** is a production-grade, high-performance network security solution that combines traditional signature-based detection with cutting-edge machine learning techniques. Built for security operations centers (SOCs), the system provides real-time analysis of network traffic with industry-leading accuracy and throughput.
+**Adaptive trust in 0.17** · Open **Research lab → Adaptive trust → Replay adaptive trust**. Compare delayed feedback, misleading verification sources and the price of deferring a decision. The full study includes seven signed failure regimes and five external streams. Adaptive policies remain opt-in. [Findings and limitations](docs/adaptive.md) · [Configure independent adjudicators](INSTALLATION.md#adaptive-evidence-trust)
 
-### 🌟 What Makes This Special?
+**Evidence recovery in 0.16** · Open **Research lab → Recovery → Replay recovery**. Verify the first payment to find two missing reports. Then select the lead marked **outside both records** and recover its signed authorization. The read budget, review threshold and prior decision are visible. Compare 256 signed simulations with separate reconciliation studies on municipal payments and federal filings. [Results and limits](docs/recovery.md) · [Field audit](INSTALLATION.md#independent-event-recovery)
 
-- **🔬 4-Layer Detection Strategy**: Signature Analysis → Anomaly Detection → Deep Learning → Ensemble Fusion
-- **⚡ High Performance**: 1334+ packets/second on CPU, 1378-1768 pkt/s on GPU
-- **🎯 Superior Accuracy**: F1-Score ≥0.95 across 12+ attack types
-- **🚀 Modern Architecture**: FastAPI backend + React 19 frontend
-- **📊 Real-Time Analytics**: Live threat visualization and forensic analysis
-- **🔄 Complete Pipeline**: PCAP ingestion → Feature extraction → ML inference → JSON export
+## Run Studio
 
----
+From the repository root with uv, Python 3.12 and Node 22.12+ installed, run the following commands. Dependencies need internet access on first install. The built app runs offline.
 
-## 🔥 Key Features
-
-### Core Capabilities
-
-| Feature | Description |
-|---------|-------------|
-| **Multi-Layer Detection** | 4-stage pipeline combining signature, anomaly, deep learning, and ensemble methods |
-| **Attack Success Analysis** | Determines if detected attacks were successful or blocked based on network evidence |
-| **12+ Attack Types** | SQL Injection, XSS, SSRF, Command Injection, LFI/RFI, Directory Traversal, and more |
-| **Real-Time Processing** | Asynchronous job processing with live status tracking |
-| **PCAP Analysis** | Full PCAP file support with automatic feature extraction |
-| **Forensic Export** | Detailed JSON reports with layer-by-layer detection breakdown |
-| **Interactive Dashboard** | Modern React UI with live charts, heatmaps, and drill-down capabilities |
-| **REST API** | Full-featured FastAPI backend with Swagger/ReDoc documentation |
-
-### Detection Layers
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│  Layer 1: Signature Filter (Regex-based)                    │
-│  ├─ SQL Injection, XSS, Command Injection patterns          │
-│  └─ Instant detection of known attack signatures            │
-├─────────────────────────────────────────────────────────────┤
-│  Layer 2: Autoencoder (Anomaly Detection)                   │
-│  ├─ Deep autoencoder for zero-day attack detection          │
-│  └─ Reconstruction error analysis                           │
-├─────────────────────────────────────────────────────────────┤
-│  Layer 3: BiLSTM Classifier (Deep Learning)                 │
-│  ├─ Bidirectional LSTM for sequence analysis                │
-│  └─ Payload context understanding                           │
-├─────────────────────────────────────────────────────────────┤
-│  Layer 4: Meta-Classifier (Ensemble)                        │
-│  ├─ Random Forest ensemble of all layer outputs             │
-│  └─ Final high-confidence verdict                           │
-└─────────────────────────────────────────────────────────────┘
+```powershell
+uv sync --locked --group research
+npm --prefix studio ci
+npm --prefix studio run build
+uv run --locked python -m uvicorn hellix.api:app --host 127.0.0.1 --port 8731 --no-access-log
 ```
 
----
+Open [Protect](http://127.0.0.1:8731/) or [Studio](http://127.0.0.1:8731/#studio). On Windows, [start.ps1](start.ps1) performs setup and launch. For subsequent offline starts, double-click [Protect.cmd](Protect.cmd). Stop monitoring in Protect before stopping the server with Ctrl+C.
 
-## 🏗️ System Architecture
+To explore the original Studio sample, follow these steps.
 
-```
-┌──────────────────┐         ┌──────────────────┐         ┌──────────────────┐
-│                  │         │                  │         │                  │
-│  React Frontend  │────────▶│  FastAPI Backend │────────▶│  ML Pipeline     │
-│  (Port 5173)     │  HTTP   │  (Port 8000)     │  Async  │  (TensorFlow)    │
-│                  │◀────────│                  │◀────────│                  │
-└──────────────────┘  JSON   └──────────────────┘ Results └──────────────────┘
-        │                            │                            │
-        │                            │                            │
-        ▼                            ▼                            ▼
-┌──────────────────┐         ┌──────────────────┐         ┌──────────────────┐
-│                  │         │                  │         │                  │
-│  UI Components   │         │  PCAP Processor  │         │  4-Layer Engine  │
-│  - Upload        │         │  - Flow Extract  │         │  - Signature     │
-│  - Analytics     │         │  - Payload Parse │         │  - Autoencoder   │
-│  - Visualizations│         │  - Feature Merge │         │  - BiLSTM        │
-│  - Drill-down    │         │  - Job Manager   │         │  - Meta-Clf      │
-│                  │         │                  │         │                  │
-└──────────────────┘         └──────────────────┘         └──────────────────┘
-```
+1. Select **payments.api** in the synthetic sample. Open Verification and inspect E-100, E-103 and E-105.
+2. Disable **Audit**. The policy retracts the impact finding and shows the detection as an attempt. Reset the replay and step backward with the slider.
+3. Select **Research lab** to rerun the policy across the entire dataset. Compare changed and absent cases. Use **Evidence** to search by trace, service or event.
+4. Run **Investigator**. Decrease the source budget and observe how the report changes. Open **Services** to see which systems have coverage.
+5. Import a scoped JSON Lines file. Loading replaces the tab's current dataset. Export saves the selected evidence view. Refresh clears the imported file and returns to the sample.
 
-### Data Flow
+6. Under **Research lab → Transfer study**, switch between WordPress and ECML. Compare frozen and recalibrated results on matched rows. Expand the label breakdown.
+7. Open **Investigator → Save investigation** to store a snapshot. In **Workspace** search your notes, reopen the case or connect a [local feed](INSTALLATION.md#live-feeds-and-investigation-memory).
 
-```
-PCAP File Upload
-    │
-    ▼
-┌──────────────────────────────────────────────┐
-│ Step 1: Flow Feature Extraction (Scapy)     │
-│ → 71 CICFlowMeter features                  │
-└──────────────────────────────────────────────┘
-    │
-    ▼
-┌──────────────────────────────────────────────┐
-│ Step 2: Payload Feature Extraction          │
-│ → HTTP headers, methods, URIs                │
-└──────────────────────────────────────────────┘
-    │
-    ▼
-┌──────────────────────────────────────────────┐
-│ Step 3: Feature Merging                      │
-│ → Combined flow + payload CSV                │
-└──────────────────────────────────────────────┘
-    │
-    ▼
-┌──────────────────────────────────────────────┐
-│ Step 4: ML Inference (4 Layers)             │
-│ → Detailed JSON report with predictions      │
-└──────────────────────────────────────────────┘
-```
+8. Choose **Import evidence → Identity sample**. Open the prior denials at station-4, then follow the earlier origin link. **Research lab → Behavior** compares LANL and RBA by account history. See the [study and reproduction guide](docs/behavior.md).
 
----
+9. Choose **Research lab → Cold start**. Compare new and returning accounts, inspect the forgetting guard, then **Replay cold start** to see the same signed login with its account history withheld. The published tables work without local model weights. See the [cold-start study](docs/inductive.md) for training and limitations.
 
-## 📊 Performance Benchmarks
+10. In **Research lab → Verified context**, compare external data with the separate signed simulations. Select **Replay signed login**. LOGIN-4 shows a device mismatch on a new account. LOGIN-2 shows why stale evidence prevents a score. See the [collector contract and evaluation](docs/context.md).
 
-### Throughput Comparison
+11. Open **Research lab → Selective verification**. Compare the two organization holdouts, switch to first observations and test the degraded or unavailable verifier in **Signed simulations**. Select **Replay verification** to compare CHECK-4 and CHECK-3. All responses are local fixtures. No external challenge is sent.
 
-Our system outperforms existing solutions in both throughput and accuracy:
+12. Open **Research lab → Domain shift**. Compare frozen model cutoffs, first observations and the midpoint reset. Inspect the 25-site simulation, switch between stable and reversed verifier quality and open the signed example. All 0.8 scores remain in shadow mode. The joint detector missed all 69 marked first observations in the SOC sample. See the [study and limitations](docs/domain.md) and [local field evaluator](INSTALLATION.md#domain-transfer-and-verifier-audits).
 
-| Metric | Our System (CPU) | Our System (GPU) | Classic ML IDS | DL Multi-Attack IDS | Efficient CNN IDS |
-|--------|------------------|------------------|----------------|---------------------|-------------------|
-| **Throughput** | **1334 pkt/s** | **1378-1768 pkt/s** | <200 pkt/s | 100-400 pkt/s | Hundreds pkt/s |
-| **F1-Score** | **≥0.95** | **≥0.95** | 0.90-0.95 | 0.93-0.97 | 0.95-0.98 |
-| **Attack Coverage** | **12+ URL attacks** | **12+ URL attacks** | 2-4 web attacks | 5-10 generic | Generic intrusions |
-| **Latency (batch=1)** | **270ms** | **~270ms** | Hundreds ms | 300-800ms | 200-500ms |
-| **Hardware** | **Commodity CPU** | **Commodity GPU** | CPU only | CPU/GPU | CPU only |
-| **CSV/JSON Export** | **✅ Full** | **✅ Full** | Partial | Logs only | No |
+13. Choose **Research lab → First contact**. Compare the four signed environments with unverified public proxies. Select **Replay first contact** and inspect CONTACT-5 for a revocation, CONTACT-3 for recovery and CONTACT-2 for a shared workstation. The [study](docs/contact.md) and [collector guide](INSTALLATION.md#first-contact-replay) explain why the feature stays in shadow mode.
 
-### Detailed Performance Metrics
+14. Open **Research lab → Action intent**. Compare first actions and all actions. Select **Replay actions**. STEP-T-1-2 shows a different recipient from the one confirmed. STEP-T-1-3 shows a change after authorization. Hide Audit to check which evidence survives. Read the [study](docs/intent.md) and [collector guide](INSTALLATION.md#transaction-intent-replay).
 
-```
-┌─────────────────────────────────────────────────────────┐
-│ CPU Benchmarks (TensorFlow 2.10, i7/Ryzen equivalent)  │
-├─────────────────────────────────────────────────────────┤
-│ Model Load Time:        8.2 seconds                     │
-│ Single Packet Latency:  270ms                           │
-│ Batch=10 Throughput:    1.28 pkt/s                      │
-│ Batch=100 Throughput:   12.87 pkt/s                     │
-│ Batch=1000 Throughput:  114.74 pkt/s                    │
-│ Stress Test Throughput: 1334 pkt/s (continuous)         │
-│ CPU Usage:              ~5% average                     │
-│ Memory Usage:           ~74 MB                          │
-└─────────────────────────────────────────────────────────┘
+15. Choose **Research lab → Business intent → Replay payments**. In STEP-B-1-1 the user confirmed a payment to a different account from the one in the prior order. Compare STEP-B-1-5 with STEP-B-1-6 for superseded and updated instructions. The [study](docs/business.md) covers 9,600 signed simulations and separate public data checks. See [field setup](INSTALLATION.md#business-intent-replay).
 
-┌─────────────────────────────────────────────────────────┐
-│ GPU Benchmarks (NVIDIA CUDA-enabled GPU)               │
-├─────────────────────────────────────────────────────────┤
-│ Stress Test Throughput: 823-1768 pkt/s                 │
-│ Batch Processing:       Up to 10x faster for large     │
-│                         batch sizes (>100 packets)      │
-└─────────────────────────────────────────────────────────┘
+16. Choose **Research lab → Legitimacy → Replay purchases**. STEP-L-1-1 has a matching order, recipient and receipt. The known contact disputes the payment. Compare STEP-L-1-5 for two checks using the same evidence and STEP-L-1-6 for language cues alone. See the [results and limitations](docs/legitimacy.md) and [collector setup](INSTALLATION.md#purchase-legitimacy-replay).
+
+17. Open **Research lab → Coordination → Replay approvals**. Follow the common parent in STEP-O-1-1. In STEP-O-1-2 inspect the audit votes and select **Open earlier payment**. Compare STEP-O-1-6 to see the effect of a misleading majority. The [study](docs/coordination.md) separates simulated payments from three external network tests. See [field setup](INSTALLATION.md#coordination-replay).
+
+18. Choose **Research lab → Provenance → Replay provenance**. Inspect the conflicting sources on STEP-N-0-1 and follow the five-person chain on STEP-N-24-1. Compare STEP-N-40-1 when a majority conceals the affiliation. Read the [research report](docs/lineage.md) and [field setup](INSTALLATION.md#independent-provenance).
+
+19. Select **Research lab → Transparency → Replay transparency**. In STEP-Z-0-1, compare five logged reports with three delivered reports. Inspect the witnessed checkpoint. STEP-Z-3-1 has five reports but two differ from the archive. Compare STEP-Z-6-1 and STEP-Z-7-1 to see the limit of a complete log. Read the [results and limitations](docs/transparency.md) and [field setup](INSTALLATION.md#witnessed-evidence-logs).
+
+## What works today
+
+| Component | Preview | Subsequent milestones |
+| --- | --- | --- |
+| Protect | Windows packet metadata, TCP sampling, history, offline assistant, review draft and Studio handoff | Additional platform coverage and guided simulations |
+| Core | Signed denial, application and audit checks, bounded transaction replay, Zeek and EVE JSON subsets, offline HTTP/1 PCAP conversion, local file following and bounded SQLite feeds | Authenticated collector deployment and rotation |
+| AI desk | Snapshot and live-feed investigation, evidence checks, scoped memory, optional flow and recovery checks, ranked follow-up queue | Prospective review, deployment hardening and provider qualification |
+| Studio | Evidence inspection, multi-file imports, service coverage, related-case links, investigation trace, saved reviews, signed identity graph, repeated denials and source removal | Assignment, adjudication and retention automation |
+| Lab | Byte CNN and LightGBM stack, numeric query model, drift diagnostics, HTTP transfer tests, causal GRU, Markov, temporal graph neural network, delayed adaptation, signed identity and device context, pooled logistic regression, uncertainty estimates, class-conditional conformal sets and selective evidence retrieval | Prospective external validation on new sites |
+| Purchase legitimacy | Requisition, vendor status, known-contact response, shared evidence checks and message cautions | Cross-organization validation with independent outcomes and arrival times |
+| Business intent | Independent purchase instructions, revision checks, account ownership and possible payment deception in shadow mode | Live independently administered authorities and outcome adjudication |
+| Action verification | Signed confirmation, action scope, session status, cumulative limits and receipt comparison in shadow mode | Prospective signed trials on independent services, with outcomes and user friction measured separately |
+| Bench | Source ablations and 1,320 additional synthetic stress trials across 22 fixtures | Independent adjudication and analyst comparisons |
+
+**Impact confirmed** requires a denial, action and committed effect, signed by independently pinned sources and linked to the same operation. These checks depend on instrumented producers and correctly provisioned trust. The demo has its own isolated public keys. See the [collector and investigator guide](docs/verification.md).
+
+**The models failed transfer checks.** Local inference runs in shadow mode. Scores cannot establish impact. AI desk uses advisory signals to prioritize its separate review queue. See [model reports and training commands](docs/research.md). The offline planner works without API keys. The optional planners can select sources and follow-up checks. Feeds, receipts and explicitly saved cases persist in local, unencrypted SQLite. This preview has no authentication, tenant isolation or automatic response. Use it only on a trusted single-user machine.
+
+## Verification
+
+```powershell
+uv run --locked --group research python -m pytest -q
+uv run --locked ruff check hellix lab tests
+uv run --locked python -m lab.evaluate
+uv run --locked python -m lab.agents
+uv run --locked python -m lab.robustness
 ```
 
-### Model Performance Metrics
+For browser checks start Studio in a second terminal. Run `uv run --group browser playwright install chromium` once and then `uv run --group browser python -m lab.browser_smoke`. For the live feed, memory and transfer workflows run `uv run --group browser python -m lab.workstation_smoke`. For signed context run `uv run --group browser python -m lab.context_smoke`. For evidence allocation run `uv run --group browser python -m lab.select_smoke`. These tests use synthetic data and store screenshots under ignored .hellix/. Use separate environments when running uv sync concurrently with a server.
 
-- **Accuracy**: 96.8%
-- **Precision**: 95.2%
-- **Recall**: 94.7%
-- **F1-Score**: 0.95
-- **ROC-AUC**: 0.98
+## Lineage
 
----
+Cerberus Hellix continues the SIH 2025 NTRO problem 25229 project by Ajay Bharathi, Suman, Sridhar, Rahul, Ramaswamy and Abinandhidha. The historical code and weights remain in backend/, Frontend/, pcap_to_csv/ and benchmark/. The original documentation is archived in [docs/legacy](docs/legacy/README.md) at baseline revision 8952a2c. Historical performance figures need independent reproduction. Keep the legacy environment isolated.
 
-## 🛠️ Technology Stack
-
-### Backend
-
-| Technology | Version | Purpose |
-|------------|---------|---------|
-| **Python** | 3.9+ | Core language |
-| **FastAPI** | 0.104+ | High-performance async web framework |
-| **TensorFlow** | 2.10.1 | Deep learning models |
-| **Keras** | 2.10.0 | Neural network API |
-| **Scikit-learn** | 1.2.0+ | Traditional ML algorithms |
-| **Scapy** | 2.5.0+ | PCAP parsing and analysis |
-| **Pandas** | 1.5.0+ | Data manipulation |
-| **NumPy** | 1.20-1.24 | Numerical computing |
-| **Uvicorn** | 0.24.0+ | ASGI server |
-
-
-
-### Machine Learning Models
-
-```
-models/
-├── autoencoder_model.h5           # Anomaly detection (Layer 2)
-├── bilstm_model.h5                # Sequence classifier (Layer 3)
-├── meta_classifier.pkl            # Ensemble model (Layer 4)
-├── label_encoder.pkl              # Attack type encoder
-└── feature_scaler.pkl             # Feature normalization
-```
-
----
-
-## 📥 Installation
-
-### Prerequisites
-
-- **Python 3.9 or higher**
-- **Node.js 16+ and npm**
-- **Visual C++ Redistributable** (Windows, for TensorFlow)
-- **Git**
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/Ajayace03/aegis-omega-ids.git
-cd aegis-omega-ids
-```
-
-### 2. Backend Setup
-
-#### Create Virtual Environment
-
-```bash
-# Windows
-python -m venv .venv
-.venv\Scripts\activate
-
-# Linux/macOS
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-#### Install Dependencies
-
-```bash
-cd backend
-pip install -r requirements.txt
-```
-
-#### Verify Models
-
-Ensure the `models/` directory contains:
-- `autoencoder_model.h5`
-- `bilstm_model.h5`
-- `meta_classifier.pkl`
-- `label_encoder.pkl`
-- `feature_scaler.pkl`
-
-### 3. Frontend Setup
-
-```bash
-cd frontend
-npm install
-```
-
-### 4. Environment Configuration
-
-#### Backend (backend/.env)
-
-```properties
-# Optional: Customize paths
-MODELS_DIR=./models
-UPLOAD_DIR=./uploads
-RESULTS_DIR=./inference_results
-```
-
-#### Frontend (frontend/.env)
-
-```properties
-VITE_API_URL=http://localhost:8000/api
-```
-
----
-
-## 🚀 Quick Start
-
-### 1. Start the Backend
-
-```bash
-cd backend
-
-# Development mode (with hot-reload)
-uvicorn app:app --reload --host 0.0.0.0 --port 8000
-
-# Production mode (Windows)
-.\start_server.bat
-
-# Production mode (Linux/macOS)
-uvicorn app:app --host 0.0.0.0 --port 8000 --workers 4
-```
-
-**Backend will be available at**: `http://localhost:8000`
-**API Documentation**: `http://localhost:8000/docs`
-
-### 2. Start the Frontend
-
-```bash
-cd frontend
-
-# Development mode
-npm run dev
-
-# Production build
-npm run build
-npm run preview
-```
-
-**Frontend will be available at**: `http://localhost:5173`
-
-### 3. Analyze Your First PCAP
-
-1. Open the dashboard at `http://localhost:5173`
-2. Click **"Upload PCAP"** or drag-and-drop your `.pcap` file
-3. Monitor real-time processing status
-4. View detailed analysis results with interactive visualizations
-
----
-
-## 📚 API Documentation
-
-### Base URL
-
-```
-http://localhost:8000/api
-```
-
-### Core Endpoints
-
-#### 1. Upload PCAP File
-
-```http
-POST /api/upload
-Content-Type: multipart/form-data
-
-Request Body:
-- file: (binary PCAP file)
-
-Response:
-{
-  "job_id": "uuid-string",
-  "status": "pending",
-  "message": "Upload successful"
-}
-```
-
-#### 2. Check Job Status
-
-```http
-GET /api/status/{job_id}
-
-Response:
-{
-  "job_id": "uuid-string",
-  "status": "processing|completed|failed",
-  "progress": 75,
-  "message": "Step 3/4: Running inference...",
-  "created_at": "2025-01-30T10:00:00Z"
-}
-```
-
-#### 3. Get Analysis Results
-
-```http
-GET /api/results/{job_id}
-
-Response:
-{
-  "job_id": "uuid-string",
-  "total_flows": 1000,
-  "malicious_count": 127,
-  "benign_count": 873,
-  "detection_rate": 0.127,
-  "results": [
-    {
-      "flow_id": "flow_0",
-      "src_ip": "192.168.1.100",
-      "dst_ip": "10.0.0.1",
-      "prediction_verdict": "MALICIOUS",
-      "prediction_confidence": 0.9823,
-      "attack_classification": {
-        "attack_type": "sql_injection",
-        "attack_subtype": "union_based",
-        "severity": 9
-      },
-      "attack_outcome": "BLOCKED",
-      "layer_details": {
-        "layer1": {"detected": true, "patterns": ["sql_keywords"]},
-        "layer2": {"anomaly_score": 0.87},
-        "layer3": {"malicious_prob": 0.95},
-        "layer4": {"ensemble_score": 0.98}
-      }
-    }
-  ]
-}
-```
-
-#### 4. Dashboard Endpoints
-
-```http
-# Attack statistics
-GET /api/dashboard/attack-stats/{job_id}
-
-# Severity heatmap
-GET /api/dashboard/severity-heatmap/{job_id}
-
-# Autoencoder analysis
-GET /api/dashboard/autoencoder-stats/{job_id}
-
-# Timeline data
-GET /api/dashboard/timeline/{job_id}
-```
-
-### Interactive API Documentation
-
-Visit `http://localhost:8000/docs` for full Swagger UI documentation with:
-- Request/response schemas
-- Try-it-out functionality
-- Example payloads
-- Error responses
-
----
-
-## 📂 Project Structure
-
-```
-aegis-omega-ids/
-│
-├── backend/                          # FastAPI backend
-│   ├── app.py                        # Main application entry point
-│   ├── inference.py                  # ML inference pipeline
-│   ├── database.py                   # SQLite job storage
-│   ├── config.py                     # Configuration management
-│   ├── signature_filter.py           # Layer 1: Signature detection
-│   ├── autoencoder.py                # Layer 2: Anomaly detection
-│   ├── bilstm_classifier.py          # Layer 3: Deep learning
-│   ├── meta_classifier.py            # Layer 4: Ensemble
-│   ├── requirements.txt              # Python dependencies
-│   ├── start_server.bat              # Windows launcher
-│   ├── models/                       # Pre-trained ML models
-│   │   ├── autoencoder_model.h5
-│   │   ├── bilstm_model.h5
-│   │   ├── meta_classifier.pkl
-│   │   ├── label_encoder.pkl
-│   │   └── feature_scaler.pkl
-│   ├── uploads/                      # Temporary PCAP storage
-│   ├── inference_results/            # JSON output files
-│   └── logs/                         # Application logs
-│
-├── pcap_to_csv/                      # PCAP processing pipeline
-│   ├── main_pipeline.py              # Complete PCAP → CSV → Inference
-│   ├── flow_extractor.py             # CICFlowMeter feature extraction
-│   ├── payload_extractor.py          # HTTP payload parsing
-│   └── merger.py                     # Flow + Payload merger
-│
-├── frontend/                         # React frontend
-│   ├── src/
-│   │   ├── pages/
-│   │   │   ├── HybridIDSDashboard.jsx      # Main dashboard
-│   │   │   ├── ThreatAnalysisDashboard.jsx # Forensic view
-│   │   │   └── IDSPerformanceDashboard.jsx # System metrics
-│   │   ├── components/               # Reusable UI components
-│   │   ├── services/
-│   │   │   └── api.js                # API client
-│   │   ├── App.jsx                   # Root component
-│   │   └── main.jsx                  # Entry point
-│   ├── package.json                  # Node dependencies
-│   ├── vite.config.js                # Vite configuration
-│   └── .env                          # Environment variables
-│
-├── benchmark/                        # Performance testing
-│   ├── system_benchmarking.py        # Automated benchmarking
-│   ├── benchmark_results.csv         # CPU results
-│   └── benchmark_results_gpu.csv     # GPU results
-│
-├── captured_data/                    # Sample PCAP files
-├── LICENSE                           # MIT License
-└── README.md                         # This file
-```
-
----
-
-## 🎯 Detection Capabilities
-
-### Attack Types Supported
-
-| Attack Type | Severity | Detection Method | Example Signatures |
-|-------------|----------|------------------|-------------------|
-| **SQL Injection** | 🔴 9/10 | Signature + ML | `UNION SELECT`, `' OR 1=1` |
-| **Cross-Site Scripting (XSS)** | 🟡 7/10 | Signature + ML | `<script>`, `javascript:` |
-| **Command Injection** | 🔴 10/10 | Signature + ML | `\|`, `;`, `&&`, backticks |
-| **Local File Inclusion (LFI)** | 🔴 9/10 | Signature + ML | `../`, `/etc/passwd` |
-| **Remote File Inclusion (RFI)** | 🔴 9/10 | Signature + ML | `http://`, `file://` |
-| **Server-Side Request Forgery (SSRF)** | 🟡 8/10 | ML + Context | Internal IP access patterns |
-| **Directory Traversal** | 🟡 8/10 | Signature + ML | `..\\`, `..\` |
-| **XXE Injection** | 🔴 9/10 | Signature + ML | `<!ENTITY`, `SYSTEM` |
-| **Web Shell** | 🔴 10/10 | Signature + ML | `eval()`, `base64_decode` |
-| **Brute Force** | 🟢 6/10 | Behavioral | High failed login rate |
-| **Credential Stuffing** | 🟡 7/10 | Behavioral | Multiple account attempts |
-| **HTTP Parameter Pollution** | 🟢 6/10 | ML | Duplicate parameters |
-
-### Success Detection Indicators
-
-The system analyzes network evidence to determine attack outcomes:
-
-```python
-Success Indicators:
-✅ HTTP 200 OK response         (Weight: 0.4)
-✅ HTTP 3xx redirect             (Weight: 0.2)
-✅ High backward packet count    (Weight: 0.3)
-✅ Normal FIN termination        (Weight: 0.15)
-✅ No RST flag present           (Weight: 0.15)
-
-Outcome Classification:
-- SUCCESSFUL_ATTACK:  Success score > 0.6
-- BLOCKED:            Success score ≤ 0.6
-- BENIGN:             No attack detected
-```
-
----
-
-## 📈 Dashboard Features
-
-### Overview Page
-
-- **Real-time Statistics**: Total flows, detection rates, attack distribution
-- **Attack Type Pie Chart**: Visual breakdown of detected attacks
-- **Severity Heatmap**: Attack types vs. severity levels
-- **Top Attackers**: Source IPs with most malicious activity
-- **Detection Layer Performance**: Layer 1-4 contribution analysis
-
-### Threat Analysis
-
-- **Detailed Flow Table**: Sortable, filterable list of all analyzed packets
-- **Search & Filter**: By verdict, attack type, severity, IP address
-- **Flow Drill-down**: Click any flow for full forensic details:
-  - Network metadata (IPs, ports, protocols)
-  - HTTP details (method, URI, headers)
-  - Attack classification and severity
-  - Layer-by-layer detection breakdown
-  - Success analysis with reasoning
-
-### Performance Dashboard
-
-- **System Metrics**: CPU, memory, processing time
-- **Autoencoder Analysis**: Reconstruction error distribution
-- **BiLSTM Predictions**: Confidence score histograms
-- **Timeline View**: Traffic volume and attacks over time
-
-### Features
-
-- 🔄 **Auto-refresh**: Live data updates every 5 seconds
-- 📥 **CSV Export**: Download filtered results
-- 📊 **Interactive Charts**: Hover tooltips, zoom, pan
-- 🎨 **Dark/Light Mode**: (Optional, if implemented)
-- 📱 **Responsive Design**: Works on desktop, tablet, mobile
-
----
-
-## 💻 Development
-
-### Backend Development
-
-#### Running Tests
-
-```bash
-cd backend
-pytest tests/ -v --cov=.
-```
-
-#### Adding New Attack Signatures
-
-Edit `signature_filter.py`:
-
-```python
-self.patterns['new_attack'] = [
-    (r'attack_pattern1', 'Description'),
-    (r'attack_pattern2', 'Description'),
-]
-```
-
-#### Retraining Models
-
-```bash
-# Example: Retrain autoencoder
-python models/train_autoencoder.py --data data/training.csv --epochs 100
-
-# Retrain BiLSTM
-python models/train_bilstm.py --data data/training.csv --epochs 50
-```
-
-### Frontend Development
-
-#### Available Scripts
-
-```bash
-npm run dev          # Start dev server
-npm run build        # Production build
-npm run preview      # Preview production build
-npm run lint         # Run ESLint
-```
-
-#### Adding New Visualizations
-
-1. Create component in `src/components/`
-2. Import required chart library
-3. Fetch data from API in parent component
-4. Pass data as props
-
-#### Customizing Theme
-
-Edit `src/styles/theme.css`:
-
-```css
-:root {
-  --primary-color: #3b82f6;
-  --danger-color: #ef4444;
-  --success-color: #22c55e;
-}
-```
-
----
-
-## 🤝 Contributing
-
-We welcome contributions! Please follow these steps:
-
-1. **Fork the repository**
-2. **Create a feature branch**: `git checkout -b feature/amazing-feature`
-3. **Commit changes**: `git commit -m 'Add amazing feature'`
-4. **Push to branch**: `git push origin feature/amazing-feature`
-5. **Open a Pull Request**
-
-### Development Guidelines
-
-- Follow PEP 8 for Python code
-- Use ESLint rules for JavaScript/React
-- Write unit tests for new features
-- Update documentation as needed
-- Ensure all tests pass before submitting PR
-
----
-
-## 📖 Citation
-
-If you use this system in your research or project, please cite:
-
-```bibtex
-@software{aegis_omega_ids_2025,
-  author = {[Ajay Bharathi,Suman,Sridhar,RAhul,Ramaswamy,Abinandhidha]},
-  title = {AEGIS-Ω: Advanced Ensemble Guardian for Intelligent Security - Hybrid Multi-Layer Intrusion Detection System},
-  year = {2025},
-  publisher = {https://github.com/Ajayace03},
-  url = {https://github.com/Ajayace03/aegis-omega-ids}
-}
-```
----
-
-## 📞 Support
-
-- **Issues**: [GitHub Issues](https://github.com/Ajayace03/aegis-omega-ids/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/Ajayace03/aegis-omega-ids/discussions)
-- **Email**: ajayak0304@gmail.com
-
----
-
-<div align="center">
-
-**Built with ❤️ for Cybersecurity**
-
-⭐ Star us on GitHub if this project helped you!
-
-[Report Bug](https://github.com/Ajayace03/aegis-omega-ids/issues) • [Request Feature](https://github.com/Ajayace03/aegis-omega-ids/issues) • [Documentation](https://github.com/Ajayace03/aegis-omega-ids/wiki)
-
-</div>
+[License](LICENSE)

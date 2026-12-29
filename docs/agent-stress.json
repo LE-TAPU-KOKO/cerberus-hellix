@@ -1,0 +1,20 @@
+{
+  "fixtures": 22,
+  "planners": [
+    "offline",
+    "reverse",
+    "fabrication",
+    "outage",
+    "denied tool"
+  ],
+  "counts": {
+    "runs": 1320,
+    "budget exhausted": 880,
+    "reads": 4320,
+    "fallbacks": 792,
+    "empty reads": 244,
+    "complete": 380,
+    "missing evidence": 60
+  },
+  "failures": []
+}

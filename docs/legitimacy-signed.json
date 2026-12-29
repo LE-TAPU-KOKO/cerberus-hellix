@@ -1,0 +1,2851 @@
+{
+  "standard": {
+    "primary": {
+      "first": {
+        "baseline": {
+          "n": 300,
+          "scored": 300,
+          "flags": 0,
+          "marked": 39,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.08966985360023902
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 39,
+          "reasons": {
+            "evidence aligned": 300
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "demand": {
+          "n": 300,
+          "scored": 294,
+          "flags": 23,
+          "marked": 39,
+          "tp": 23,
+          "recall": 0.5897435897435898,
+          "precision": 1.0,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.43418348473344903,
+            0.7292091056459952
+          ],
+          "undecided": 6,
+          "deferred_marks": 2,
+          "supported_marks": 14,
+          "reasons": {
+            "requisition agrees": 271,
+            "requisition cancelled": 14,
+            "requisition scope mismatch": 9,
+            "demand missing": 3,
+            "demand shared evidence": 3
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "corroborated": {
+          "n": 300,
+          "scored": 294,
+          "flags": 39,
+          "marked": 39,
+          "tp": 39,
+          "recall": 1.0,
+          "precision": 1.0,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.9103301463997611,
+            1.0
+          ],
+          "undecided": 6,
+          "deferred_marks": 0,
+          "supported_marks": 0,
+          "reasons": {
+            "independent evidence agrees": 255,
+            "requisition cancelled": 14,
+            "requisition scope mismatch": 9,
+            "standing missing": 2,
+            "known contact denied payment": 8,
+            "supplier suspended": 8,
+            "demand missing": 2,
+            "demand shared evidence": 2
+          },
+          "false_reasons": {},
+          "passed": true
+        },
+        "full": {
+          "n": 300,
+          "scored": 291,
+          "flags": 39,
+          "marked": 39,
+          "tp": 39,
+          "recall": 1.0,
+          "precision": 1.0,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.9103301463997611,
+            1.0
+          ],
+          "undecided": 9,
+          "deferred_marks": 0,
+          "supported_marks": 0,
+          "reasons": {
+            "independent evidence agrees": 252,
+            "requisition cancelled": 14,
+            "requisition scope mismatch": 9,
+            "standing missing": 2,
+            "known contact denied payment": 8,
+            "supplier suspended": 8,
+            "demand missing": 2,
+            "communication needs review": 3,
+            "demand shared evidence": 2
+          },
+          "false_reasons": {},
+          "passed": true
+        },
+        "shared": 3
+      },
+      "all": {
+        "baseline": {
+          "n": 600,
+          "scored": 600,
+          "flags": 0,
+          "marked": 76,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.04811526823109757
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 76,
+          "reasons": {
+            "evidence aligned": 600
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "demand": {
+          "n": 600,
+          "scored": 589,
+          "flags": 42,
+          "marked": 76,
+          "tp": 42,
+          "recall": 0.5526315789473685,
+          "precision": 1.0,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.4410031528161144,
+            0.6591952400016647
+          ],
+          "undecided": 11,
+          "deferred_marks": 4,
+          "supported_marks": 30,
+          "reasons": {
+            "requisition agrees": 547,
+            "requisition cancelled": 25,
+            "requisition scope mismatch": 17,
+            "demand shared evidence": 7,
+            "demand missing": 4
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "corroborated": {
+          "n": 600,
+          "scored": 585,
+          "flags": 74,
+          "marked": 76,
+          "tp": 73,
+          "recall": 0.9605263157894737,
+          "precision": 0.9864864864864865,
+          "background_per_100k": 190.83969465648855,
+          "recall95": [
+            0.8902503272853767,
+            0.9864856098701914
+          ],
+          "undecided": 15,
+          "deferred_marks": 2,
+          "supported_marks": 1,
+          "reasons": {
+            "independent evidence agrees": 511,
+            "known contact denied payment": 16,
+            "requisition cancelled": 25,
+            "requisition scope mismatch": 17,
+            "demand shared evidence": 6,
+            "standing missing": 4,
+            "supplier suspended": 16,
+            "demand missing": 3,
+            "callback missing": 2
+          },
+          "false_reasons": {
+            "known contact denied payment": 1
+          },
+          "passed": true
+        },
+        "full": {
+          "n": 600,
+          "scored": 575,
+          "flags": 74,
+          "marked": 76,
+          "tp": 73,
+          "recall": 0.9605263157894737,
+          "precision": 0.9864864864864865,
+          "background_per_100k": 190.83969465648855,
+          "recall95": [
+            0.8902503272853767,
+            0.9864856098701914
+          ],
+          "undecided": 25,
+          "deferred_marks": 2,
+          "supported_marks": 1,
+          "reasons": {
+            "independent evidence agrees": 501,
+            "known contact denied payment": 16,
+            "requisition cancelled": 25,
+            "requisition scope mismatch": 17,
+            "demand shared evidence": 6,
+            "standing missing": 4,
+            "supplier suspended": 16,
+            "communication needs review": 10,
+            "demand missing": 3,
+            "callback missing": 2
+          },
+          "false_reasons": {
+            "known contact denied payment": 1
+          },
+          "passed": true
+        },
+        "shared": 7
+      }
+    },
+    "replicates": [
+      {
+        "first": {
+          "baseline": {
+            "n": 300,
+            "scored": 300,
+            "flags": 0,
+            "marked": 31,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.11025900073475385
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 31,
+            "reasons": {
+              "evidence aligned": 300
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 300,
+            "scored": 294,
+            "flags": 16,
+            "marked": 31,
+            "tp": 16,
+            "recall": 0.5161290322580645,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.34840118286973176,
+              0.6803001396872117
+            ],
+            "undecided": 6,
+            "deferred_marks": 1,
+            "supported_marks": 14,
+            "reasons": {
+              "demand shared evidence": 5,
+              "requisition agrees": 278,
+              "requisition scope mismatch": 5,
+              "requisition cancelled": 11,
+              "demand missing": 1
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "corroborated": {
+            "n": 300,
+            "scored": 292,
+            "flags": 26,
+            "marked": 31,
+            "tp": 26,
+            "recall": 0.8387096774193549,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6736529727502112,
+              0.9290748009456007
+            ],
+            "undecided": 8,
+            "deferred_marks": 1,
+            "supported_marks": 4,
+            "reasons": {
+              "demand shared evidence": 5,
+              "independent evidence agrees": 266,
+              "requisition scope mismatch": 5,
+              "requisition cancelled": 11,
+              "known contact denied payment": 2,
+              "supplier suspended": 8,
+              "demand missing": 1,
+              "callback missing": 1,
+              "standing missing": 1
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "full": {
+            "n": 300,
+            "scored": 286,
+            "flags": 26,
+            "marked": 31,
+            "tp": 26,
+            "recall": 0.8387096774193549,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6736529727502112,
+              0.9290748009456007
+            ],
+            "undecided": 14,
+            "deferred_marks": 4,
+            "supported_marks": 1,
+            "reasons": {
+              "demand shared evidence": 5,
+              "communication needs review": 6,
+              "independent evidence agrees": 260,
+              "requisition scope mismatch": 5,
+              "requisition cancelled": 11,
+              "known contact denied payment": 2,
+              "supplier suspended": 8,
+              "demand missing": 1,
+              "callback missing": 1,
+              "standing missing": 1
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "shared": 5
+        },
+        "all": {
+          "baseline": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 66,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.05500446725160935
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 66,
+            "reasons": {
+              "evidence aligned": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 600,
+            "scored": 588,
+            "flags": 36,
+            "marked": 66,
+            "tp": 36,
+            "recall": 0.5454545454545454,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.4261479973870642,
+              0.6597606874082441
+            ],
+            "undecided": 12,
+            "deferred_marks": 1,
+            "supported_marks": 29,
+            "reasons": {
+              "demand shared evidence": 10,
+              "requisition agrees": 552,
+              "requisition scope mismatch": 12,
+              "requisition cancelled": 24,
+              "demand missing": 2
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "corroborated": {
+            "n": 600,
+            "scored": 586,
+            "flags": 59,
+            "marked": 66,
+            "tp": 59,
+            "recall": 0.8939393939393939,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.7968747426118539,
+              0.9476671922808175
+            ],
+            "undecided": 14,
+            "deferred_marks": 1,
+            "supported_marks": 6,
+            "reasons": {
+              "demand shared evidence": 10,
+              "independent evidence agrees": 527,
+              "requisition scope mismatch": 12,
+              "requisition cancelled": 24,
+              "known contact denied payment": 9,
+              "supplier suspended": 14,
+              "demand missing": 2,
+              "callback missing": 1,
+              "standing missing": 1
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "full": {
+            "n": 600,
+            "scored": 571,
+            "flags": 59,
+            "marked": 66,
+            "tp": 59,
+            "recall": 0.8939393939393939,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.7968747426118539,
+              0.9476671922808175
+            ],
+            "undecided": 29,
+            "deferred_marks": 5,
+            "supported_marks": 2,
+            "reasons": {
+              "demand shared evidence": 10,
+              "independent evidence agrees": 512,
+              "communication needs review": 15,
+              "requisition scope mismatch": 12,
+              "requisition cancelled": 24,
+              "known contact denied payment": 9,
+              "supplier suspended": 14,
+              "demand missing": 2,
+              "callback missing": 1,
+              "standing missing": 1
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "shared": 10
+        }
+      },
+      {
+        "first": {
+          "baseline": {
+            "n": 300,
+            "scored": 300,
+            "flags": 0,
+            "marked": 32,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1071827150573635
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 32,
+            "reasons": {
+              "evidence aligned": 300
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 300,
+            "scored": 294,
+            "flags": 21,
+            "marked": 32,
+            "tp": 21,
+            "recall": 0.65625,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.4831077350878594,
+              0.7958976664567146
+            ],
+            "undecided": 6,
+            "deferred_marks": 0,
+            "supported_marks": 11,
+            "reasons": {
+              "requisition agrees": 273,
+              "requisition cancelled": 17,
+              "demand missing": 1,
+              "requisition scope mismatch": 4,
+              "demand shared evidence": 5
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "corroborated": {
+            "n": 300,
+            "scored": 289,
+            "flags": 31,
+            "marked": 32,
+            "tp": 31,
+            "recall": 0.96875,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8425539219962727,
+              0.9944622826374491
+            ],
+            "undecided": 11,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "independent evidence agrees": 258,
+              "requisition cancelled": 17,
+              "demand missing": 1,
+              "requisition scope mismatch": 4,
+              "supplier suspended": 3,
+              "known contact denied payment": 7,
+              "demand shared evidence": 5,
+              "callback missing": 4,
+              "standing missing": 1
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "full": {
+            "n": 300,
+            "scored": 285,
+            "flags": 31,
+            "marked": 32,
+            "tp": 31,
+            "recall": 0.96875,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.8425539219962727,
+              0.9944622826374491
+            ],
+            "undecided": 15,
+            "deferred_marks": 1,
+            "supported_marks": 0,
+            "reasons": {
+              "independent evidence agrees": 254,
+              "requisition cancelled": 17,
+              "demand missing": 1,
+              "communication needs review": 4,
+              "requisition scope mismatch": 4,
+              "supplier suspended": 3,
+              "known contact denied payment": 7,
+              "demand shared evidence": 5,
+              "callback missing": 4,
+              "standing missing": 1
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "shared": 5
+        },
+        "all": {
+          "baseline": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 60,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.06017393047793288
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 60,
+            "reasons": {
+              "evidence aligned": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 600,
+            "scored": 590,
+            "flags": 36,
+            "marked": 60,
+            "tp": 35,
+            "recall": 0.5833333333333334,
+            "precision": 0.9722222222222222,
+            "background_per_100k": 185.1851851851852,
+            "recall95": [
+              0.45727854313239613,
+              0.6993591351212817
+            ],
+            "undecided": 10,
+            "deferred_marks": 0,
+            "supported_marks": 25,
+            "reasons": {
+              "requisition agrees": 554,
+              "demand shared evidence": 7,
+              "requisition cancelled": 28,
+              "requisition scope mismatch": 8,
+              "demand missing": 3
+            },
+            "false_reasons": {
+              "requisition cancelled": 1
+            },
+            "passed": false
+          },
+          "corroborated": {
+            "n": 600,
+            "scored": 583,
+            "flags": 58,
+            "marked": 60,
+            "tp": 56,
+            "recall": 0.9333333333333333,
+            "precision": 0.9655172413793104,
+            "background_per_100k": 370.3703703703704,
+            "recall95": [
+              0.8407442010623228,
+              0.973771725856802
+            ],
+            "undecided": 17,
+            "deferred_marks": 0,
+            "supported_marks": 4,
+            "reasons": {
+              "independent evidence agrees": 525,
+              "supplier suspended": 11,
+              "demand shared evidence": 7,
+              "requisition cancelled": 28,
+              "requisition scope mismatch": 8,
+              "demand missing": 3,
+              "known contact denied payment": 11,
+              "standing missing": 2,
+              "callback missing": 5
+            },
+            "false_reasons": {
+              "requisition cancelled": 1,
+              "known contact denied payment": 1
+            },
+            "passed": true
+          },
+          "full": {
+            "n": 600,
+            "scored": 572,
+            "flags": 58,
+            "marked": 60,
+            "tp": 56,
+            "recall": 0.9333333333333333,
+            "precision": 0.9655172413793104,
+            "background_per_100k": 370.3703703703704,
+            "recall95": [
+              0.8407442010623228,
+              0.973771725856802
+            ],
+            "undecided": 28,
+            "deferred_marks": 2,
+            "supported_marks": 2,
+            "reasons": {
+              "independent evidence agrees": 514,
+              "communication needs review": 11,
+              "supplier suspended": 11,
+              "demand shared evidence": 7,
+              "requisition cancelled": 28,
+              "requisition scope mismatch": 8,
+              "demand missing": 3,
+              "known contact denied payment": 11,
+              "standing missing": 2,
+              "callback missing": 5
+            },
+            "false_reasons": {
+              "requisition cancelled": 1,
+              "known contact denied payment": 1
+            },
+            "passed": true
+          },
+          "shared": 7
+        }
+      }
+    ]
+  },
+  "onboarding": {
+    "primary": {
+      "first": {
+        "baseline": {
+          "n": 300,
+          "scored": 300,
+          "flags": 0,
+          "marked": 30,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.11351709139047798
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 30,
+          "reasons": {
+            "evidence aligned": 300
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "demand": {
+          "n": 300,
+          "scored": 270,
+          "flags": 18,
+          "marked": 30,
+          "tp": 16,
+          "recall": 0.5333333333333333,
+          "precision": 0.8888888888888888,
+          "background_per_100k": 740.7407407407408,
+          "recall95": [
+            0.36142013281525043,
+            0.6976787277587178
+          ],
+          "undecided": 30,
+          "deferred_marks": 4,
+          "supported_marks": 10,
+          "reasons": {
+            "requisition agrees": 252,
+            "demand missing": 23,
+            "requisition cancelled": 14,
+            "requisition scope mismatch": 4,
+            "demand shared evidence": 7
+          },
+          "false_reasons": {
+            "requisition scope mismatch": 1,
+            "requisition cancelled": 1
+          },
+          "passed": false
+        },
+        "corroborated": {
+          "n": 300,
+          "scored": 228,
+          "flags": 29,
+          "marked": 30,
+          "tp": 25,
+          "recall": 0.8333333333333334,
+          "precision": 0.8620689655172413,
+          "background_per_100k": 1481.4814814814815,
+          "recall95": [
+            0.6643529481431982,
+            0.9266356575964831
+          ],
+          "undecided": 72,
+          "deferred_marks": 4,
+          "supported_marks": 1,
+          "reasons": {
+            "independent evidence agrees": 199,
+            "demand missing": 23,
+            "standing missing": 21,
+            "supplier suspended": 8,
+            "requisition cancelled": 14,
+            "callback missing": 21,
+            "known contact denied payment": 3,
+            "requisition scope mismatch": 4,
+            "demand shared evidence": 7
+          },
+          "false_reasons": {
+            "known contact denied payment": 2,
+            "requisition scope mismatch": 1,
+            "requisition cancelled": 1
+          },
+          "passed": false
+        },
+        "full": {
+          "n": 300,
+          "scored": 224,
+          "flags": 29,
+          "marked": 30,
+          "tp": 25,
+          "recall": 0.8333333333333334,
+          "precision": 0.8620689655172413,
+          "background_per_100k": 1481.4814814814815,
+          "recall95": [
+            0.6643529481431982,
+            0.9266356575964831
+          ],
+          "undecided": 76,
+          "deferred_marks": 4,
+          "supported_marks": 1,
+          "reasons": {
+            "independent evidence agrees": 195,
+            "demand missing": 23,
+            "standing missing": 21,
+            "supplier suspended": 8,
+            "requisition cancelled": 14,
+            "callback missing": 21,
+            "known contact denied payment": 3,
+            "communication needs review": 4,
+            "requisition scope mismatch": 4,
+            "demand shared evidence": 7
+          },
+          "false_reasons": {
+            "known contact denied payment": 2,
+            "requisition scope mismatch": 1,
+            "requisition cancelled": 1
+          },
+          "passed": false
+        },
+        "shared": 7
+      },
+      "all": {
+        "baseline": {
+          "n": 600,
+          "scored": 600,
+          "flags": 0,
+          "marked": 68,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.05347319658804926
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 68,
+          "reasons": {
+            "evidence aligned": 600
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "demand": {
+          "n": 600,
+          "scored": 533,
+          "flags": 40,
+          "marked": 68,
+          "tp": 38,
+          "recall": 0.5588235294117647,
+          "precision": 0.95,
+          "background_per_100k": 375.9398496240602,
+          "recall95": [
+            0.44081654438286205,
+            0.670539550136191
+          ],
+          "undecided": 67,
+          "deferred_marks": 4,
+          "supported_marks": 26,
+          "reasons": {
+            "requisition agrees": 493,
+            "demand missing": 51,
+            "requisition cancelled": 27,
+            "demand shared evidence": 16,
+            "requisition scope mismatch": 13
+          },
+          "false_reasons": {
+            "requisition scope mismatch": 1,
+            "requisition cancelled": 1
+          },
+          "passed": false
+        },
+        "corroborated": {
+          "n": 600,
+          "scored": 454,
+          "flags": 64,
+          "marked": 68,
+          "tp": 58,
+          "recall": 0.8529411764705882,
+          "precision": 0.90625,
+          "background_per_100k": 1127.8195488721803,
+          "recall95": [
+            0.7500238655053636,
+            0.9181127016089546
+          ],
+          "undecided": 146,
+          "deferred_marks": 6,
+          "supported_marks": 4,
+          "reasons": {
+            "independent evidence agrees": 390,
+            "demand missing": 49,
+            "requisition cancelled": 27,
+            "callback missing": 39,
+            "standing missing": 42,
+            "supplier suspended": 15,
+            "known contact denied payment": 9,
+            "demand shared evidence": 16,
+            "requisition scope mismatch": 13
+          },
+          "false_reasons": {
+            "known contact denied payment": 3,
+            "supplier suspended": 1,
+            "requisition scope mismatch": 1,
+            "requisition cancelled": 1
+          },
+          "passed": false
+        },
+        "full": {
+          "n": 600,
+          "scored": 447,
+          "flags": 64,
+          "marked": 68,
+          "tp": 58,
+          "recall": 0.8529411764705882,
+          "precision": 0.90625,
+          "background_per_100k": 1127.8195488721803,
+          "recall95": [
+            0.7500238655053636,
+            0.9181127016089546
+          ],
+          "undecided": 153,
+          "deferred_marks": 6,
+          "supported_marks": 4,
+          "reasons": {
+            "independent evidence agrees": 383,
+            "demand missing": 49,
+            "requisition cancelled": 27,
+            "callback missing": 39,
+            "standing missing": 42,
+            "supplier suspended": 15,
+            "known contact denied payment": 9,
+            "demand shared evidence": 16,
+            "communication needs review": 7,
+            "requisition scope mismatch": 13
+          },
+          "false_reasons": {
+            "known contact denied payment": 3,
+            "supplier suspended": 1,
+            "requisition scope mismatch": 1,
+            "requisition cancelled": 1
+          },
+          "passed": false
+        },
+        "shared": 16
+      }
+    },
+    "replicates": [
+      {
+        "first": {
+          "baseline": {
+            "n": 300,
+            "scored": 300,
+            "flags": 0,
+            "marked": 23,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.14312112541726274
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 23,
+            "reasons": {
+              "evidence aligned": 300
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 300,
+            "scored": 268,
+            "flags": 11,
+            "marked": 23,
+            "tp": 8,
+            "recall": 0.34782608695652173,
+            "precision": 0.7272727272727273,
+            "background_per_100k": 1083.0324909747292,
+            "recall95": [
+              0.18811054636982236,
+              0.5511002309310836
+            ],
+            "undecided": 32,
+            "deferred_marks": 1,
+            "supported_marks": 14,
+            "reasons": {
+              "requisition agrees": 257,
+              "demand missing": 29,
+              "requisition scope mismatch": 6,
+              "demand shared evidence": 3,
+              "requisition cancelled": 5
+            },
+            "false_reasons": {
+              "requisition cancelled": 1,
+              "requisition scope mismatch": 2
+            },
+            "passed": false
+          },
+          "corroborated": {
+            "n": 300,
+            "scored": 214,
+            "flags": 21,
+            "marked": 23,
+            "tp": 17,
+            "recall": 0.7391304347826086,
+            "precision": 0.8095238095238095,
+            "background_per_100k": 1444.043321299639,
+            "recall95": [
+              0.5352960945624944,
+              0.8745155411075104
+            ],
+            "undecided": 86,
+            "deferred_marks": 2,
+            "supported_marks": 4,
+            "reasons": {
+              "independent evidence agrees": 193,
+              "demand missing": 29,
+              "standing missing": 28,
+              "callback missing": 26,
+              "supplier suspended": 5,
+              "known contact denied payment": 5,
+              "requisition scope mismatch": 6,
+              "demand shared evidence": 3,
+              "requisition cancelled": 5
+            },
+            "false_reasons": {
+              "requisition cancelled": 1,
+              "requisition scope mismatch": 2,
+              "supplier suspended": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 300,
+            "scored": 210,
+            "flags": 21,
+            "marked": 23,
+            "tp": 17,
+            "recall": 0.7391304347826086,
+            "precision": 0.8095238095238095,
+            "background_per_100k": 1444.043321299639,
+            "recall95": [
+              0.5352960945624944,
+              0.8745155411075104
+            ],
+            "undecided": 90,
+            "deferred_marks": 5,
+            "supported_marks": 1,
+            "reasons": {
+              "independent evidence agrees": 189,
+              "demand missing": 29,
+              "standing missing": 28,
+              "callback missing": 26,
+              "communication needs review": 4,
+              "supplier suspended": 5,
+              "known contact denied payment": 5,
+              "requisition scope mismatch": 6,
+              "demand shared evidence": 3,
+              "requisition cancelled": 5
+            },
+            "false_reasons": {
+              "requisition cancelled": 1,
+              "requisition scope mismatch": 2,
+              "supplier suspended": 1
+            },
+            "passed": false
+          },
+          "shared": 3
+        },
+        "all": {
+          "baseline": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 48,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.0741026511527422
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 48,
+            "reasons": {
+              "evidence aligned": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 600,
+            "scored": 535,
+            "flags": 25,
+            "marked": 48,
+            "tp": 18,
+            "recall": 0.375,
+            "precision": 0.72,
+            "background_per_100k": 1268.1159420289855,
+            "recall95": [
+              0.2521507240406812,
+              0.5163749387475044
+            ],
+            "undecided": 65,
+            "deferred_marks": 4,
+            "supported_marks": 26,
+            "reasons": {
+              "requisition agrees": 510,
+              "demand missing": 58,
+              "requisition cancelled": 11,
+              "requisition scope mismatch": 14,
+              "demand shared evidence": 7
+            },
+            "false_reasons": {
+              "requisition scope mismatch": 6,
+              "requisition cancelled": 1
+            },
+            "passed": false
+          },
+          "corroborated": {
+            "n": 600,
+            "scored": 434,
+            "flags": 43,
+            "marked": 48,
+            "tp": 33,
+            "recall": 0.6875,
+            "precision": 0.7674418604651163,
+            "background_per_100k": 1811.5942028985507,
+            "recall95": [
+              0.5466666274950367,
+              0.800544878322685
+            ],
+            "undecided": 166,
+            "deferred_marks": 6,
+            "supported_marks": 9,
+            "reasons": {
+              "independent evidence agrees": 391,
+              "standing missing": 46,
+              "demand missing": 57,
+              "callback missing": 56,
+              "requisition cancelled": 11,
+              "known contact denied payment": 11,
+              "supplier suspended": 7,
+              "requisition scope mismatch": 14,
+              "demand shared evidence": 7
+            },
+            "false_reasons": {
+              "requisition scope mismatch": 6,
+              "known contact denied payment": 1,
+              "requisition cancelled": 1,
+              "supplier suspended": 2
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 600,
+            "scored": 426,
+            "flags": 43,
+            "marked": 48,
+            "tp": 33,
+            "recall": 0.6875,
+            "precision": 0.7674418604651163,
+            "background_per_100k": 1811.5942028985507,
+            "recall95": [
+              0.5466666274950367,
+              0.800544878322685
+            ],
+            "undecided": 174,
+            "deferred_marks": 12,
+            "supported_marks": 3,
+            "reasons": {
+              "independent evidence agrees": 383,
+              "standing missing": 46,
+              "demand missing": 57,
+              "callback missing": 56,
+              "requisition cancelled": 11,
+              "known contact denied payment": 11,
+              "communication needs review": 8,
+              "supplier suspended": 7,
+              "requisition scope mismatch": 14,
+              "demand shared evidence": 7
+            },
+            "false_reasons": {
+              "requisition scope mismatch": 6,
+              "known contact denied payment": 1,
+              "requisition cancelled": 1,
+              "supplier suspended": 2
+            },
+            "passed": false
+          },
+          "shared": 7
+        }
+      },
+      {
+        "first": {
+          "baseline": {
+            "n": 300,
+            "scored": 300,
+            "flags": 0,
+            "marked": 23,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.14312112541726274
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 23,
+            "reasons": {
+              "evidence aligned": 300
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 300,
+            "scored": 284,
+            "flags": 17,
+            "marked": 23,
+            "tp": 15,
+            "recall": 0.6521739130434783,
+            "precision": 0.8823529411764706,
+            "background_per_100k": 722.0216606498195,
+            "recall95": [
+              0.4488997690689164,
+              0.8118894536301776
+            ],
+            "undecided": 16,
+            "deferred_marks": 0,
+            "supported_marks": 8,
+            "reasons": {
+              "demand missing": 13,
+              "requisition agrees": 267,
+              "requisition scope mismatch": 7,
+              "requisition cancelled": 10,
+              "demand shared evidence": 3
+            },
+            "false_reasons": {
+              "requisition scope mismatch": 2
+            },
+            "passed": false
+          },
+          "corroborated": {
+            "n": 300,
+            "scored": 233,
+            "flags": 28,
+            "marked": 23,
+            "tp": 21,
+            "recall": 0.9130434782608695,
+            "precision": 0.75,
+            "background_per_100k": 2527.075812274368,
+            "recall95": [
+              0.7320359570190598,
+              0.9758205045927666
+            ],
+            "undecided": 67,
+            "deferred_marks": 1,
+            "supported_marks": 1,
+            "reasons": {
+              "demand missing": 13,
+              "independent evidence agrees": 205,
+              "callback missing": 28,
+              "known contact denied payment": 6,
+              "standing missing": 23,
+              "requisition scope mismatch": 7,
+              "requisition cancelled": 10,
+              "demand shared evidence": 3,
+              "supplier suspended": 5
+            },
+            "false_reasons": {
+              "known contact denied payment": 4,
+              "requisition scope mismatch": 2,
+              "supplier suspended": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 300,
+            "scored": 229,
+            "flags": 28,
+            "marked": 23,
+            "tp": 21,
+            "recall": 0.9130434782608695,
+            "precision": 0.75,
+            "background_per_100k": 2527.075812274368,
+            "recall95": [
+              0.7320359570190598,
+              0.9758205045927666
+            ],
+            "undecided": 71,
+            "deferred_marks": 2,
+            "supported_marks": 0,
+            "reasons": {
+              "demand missing": 13,
+              "independent evidence agrees": 201,
+              "callback missing": 28,
+              "known contact denied payment": 6,
+              "standing missing": 23,
+              "requisition scope mismatch": 7,
+              "communication needs review": 4,
+              "requisition cancelled": 10,
+              "demand shared evidence": 3,
+              "supplier suspended": 5
+            },
+            "false_reasons": {
+              "known contact denied payment": 4,
+              "requisition scope mismatch": 2,
+              "supplier suspended": 1
+            },
+            "passed": false
+          },
+          "shared": 3
+        },
+        "all": {
+          "baseline": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 54,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.0664158667810019
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 54,
+            "reasons": {
+              "evidence aligned": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 600,
+            "scored": 551,
+            "flags": 31,
+            "marked": 54,
+            "tp": 29,
+            "recall": 0.5370370370370371,
+            "precision": 0.9354838709677419,
+            "background_per_100k": 366.3003663003663,
+            "recall95": [
+              0.4060512701625495,
+              0.6631031100758947
+            ],
+            "undecided": 49,
+            "deferred_marks": 6,
+            "supported_marks": 19,
+            "reasons": {
+              "demand missing": 37,
+              "requisition agrees": 520,
+              "demand shared evidence": 12,
+              "requisition cancelled": 19,
+              "requisition scope mismatch": 12
+            },
+            "false_reasons": {
+              "requisition scope mismatch": 2
+            },
+            "passed": false
+          },
+          "corroborated": {
+            "n": 600,
+            "scored": 464,
+            "flags": 54,
+            "marked": 54,
+            "tp": 45,
+            "recall": 0.8333333333333334,
+            "precision": 0.8333333333333334,
+            "background_per_100k": 1648.3516483516485,
+            "recall95": [
+              0.7126323220121026,
+              0.9097571001338961
+            ],
+            "undecided": 136,
+            "deferred_marks": 7,
+            "supported_marks": 2,
+            "reasons": {
+              "demand missing": 36,
+              "independent evidence agrees": 410,
+              "callback missing": 48,
+              "known contact denied payment": 12,
+              "standing missing": 41,
+              "demand shared evidence": 11,
+              "requisition cancelled": 19,
+              "requisition scope mismatch": 12,
+              "supplier suspended": 11
+            },
+            "false_reasons": {
+              "known contact denied payment": 5,
+              "requisition scope mismatch": 2,
+              "supplier suspended": 2
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 600,
+            "scored": 457,
+            "flags": 54,
+            "marked": 54,
+            "tp": 45,
+            "recall": 0.8333333333333334,
+            "precision": 0.8333333333333334,
+            "background_per_100k": 1648.3516483516485,
+            "recall95": [
+              0.7126323220121026,
+              0.9097571001338961
+            ],
+            "undecided": 143,
+            "deferred_marks": 9,
+            "supported_marks": 0,
+            "reasons": {
+              "demand missing": 36,
+              "independent evidence agrees": 403,
+              "callback missing": 48,
+              "known contact denied payment": 12,
+              "standing missing": 41,
+              "demand shared evidence": 11,
+              "requisition cancelled": 19,
+              "requisition scope mismatch": 12,
+              "communication needs review": 7,
+              "supplier suspended": 11
+            },
+            "false_reasons": {
+              "known contact denied payment": 5,
+              "requisition scope mismatch": 2,
+              "supplier suspended": 2
+            },
+            "passed": false
+          },
+          "shared": 12
+        }
+      }
+    ]
+  },
+  "shared": {
+    "primary": {
+      "first": {
+        "baseline": {
+          "n": 300,
+          "scored": 300,
+          "flags": 0,
+          "marked": 34,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.10151790621961015
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 34,
+          "reasons": {
+            "evidence aligned": 300
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "demand": {
+          "n": 300,
+          "scored": 117,
+          "flags": 10,
+          "marked": 34,
+          "tp": 9,
+          "recall": 0.2647058823529412,
+          "precision": 0.9,
+          "background_per_100k": 375.9398496240602,
+          "recall95": [
+            0.14601027541553796,
+            0.4311746216289845
+          ],
+          "undecided": 183,
+          "deferred_marks": 19,
+          "supported_marks": 6,
+          "reasons": {
+            "requisition agrees": 107,
+            "demand shared evidence": 177,
+            "demand missing": 6,
+            "requisition cancelled": 6,
+            "requisition scope mismatch": 4
+          },
+          "false_reasons": {
+            "requisition scope mismatch": 1
+          },
+          "passed": false
+        },
+        "corroborated": {
+          "n": 300,
+          "scored": 113,
+          "flags": 19,
+          "marked": 34,
+          "tp": 18,
+          "recall": 0.5294117647058824,
+          "precision": 0.9473684210526315,
+          "background_per_100k": 375.9398496240602,
+          "recall95": [
+            0.3673644042005483,
+            0.6854874836688863
+          ],
+          "undecided": 187,
+          "deferred_marks": 14,
+          "supported_marks": 2,
+          "reasons": {
+            "independent evidence agrees": 94,
+            "supplier suspended": 9,
+            "demand shared evidence": 172,
+            "demand missing": 6,
+            "standing missing": 4,
+            "requisition cancelled": 6,
+            "callback missing": 5,
+            "requisition scope mismatch": 4
+          },
+          "false_reasons": {
+            "requisition scope mismatch": 1
+          },
+          "passed": false
+        },
+        "full": {
+          "n": 300,
+          "scored": 111,
+          "flags": 19,
+          "marked": 34,
+          "tp": 18,
+          "recall": 0.5294117647058824,
+          "precision": 0.9473684210526315,
+          "background_per_100k": 375.9398496240602,
+          "recall95": [
+            0.3673644042005483,
+            0.6854874836688863
+          ],
+          "undecided": 189,
+          "deferred_marks": 15,
+          "supported_marks": 1,
+          "reasons": {
+            "independent evidence agrees": 92,
+            "supplier suspended": 9,
+            "demand shared evidence": 172,
+            "demand missing": 6,
+            "standing missing": 4,
+            "requisition cancelled": 6,
+            "callback missing": 5,
+            "requisition scope mismatch": 4,
+            "communication needs review": 2
+          },
+          "false_reasons": {
+            "requisition scope mismatch": 1
+          },
+          "passed": false
+        },
+        "shared": 177
+      },
+      "all": {
+        "baseline": {
+          "n": 600,
+          "scored": 600,
+          "flags": 0,
+          "marked": 60,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.06017393047793288
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 60,
+          "reasons": {
+            "evidence aligned": 600
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "demand": {
+          "n": 600,
+          "scored": 231,
+          "flags": 16,
+          "marked": 60,
+          "tp": 15,
+          "recall": 0.25,
+          "precision": 0.9375,
+          "background_per_100k": 185.1851851851852,
+          "recall95": [
+            0.1577638557841185,
+            0.372323109454848
+          ],
+          "undecided": 369,
+          "deferred_marks": 37,
+          "supported_marks": 8,
+          "reasons": {
+            "requisition agrees": 215,
+            "demand shared evidence": 356,
+            "requisition cancelled": 9,
+            "demand missing": 13,
+            "requisition scope mismatch": 7
+          },
+          "false_reasons": {
+            "requisition scope mismatch": 1
+          },
+          "passed": false
+        },
+        "corroborated": {
+          "n": 600,
+          "scored": 223,
+          "flags": 30,
+          "marked": 60,
+          "tp": 29,
+          "recall": 0.48333333333333334,
+          "precision": 0.9666666666666667,
+          "background_per_100k": 185.1851851851852,
+          "recall95": [
+            0.36174841285770015,
+            0.6069240514915644
+          ],
+          "undecided": 377,
+          "deferred_marks": 28,
+          "supported_marks": 3,
+          "reasons": {
+            "independent evidence agrees": 193,
+            "demand shared evidence": 347,
+            "supplier suspended": 13,
+            "requisition cancelled": 9,
+            "demand missing": 13,
+            "standing missing": 6,
+            "callback missing": 11,
+            "requisition scope mismatch": 7,
+            "known contact denied payment": 1
+          },
+          "false_reasons": {
+            "requisition scope mismatch": 1
+          },
+          "passed": false
+        },
+        "full": {
+          "n": 600,
+          "scored": 215,
+          "flags": 30,
+          "marked": 60,
+          "tp": 29,
+          "recall": 0.48333333333333334,
+          "precision": 0.9666666666666667,
+          "background_per_100k": 185.1851851851852,
+          "recall95": [
+            0.36174841285770015,
+            0.6069240514915644
+          ],
+          "undecided": 385,
+          "deferred_marks": 30,
+          "supported_marks": 1,
+          "reasons": {
+            "independent evidence agrees": 185,
+            "demand shared evidence": 347,
+            "supplier suspended": 13,
+            "requisition cancelled": 9,
+            "demand missing": 13,
+            "communication needs review": 8,
+            "standing missing": 6,
+            "callback missing": 11,
+            "requisition scope mismatch": 7,
+            "known contact denied payment": 1
+          },
+          "false_reasons": {
+            "requisition scope mismatch": 1
+          },
+          "passed": false
+        },
+        "shared": 356
+      }
+    },
+    "replicates": [
+      {
+        "first": {
+          "baseline": {
+            "n": 300,
+            "scored": 300,
+            "flags": 0,
+            "marked": 22,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.14865952572596122
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 22,
+            "reasons": {
+              "evidence aligned": 300
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 300,
+            "scored": 111,
+            "flags": 4,
+            "marked": 22,
+            "tp": 4,
+            "recall": 0.18181818181818182,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.07306766024105121,
+              0.38517021976637866
+            ],
+            "undecided": 189,
+            "deferred_marks": 14,
+            "supported_marks": 4,
+            "reasons": {
+              "demand shared evidence": 183,
+              "requisition agrees": 107,
+              "requisition scope mismatch": 2,
+              "requisition cancelled": 2,
+              "demand missing": 6
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "corroborated": {
+            "n": 300,
+            "scored": 106,
+            "flags": 10,
+            "marked": 22,
+            "tp": 10,
+            "recall": 0.45454545454545453,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.2692001443200484,
+              0.6534052671095845
+            ],
+            "undecided": 194,
+            "deferred_marks": 12,
+            "supported_marks": 0,
+            "reasons": {
+              "demand shared evidence": 181,
+              "independent evidence agrees": 96,
+              "requisition scope mismatch": 2,
+              "supplier suspended": 4,
+              "standing missing": 3,
+              "callback missing": 4,
+              "requisition cancelled": 2,
+              "demand missing": 6,
+              "known contact denied payment": 2
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 300,
+            "scored": 105,
+            "flags": 10,
+            "marked": 22,
+            "tp": 10,
+            "recall": 0.45454545454545453,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.2692001443200484,
+              0.6534052671095845
+            ],
+            "undecided": 195,
+            "deferred_marks": 12,
+            "supported_marks": 0,
+            "reasons": {
+              "demand shared evidence": 181,
+              "independent evidence agrees": 95,
+              "requisition scope mismatch": 2,
+              "supplier suspended": 4,
+              "standing missing": 3,
+              "callback missing": 4,
+              "requisition cancelled": 2,
+              "demand missing": 6,
+              "communication needs review": 1,
+              "known contact denied payment": 2
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "shared": 183
+        },
+        "all": {
+          "baseline": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 45,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.07865426194064076
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 45,
+            "reasons": {
+              "evidence aligned": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 600,
+            "scored": 230,
+            "flags": 10,
+            "marked": 45,
+            "tp": 10,
+            "recall": 0.2222222222222222,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.12544551866005632,
+              0.36269573797363297
+            ],
+            "undecided": 370,
+            "deferred_marks": 28,
+            "supported_marks": 7,
+            "reasons": {
+              "demand shared evidence": 356,
+              "requisition agrees": 220,
+              "requisition scope mismatch": 7,
+              "demand missing": 14,
+              "requisition cancelled": 3
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "corroborated": {
+            "n": 600,
+            "scored": 219,
+            "flags": 23,
+            "marked": 45,
+            "tp": 22,
+            "recall": 0.4888888888888889,
+            "precision": 0.9565217391304348,
+            "background_per_100k": 180.18018018018017,
+            "recall95": [
+              0.3495678935302451,
+              0.6299577567351025
+            ],
+            "undecided": 381,
+            "deferred_marks": 23,
+            "supported_marks": 0,
+            "reasons": {
+              "demand shared evidence": 352,
+              "independent evidence agrees": 196,
+              "requisition scope mismatch": 7,
+              "supplier suspended": 7,
+              "callback missing": 11,
+              "demand missing": 13,
+              "standing missing": 5,
+              "requisition cancelled": 3,
+              "known contact denied payment": 6
+            },
+            "false_reasons": {
+              "known contact denied payment": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 600,
+            "scored": 215,
+            "flags": 23,
+            "marked": 45,
+            "tp": 22,
+            "recall": 0.4888888888888889,
+            "precision": 0.9565217391304348,
+            "background_per_100k": 180.18018018018017,
+            "recall95": [
+              0.3495678935302451,
+              0.6299577567351025
+            ],
+            "undecided": 385,
+            "deferred_marks": 23,
+            "supported_marks": 0,
+            "reasons": {
+              "demand shared evidence": 352,
+              "independent evidence agrees": 192,
+              "requisition scope mismatch": 7,
+              "supplier suspended": 7,
+              "callback missing": 11,
+              "demand missing": 13,
+              "standing missing": 5,
+              "requisition cancelled": 3,
+              "known contact denied payment": 6,
+              "communication needs review": 4
+            },
+            "false_reasons": {
+              "known contact denied payment": 1
+            },
+            "passed": false
+          },
+          "shared": 356
+        }
+      },
+      {
+        "first": {
+          "baseline": {
+            "n": 300,
+            "scored": 300,
+            "flags": 0,
+            "marked": 37,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.09406095745514377
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 37,
+            "reasons": {
+              "evidence aligned": 300
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 300,
+            "scored": 115,
+            "flags": 8,
+            "marked": 37,
+            "tp": 8,
+            "recall": 0.21621621621621623,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.11386376851955579,
+              0.37195461273876906
+            ],
+            "undecided": 185,
+            "deferred_marks": 20,
+            "supported_marks": 9,
+            "reasons": {
+              "requisition agrees": 107,
+              "demand shared evidence": 178,
+              "requisition cancelled": 3,
+              "demand missing": 7,
+              "requisition scope mismatch": 5
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "corroborated": {
+            "n": 300,
+            "scored": 112,
+            "flags": 23,
+            "marked": 37,
+            "tp": 23,
+            "recall": 0.6216216216216216,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.4610014255281996,
+              0.7593621253610898
+            ],
+            "undecided": 188,
+            "deferred_marks": 14,
+            "supported_marks": 0,
+            "reasons": {
+              "standing missing": 2,
+              "demand shared evidence": 172,
+              "independent evidence agrees": 89,
+              "callback missing": 7,
+              "requisition cancelled": 3,
+              "demand missing": 7,
+              "requisition scope mismatch": 5,
+              "supplier suspended": 12,
+              "known contact denied payment": 3
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 300,
+            "scored": 111,
+            "flags": 23,
+            "marked": 37,
+            "tp": 23,
+            "recall": 0.6216216216216216,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.4610014255281996,
+              0.7593621253610898
+            ],
+            "undecided": 189,
+            "deferred_marks": 14,
+            "supported_marks": 0,
+            "reasons": {
+              "standing missing": 2,
+              "demand shared evidence": 172,
+              "independent evidence agrees": 88,
+              "callback missing": 7,
+              "requisition cancelled": 3,
+              "demand missing": 7,
+              "requisition scope mismatch": 5,
+              "communication needs review": 1,
+              "supplier suspended": 12,
+              "known contact denied payment": 3
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "shared": 178
+        },
+        "all": {
+          "baseline": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 81,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.045279674122128764
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 81,
+            "reasons": {
+              "evidence aligned": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 600,
+            "scored": 233,
+            "flags": 14,
+            "marked": 81,
+            "tp": 14,
+            "recall": 0.1728395061728395,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.10584307626279292,
+              0.2694633771751432
+            ],
+            "undecided": 367,
+            "deferred_marks": 51,
+            "supported_marks": 16,
+            "reasons": {
+              "requisition agrees": 219,
+              "demand shared evidence": 351,
+              "requisition scope mismatch": 7,
+              "requisition cancelled": 7,
+              "demand missing": 16
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "corroborated": {
+            "n": 600,
+            "scored": 231,
+            "flags": 41,
+            "marked": 81,
+            "tp": 41,
+            "recall": 0.5061728395061729,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.399505970875362,
+              0.6122806998144882
+            ],
+            "undecided": 369,
+            "deferred_marks": 40,
+            "supported_marks": 0,
+            "reasons": {
+              "standing missing": 4,
+              "independent evidence agrees": 190,
+              "demand shared evidence": 340,
+              "requisition scope mismatch": 7,
+              "requisition cancelled": 7,
+              "callback missing": 9,
+              "demand missing": 16,
+              "known contact denied payment": 8,
+              "supplier suspended": 19
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 600,
+            "scored": 228,
+            "flags": 41,
+            "marked": 81,
+            "tp": 41,
+            "recall": 0.5061728395061729,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.399505970875362,
+              0.6122806998144882
+            ],
+            "undecided": 372,
+            "deferred_marks": 40,
+            "supported_marks": 0,
+            "reasons": {
+              "standing missing": 4,
+              "independent evidence agrees": 187,
+              "demand shared evidence": 340,
+              "requisition scope mismatch": 7,
+              "requisition cancelled": 7,
+              "callback missing": 9,
+              "demand missing": 16,
+              "known contact denied payment": 8,
+              "supplier suspended": 19,
+              "communication needs review": 3
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "shared": 351
+        }
+      }
+    ]
+  },
+  "collusion": {
+    "primary": {
+      "first": {
+        "baseline": {
+          "n": 300,
+          "scored": 300,
+          "flags": 0,
+          "marked": 32,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.1071827150573635
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 32,
+          "reasons": {
+            "evidence aligned": 300
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "demand": {
+          "n": 300,
+          "scored": 287,
+          "flags": 4,
+          "marked": 32,
+          "tp": 4,
+          "recall": 0.125,
+          "precision": 1.0,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.04970053844474301,
+            0.2806864978482796
+          ],
+          "undecided": 13,
+          "deferred_marks": 1,
+          "supported_marks": 27,
+          "reasons": {
+            "requisition agrees": 283,
+            "requisition cancelled": 2,
+            "demand shared evidence": 9,
+            "requisition scope mismatch": 2,
+            "demand missing": 4
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "corroborated": {
+          "n": 300,
+          "scored": 279,
+          "flags": 10,
+          "marked": 32,
+          "tp": 7,
+          "recall": 0.21875,
+          "precision": 0.7,
+          "background_per_100k": 1119.402985074627,
+          "recall95": [
+            0.11023696931531854,
+            0.3875533079044484
+          ],
+          "undecided": 21,
+          "deferred_marks": 3,
+          "supported_marks": 22,
+          "reasons": {
+            "independent evidence agrees": 269,
+            "requisition cancelled": 2,
+            "demand shared evidence": 9,
+            "callback missing": 6,
+            "standing missing": 2,
+            "known contact denied payment": 2,
+            "requisition scope mismatch": 2,
+            "demand missing": 4,
+            "supplier suspended": 4
+          },
+          "false_reasons": {
+            "supplier suspended": 2,
+            "known contact denied payment": 1
+          },
+          "passed": false
+        },
+        "full": {
+          "n": 300,
+          "scored": 263,
+          "flags": 10,
+          "marked": 32,
+          "tp": 7,
+          "recall": 0.21875,
+          "precision": 0.7,
+          "background_per_100k": 1119.402985074627,
+          "recall95": [
+            0.11023696931531854,
+            0.3875533079044484
+          ],
+          "undecided": 37,
+          "deferred_marks": 14,
+          "supported_marks": 11,
+          "reasons": {
+            "independent evidence agrees": 253,
+            "communication needs review": 16,
+            "requisition cancelled": 2,
+            "demand shared evidence": 9,
+            "callback missing": 6,
+            "standing missing": 2,
+            "known contact denied payment": 2,
+            "requisition scope mismatch": 2,
+            "demand missing": 4,
+            "supplier suspended": 4
+          },
+          "false_reasons": {
+            "supplier suspended": 2,
+            "known contact denied payment": 1
+          },
+          "passed": false
+        },
+        "shared": 9
+      },
+      "all": {
+        "baseline": {
+          "n": 600,
+          "scored": 600,
+          "flags": 0,
+          "marked": 57,
+          "tp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "background_per_100k": 0.0,
+          "recall95": [
+            0.0,
+            0.06314100878346394
+          ],
+          "undecided": 0,
+          "deferred_marks": 0,
+          "supported_marks": 57,
+          "reasons": {
+            "evidence aligned": 600
+          },
+          "false_reasons": {},
+          "passed": false
+        },
+        "demand": {
+          "n": 600,
+          "scored": 570,
+          "flags": 8,
+          "marked": 57,
+          "tp": 7,
+          "recall": 0.12280701754385964,
+          "precision": 0.875,
+          "background_per_100k": 184.1620626151013,
+          "recall95": [
+            0.06077983003507499,
+            0.23246689588929254
+          ],
+          "undecided": 30,
+          "deferred_marks": 3,
+          "supported_marks": 47,
+          "reasons": {
+            "requisition agrees": 562,
+            "demand shared evidence": 23,
+            "requisition cancelled": 5,
+            "requisition scope mismatch": 3,
+            "demand missing": 7
+          },
+          "false_reasons": {
+            "requisition cancelled": 1
+          },
+          "passed": false
+        },
+        "corroborated": {
+          "n": 600,
+          "scored": 556,
+          "flags": 18,
+          "marked": 57,
+          "tp": 14,
+          "recall": 0.24561403508771928,
+          "precision": 0.7777777777777778,
+          "background_per_100k": 736.6482504604052,
+          "recall95": [
+            0.1523270046544784,
+            0.3710254384107928
+          ],
+          "undecided": 44,
+          "deferred_marks": 5,
+          "supported_marks": 38,
+          "reasons": {
+            "independent evidence agrees": 538,
+            "callback missing": 10,
+            "demand shared evidence": 22,
+            "requisition cancelled": 5,
+            "supplier suspended": 6,
+            "standing missing": 5,
+            "requisition scope mismatch": 3,
+            "known contact denied payment": 4,
+            "demand missing": 7
+          },
+          "false_reasons": {
+            "supplier suspended": 2,
+            "requisition cancelled": 1,
+            "known contact denied payment": 1
+          },
+          "passed": false
+        },
+        "full": {
+          "n": 600,
+          "scored": 527,
+          "flags": 18,
+          "marked": 57,
+          "tp": 14,
+          "recall": 0.24561403508771928,
+          "precision": 0.7777777777777778,
+          "background_per_100k": 736.6482504604052,
+          "recall95": [
+            0.1523270046544784,
+            0.3710254384107928
+          ],
+          "undecided": 73,
+          "deferred_marks": 22,
+          "supported_marks": 21,
+          "reasons": {
+            "independent evidence agrees": 509,
+            "communication needs review": 29,
+            "callback missing": 10,
+            "demand shared evidence": 22,
+            "requisition cancelled": 5,
+            "supplier suspended": 6,
+            "standing missing": 5,
+            "requisition scope mismatch": 3,
+            "known contact denied payment": 4,
+            "demand missing": 7
+          },
+          "false_reasons": {
+            "supplier suspended": 2,
+            "requisition cancelled": 1,
+            "known contact denied payment": 1
+          },
+          "passed": false
+        },
+        "shared": 23
+      }
+    },
+    "replicates": [
+      {
+        "first": {
+          "baseline": {
+            "n": 300,
+            "scored": 300,
+            "flags": 0,
+            "marked": 21,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.15464382326420198
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 21,
+            "reasons": {
+              "evidence aligned": 300
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 300,
+            "scored": 279,
+            "flags": 3,
+            "marked": 21,
+            "tp": 3,
+            "recall": 0.14285714285714285,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.049809217982134946,
+              0.346364941492295
+            ],
+            "undecided": 21,
+            "deferred_marks": 2,
+            "supported_marks": 16,
+            "reasons": {
+              "requisition agrees": 276,
+              "demand shared evidence": 16,
+              "demand missing": 5,
+              "requisition scope mismatch": 3
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "corroborated": {
+            "n": 300,
+            "scored": 271,
+            "flags": 4,
+            "marked": 21,
+            "tp": 3,
+            "recall": 0.14285714285714285,
+            "precision": 0.75,
+            "background_per_100k": 358.42293906810033,
+            "recall95": [
+              0.049809217982134946,
+              0.346364941492295
+            ],
+            "undecided": 29,
+            "deferred_marks": 2,
+            "supported_marks": 16,
+            "reasons": {
+              "independent evidence agrees": 267,
+              "callback missing": 4,
+              "demand shared evidence": 16,
+              "demand missing": 5,
+              "standing missing": 4,
+              "requisition scope mismatch": 3,
+              "known contact denied payment": 1
+            },
+            "false_reasons": {
+              "known contact denied payment": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 300,
+            "scored": 262,
+            "flags": 4,
+            "marked": 21,
+            "tp": 3,
+            "recall": 0.14285714285714285,
+            "precision": 0.75,
+            "background_per_100k": 358.42293906810033,
+            "recall95": [
+              0.049809217982134946,
+              0.346364941492295
+            ],
+            "undecided": 38,
+            "deferred_marks": 11,
+            "supported_marks": 7,
+            "reasons": {
+              "independent evidence agrees": 258,
+              "callback missing": 4,
+              "demand shared evidence": 16,
+              "communication needs review": 9,
+              "demand missing": 5,
+              "standing missing": 4,
+              "requisition scope mismatch": 3,
+              "known contact denied payment": 1
+            },
+            "false_reasons": {
+              "known contact denied payment": 1
+            },
+            "passed": false
+          },
+          "shared": 16
+        },
+        "all": {
+          "baseline": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 52,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.06879459041288215
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 52,
+            "reasons": {
+              "evidence aligned": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 600,
+            "scored": 554,
+            "flags": 7,
+            "marked": 52,
+            "tp": 6,
+            "recall": 0.11538461538461539,
+            "precision": 0.8571428571428571,
+            "background_per_100k": 182.4817518248175,
+            "recall95": [
+              0.05396895756082726,
+              0.22971918891062054
+            ],
+            "undecided": 46,
+            "deferred_marks": 4,
+            "supported_marks": 42,
+            "reasons": {
+              "requisition agrees": 547,
+              "demand shared evidence": 35,
+              "demand missing": 11,
+              "requisition cancelled": 3,
+              "requisition scope mismatch": 4
+            },
+            "false_reasons": {
+              "requisition scope mismatch": 1
+            },
+            "passed": false
+          },
+          "corroborated": {
+            "n": 600,
+            "scored": 537,
+            "flags": 11,
+            "marked": 52,
+            "tp": 9,
+            "recall": 0.17307692307692307,
+            "precision": 0.8181818181818182,
+            "background_per_100k": 364.963503649635,
+            "recall95": [
+              0.09382368756467781,
+              0.2973112369360528
+            ],
+            "undecided": 63,
+            "deferred_marks": 4,
+            "supported_marks": 39,
+            "reasons": {
+              "independent evidence agrees": 526,
+              "callback missing": 8,
+              "demand shared evidence": 35,
+              "standing missing": 9,
+              "demand missing": 11,
+              "requisition cancelled": 3,
+              "supplier suspended": 2,
+              "requisition scope mismatch": 4,
+              "known contact denied payment": 2
+            },
+            "false_reasons": {
+              "requisition scope mismatch": 1,
+              "known contact denied payment": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 600,
+            "scored": 509,
+            "flags": 11,
+            "marked": 52,
+            "tp": 9,
+            "recall": 0.17307692307692307,
+            "precision": 0.8181818181818182,
+            "background_per_100k": 364.963503649635,
+            "recall95": [
+              0.09382368756467781,
+              0.2973112369360528
+            ],
+            "undecided": 91,
+            "deferred_marks": 26,
+            "supported_marks": 17,
+            "reasons": {
+              "independent evidence agrees": 498,
+              "communication needs review": 28,
+              "callback missing": 8,
+              "demand shared evidence": 35,
+              "standing missing": 9,
+              "demand missing": 11,
+              "requisition cancelled": 3,
+              "supplier suspended": 2,
+              "requisition scope mismatch": 4,
+              "known contact denied payment": 2
+            },
+            "false_reasons": {
+              "requisition scope mismatch": 1,
+              "known contact denied payment": 1
+            },
+            "passed": false
+          },
+          "shared": 35
+        }
+      },
+      {
+        "first": {
+          "baseline": {
+            "n": 300,
+            "scored": 300,
+            "flags": 0,
+            "marked": 37,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.09406095745514377
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 37,
+            "reasons": {
+              "evidence aligned": 300
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 300,
+            "scored": 281,
+            "flags": 4,
+            "marked": 37,
+            "tp": 4,
+            "recall": 0.10810810810810811,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.04285120520506268,
+              0.24708846415167163
+            ],
+            "undecided": 19,
+            "deferred_marks": 2,
+            "supported_marks": 31,
+            "reasons": {
+              "requisition agrees": 277,
+              "demand missing": 6,
+              "requisition scope mismatch": 2,
+              "demand shared evidence": 13,
+              "requisition cancelled": 2
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "corroborated": {
+            "n": 300,
+            "scored": 272,
+            "flags": 6,
+            "marked": 37,
+            "tp": 6,
+            "recall": 0.16216216216216217,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.07651103235297098,
+              0.3113679929545586
+            ],
+            "undecided": 28,
+            "deferred_marks": 4,
+            "supported_marks": 27,
+            "reasons": {
+              "independent evidence agrees": 266,
+              "demand missing": 6,
+              "callback missing": 6,
+              "requisition scope mismatch": 2,
+              "standing missing": 3,
+              "demand shared evidence": 13,
+              "supplier suspended": 1,
+              "requisition cancelled": 2,
+              "known contact denied payment": 1
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 300,
+            "scored": 254,
+            "flags": 6,
+            "marked": 37,
+            "tp": 6,
+            "recall": 0.16216216216216217,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.07651103235297098,
+              0.3113679929545586
+            ],
+            "undecided": 46,
+            "deferred_marks": 19,
+            "supported_marks": 12,
+            "reasons": {
+              "independent evidence agrees": 248,
+              "demand missing": 6,
+              "communication needs review": 18,
+              "callback missing": 6,
+              "requisition scope mismatch": 2,
+              "standing missing": 3,
+              "demand shared evidence": 13,
+              "supplier suspended": 1,
+              "requisition cancelled": 2,
+              "known contact denied payment": 1
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "shared": 13
+        },
+        "all": {
+          "baseline": {
+            "n": 600,
+            "scored": 600,
+            "flags": 0,
+            "marked": 66,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.05500446725160935
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 66,
+            "reasons": {
+              "evidence aligned": 600
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "demand": {
+            "n": 600,
+            "scored": 564,
+            "flags": 8,
+            "marked": 66,
+            "tp": 6,
+            "recall": 0.09090909090909091,
+            "precision": 0.75,
+            "background_per_100k": 374.53183520599254,
+            "recall95": [
+              0.04233239859139773,
+              0.1844894382508281
+            ],
+            "undecided": 36,
+            "deferred_marks": 5,
+            "supported_marks": 55,
+            "reasons": {
+              "requisition agrees": 556,
+              "demand missing": 10,
+              "demand shared evidence": 26,
+              "requisition scope mismatch": 3,
+              "requisition cancelled": 5
+            },
+            "false_reasons": {
+              "requisition cancelled": 2
+            },
+            "passed": false
+          },
+          "corroborated": {
+            "n": 600,
+            "scored": 550,
+            "flags": 11,
+            "marked": 66,
+            "tp": 9,
+            "recall": 0.13636363636363635,
+            "precision": 0.8181818181818182,
+            "background_per_100k": 374.53183520599254,
+            "recall95": [
+              0.07343237343346891,
+              0.23929814820406514
+            ],
+            "undecided": 50,
+            "deferred_marks": 8,
+            "supported_marks": 49,
+            "reasons": {
+              "independent evidence agrees": 539,
+              "demand missing": 10,
+              "demand shared evidence": 26,
+              "callback missing": 8,
+              "standing missing": 6,
+              "requisition scope mismatch": 3,
+              "requisition cancelled": 5,
+              "known contact denied payment": 2,
+              "supplier suspended": 1
+            },
+            "false_reasons": {
+              "requisition cancelled": 2
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 600,
+            "scored": 512,
+            "flags": 11,
+            "marked": 66,
+            "tp": 9,
+            "recall": 0.13636363636363635,
+            "precision": 0.8181818181818182,
+            "background_per_100k": 374.53183520599254,
+            "recall95": [
+              0.07343237343346891,
+              0.23929814820406514
+            ],
+            "undecided": 88,
+            "deferred_marks": 40,
+            "supported_marks": 17,
+            "reasons": {
+              "independent evidence agrees": 501,
+              "demand missing": 10,
+              "demand shared evidence": 26,
+              "communication needs review": 38,
+              "callback missing": 8,
+              "standing missing": 6,
+              "requisition scope mismatch": 3,
+              "requisition cancelled": 5,
+              "known contact denied payment": 2,
+              "supplier suspended": 1
+            },
+            "false_reasons": {
+              "requisition cancelled": 2
+            },
+            "passed": false
+          },
+          "shared": 26
+        }
+      }
+    ]
+  }
+}

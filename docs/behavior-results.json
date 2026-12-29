@@ -1,0 +1,419 @@
+{
+  "training": {
+    "version": "identity-v1",
+    "history": 8,
+    "train": 376446,
+    "calibration": 94144,
+    "loss": [
+      0.8101800408834193,
+      0.7233215636941104,
+      0.7184704989536083,
+      0.71435215611807,
+      0.7118699421936996
+    ],
+    "limits": {
+      "novelty": 1.0,
+      "frequency": 4.574817144632241,
+      "transition": 4.629678793350308,
+      "gru": 4.0665753943751834
+    },
+    "max_logit_error": 1.430511474609375e-06,
+    "sha256": "ac3bbc418e878e0f8e034b277677b68e41464c4b45ec163af3e4f44b7c24338d"
+  },
+  "external": {
+    "lanl": {
+      "source": {
+        "source_annotations": 273,
+        "rows": 19374688,
+        "outside_scope": 12368701,
+        "matched_annotations": 261
+      },
+      "accounts_with_primary_mark": 45,
+      "observations": 4383570,
+      "cold": 12985,
+      "primary": {
+        "novelty": {
+          "marked_accounts_detected": 0,
+          "median_delay_seconds": null,
+          "all": {
+            "marked": 261,
+            "rows": 4383570,
+            "flagged": 0,
+            "tp": 0,
+            "background_flags": 0,
+            "prevalence": 5.9540511500899954e-05,
+            "recall": 0.0,
+            "precision": null,
+            "per_100k": 0.0,
+            "ap": 0.00014094997181886385
+          },
+          "warm": {
+            "marked": 256,
+            "rows": 4370585,
+            "flagged": 0,
+            "tp": 0,
+            "background_flags": 0,
+            "prevalence": 5.857339463710236e-05,
+            "recall": 0.0,
+            "precision": null,
+            "per_100k": 0.0,
+            "ap": 0.00014172399548686987
+          },
+          "cold": {
+            "marked": 5,
+            "rows": 12985,
+            "flagged": 0,
+            "tp": 0,
+            "background_flags": 0,
+            "prevalence": 0.0003850596842510589,
+            "recall": 0.0,
+            "precision": null,
+            "per_100k": 0.0,
+            "ap": 0.0003850596842510589
+          }
+        },
+        "frequency": {
+          "marked_accounts_detected": 44,
+          "median_delay_seconds": 0.0,
+          "all": {
+            "marked": 261,
+            "rows": 4383570,
+            "flagged": 4062309,
+            "tp": 157,
+            "background_flags": 4062152,
+            "prevalence": 5.9540511500899954e-05,
+            "recall": 0.6015325670498084,
+            "precision": 3.864797089537009e-05,
+            "per_100k": 92673.18366101956,
+            "ap": 4.269696467758639e-05
+          },
+          "warm": {
+            "marked": 256,
+            "rows": 4370585,
+            "flagged": 4049324,
+            "tp": 152,
+            "background_flags": 4049172,
+            "prevalence": 5.857339463710236e-05,
+            "recall": 0.59375,
+            "precision": 3.753712965423364e-05,
+            "per_100k": 92651.42281050236,
+            "ap": 4.234548927552915e-05
+          },
+          "cold": {
+            "marked": 5,
+            "rows": 12985,
+            "flagged": 12985,
+            "tp": 5,
+            "background_flags": 12980,
+            "prevalence": 0.0003850596842510589,
+            "recall": 1.0,
+            "precision": 0.0003850596842510589,
+            "per_100k": 100000.0,
+            "ap": 0.0005893446487505894
+          }
+        },
+        "transition": {
+          "marked_accounts_detected": 14,
+          "median_delay_seconds": 579.0,
+          "all": {
+            "marked": 261,
+            "rows": 4383570,
+            "flagged": 435081,
+            "tp": 18,
+            "background_flags": 435063,
+            "prevalence": 5.9540511500899954e-05,
+            "recall": 0.06896551724137931,
+            "precision": 4.137160666634489e-05,
+            "per_100k": 9925.446734419134,
+            "ap": 5.1945616747727736e-05
+          },
+          "warm": {
+            "marked": 256,
+            "rows": 4370585,
+            "flagged": 435081,
+            "tp": 18,
+            "background_flags": 435063,
+            "prevalence": 5.857339463710236e-05,
+            "recall": 0.0703125,
+            "precision": 4.137160666634489e-05,
+            "per_100k": 9954.925590270206,
+            "ap": 5.180099939681648e-05
+          },
+          "cold": {
+            "marked": 5,
+            "rows": 12985,
+            "flagged": 0,
+            "tp": 0,
+            "background_flags": 0,
+            "prevalence": 0.0003850596842510589,
+            "recall": 0.0,
+            "precision": null,
+            "per_100k": 0.0,
+            "ap": 0.0005893446487505894
+          }
+        },
+        "gru": {
+          "marked_accounts_detected": 37,
+          "median_delay_seconds": 0.0,
+          "all": {
+            "marked": 261,
+            "rows": 4383570,
+            "flagged": 4030398,
+            "tp": 144,
+            "background_flags": 4030254,
+            "prevalence": 5.9540511500899954e-05,
+            "recall": 0.5517241379310345,
+            "precision": 3.572848140555846e-05,
+            "per_100k": 91945.46859461653,
+            "ap": 3.405490940304844e-05
+          },
+          "warm": {
+            "marked": 256,
+            "rows": 4370585,
+            "flagged": 4030398,
+            "tp": 144,
+            "background_flags": 4030254,
+            "prevalence": 5.857339463710236e-05,
+            "recall": 0.5625,
+            "precision": 3.572848140555846e-05,
+            "per_100k": 92218.54922135152,
+            "ap": 3.353195282579676e-05
+          },
+          "cold": {
+            "marked": 5,
+            "rows": 12985,
+            "flagged": 0,
+            "tp": 0,
+            "background_flags": 0,
+            "prevalence": 0.0003850596842510589,
+            "recall": 0.0,
+            "precision": null,
+            "per_100k": 0.0,
+            "ap": 0.0005893446487505894
+          }
+        }
+      }
+    },
+    "rba": {
+      "source": {
+        "rows": 2234600
+      },
+      "accounts_with_primary_mark": 22,
+      "observations": 2109343,
+      "cold": 662881,
+      "primary": {
+        "novelty": {
+          "marked_accounts_detected": 0,
+          "median_delay_seconds": null,
+          "all": {
+            "marked": 22,
+            "rows": 2109343,
+            "flagged": 0,
+            "tp": 0,
+            "background_flags": 0,
+            "prevalence": 1.042978785337425e-05,
+            "recall": 0.0,
+            "precision": null,
+            "per_100k": 0.0,
+            "ap": 1.0522134841868293e-05
+          },
+          "warm": {
+            "marked": 7,
+            "rows": 1446462,
+            "flagged": 0,
+            "tp": 0,
+            "background_flags": 0,
+            "prevalence": 4.8393943290594565e-06,
+            "recall": 0.0,
+            "precision": null,
+            "per_100k": 0.0,
+            "ap": 9.122765953122729e-06
+          },
+          "cold": {
+            "marked": 15,
+            "rows": 662881,
+            "flagged": 0,
+            "tp": 0,
+            "background_flags": 0,
+            "prevalence": 2.2628495914047922e-05,
+            "recall": 0.0,
+            "precision": null,
+            "per_100k": 0.0,
+            "ap": 2.2628495914047922e-05
+          }
+        },
+        "frequency": {
+          "marked_accounts_detected": 21,
+          "median_delay_seconds": 0.0,
+          "all": {
+            "marked": 22,
+            "rows": 2109343,
+            "flagged": 1721397,
+            "tp": 21,
+            "background_flags": 1721376,
+            "prevalence": 1.042978785337425e-05,
+            "recall": 0.9545454545454546,
+            "precision": 1.2199393864401994e-05,
+            "per_100k": 81608.06249973332,
+            "ap": 1.0374760981560937e-05
+          },
+          "warm": {
+            "marked": 7,
+            "rows": 1446462,
+            "flagged": 1058516,
+            "tp": 6,
+            "background_flags": 1058510,
+            "prevalence": 4.8393943290594565e-06,
+            "recall": 0.8571428571428571,
+            "precision": 5.668312996685926e-06,
+            "per_100k": 73179.60116284296,
+            "ap": 6.654774114263933e-06
+          },
+          "cold": {
+            "marked": 15,
+            "rows": 662881,
+            "flagged": 662881,
+            "tp": 15,
+            "background_flags": 662866,
+            "prevalence": 2.2628495914047922e-05,
+            "recall": 1.0,
+            "precision": 2.2628495914047922e-05,
+            "per_100k": 100000.0,
+            "ap": 1.96895347601585e-05
+          }
+        },
+        "transition": {
+          "marked_accounts_detected": 4,
+          "median_delay_seconds": 0.0,
+          "all": {
+            "marked": 22,
+            "rows": 2109343,
+            "flagged": 238835,
+            "tp": 4,
+            "background_flags": 238831,
+            "prevalence": 1.042978785337425e-05,
+            "recall": 0.18181818181818182,
+            "precision": 1.6747964075617058e-05,
+            "per_100k": 11322.648378317004,
+            "ap": 1.0965857634826822e-05
+          },
+          "warm": {
+            "marked": 7,
+            "rows": 1446462,
+            "flagged": 238835,
+            "tp": 4,
+            "background_flags": 238831,
+            "prevalence": 4.8393943290594565e-06,
+            "recall": 0.5714285714285714,
+            "precision": 1.6747964075617058e-05,
+            "per_100k": 16511.471148428398,
+            "ap": 1.4184775465741029e-05
+          },
+          "cold": {
+            "marked": 15,
+            "rows": 662881,
+            "flagged": 0,
+            "tp": 0,
+            "background_flags": 0,
+            "prevalence": 2.2628495914047922e-05,
+            "recall": 0.0,
+            "precision": null,
+            "per_100k": 0.0,
+            "ap": 1.96895347601585e-05
+          }
+        },
+        "gru": {
+          "marked_accounts_detected": 6,
+          "median_delay_seconds": 0.0,
+          "all": {
+            "marked": 22,
+            "rows": 2109343,
+            "flagged": 1162371,
+            "tp": 6,
+            "background_flags": 1162365,
+            "prevalence": 1.042978785337425e-05,
+            "recall": 0.2727272727272727,
+            "precision": 5.161863122875571e-06,
+            "per_100k": 55106.121827829906,
+            "ap": 7.910140563829909e-06
+          },
+          "warm": {
+            "marked": 7,
+            "rows": 1446462,
+            "flagged": 1162371,
+            "tp": 6,
+            "background_flags": 1162365,
+            "prevalence": 4.8393943290594565e-06,
+            "recall": 0.8571428571428571,
+            "precision": 5.161863122875571e-06,
+            "per_100k": 80359.56873874403,
+            "ap": 4.596054425232545e-06
+          },
+          "cold": {
+            "marked": 15,
+            "rows": 662881,
+            "flagged": 0,
+            "tp": 0,
+            "background_flags": 0,
+            "prevalence": 2.2628495914047922e-05,
+            "recall": 0.0,
+            "precision": null,
+            "per_100k": 0.0,
+            "ap": 1.96895347601585e-05
+          }
+        }
+      },
+      "ip_reputation_proxy": {
+        "novelty": {
+          "marked": 212683,
+          "rows": 2109343,
+          "flagged": 0,
+          "tp": 0,
+          "background_flags": 0,
+          "prevalence": 0.10082902590996344,
+          "recall": 0.0,
+          "precision": null,
+          "per_100k": 0.0,
+          "ap": 0.09795649466784029
+        },
+        "frequency": {
+          "marked": 212683,
+          "rows": 2109343,
+          "flagged": 1721397,
+          "tp": 184555,
+          "background_flags": 1536842,
+          "prevalence": 0.10082902590996344,
+          "recall": 0.867746834490768,
+          "precision": 0.10721233974498619,
+          "per_100k": 81028.86126137526,
+          "ap": 0.12091374913709008
+        },
+        "transition": {
+          "marked": 212683,
+          "rows": 2109343,
+          "flagged": 238835,
+          "tp": 10520,
+          "background_flags": 228315,
+          "prevalence": 0.10082902590996344,
+          "recall": 0.049463285735108116,
+          "precision": 0.044047145518872864,
+          "per_100k": 12037.74002720572,
+          "ap": 0.11034633395972542
+        },
+        "gru": {
+          "marked": 212683,
+          "rows": 2109343,
+          "flagged": 1162371,
+          "tp": 139034,
+          "background_flags": 1023337,
+          "prevalence": 0.10082902590996344,
+          "recall": 0.6537146833550401,
+          "precision": 0.11961241290431368,
+          "per_100k": 53954.68876867757,
+          "ap": 0.10923251175883891
+        }
+      }
+    }
+  },
+  "eligible": []
+}

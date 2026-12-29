@@ -1,0 +1,80 @@
+{
+  "sim.nova.bank.network": {
+    "service": "nova.bank",
+    "domain": "sim.nova.bank.network",
+    "source": "Network",
+    "public_key": "plr46h0HOSy36F/jC4b+/QvGMXXEAkt8qHml0cAi5NQ="
+  },
+  "sim.nova.bank.authorization": {
+    "service": "nova.bank",
+    "domain": "sim.nova.bank.authorization",
+    "source": "Authorization",
+    "public_key": "NBxnAmLnIT1iS6aTyLYnpGiz5U/qrhGLmmOB4AOqlQw="
+  },
+  "sim.nova.bank.application": {
+    "service": "nova.bank",
+    "domain": "sim.nova.bank.application",
+    "source": "Application",
+    "public_key": "0WB7mlhtSNLKMEVUjlJ39TekcGQgKzlzdpvp8BE/MEE="
+  },
+  "sim.nova.bank.review": {
+    "service": "nova.bank",
+    "domain": "sim.nova.bank.review",
+    "source": "Review",
+    "public_key": "TUiRqDs1HAg5lrb24mSwfDzWC2buEY0x7xQcligB+N4="
+  },
+  "sim.nova.bank.detection": {
+    "service": "nova.bank",
+    "domain": "sim.nova.bank.detection",
+    "source": "Detection",
+    "public_key": "s627wZeseqzXaN5KBZT/7YVrnnFAbFusOZVyF8htCIo="
+  },
+  "sim.nova.bank.gateway": {
+    "service": "nova.bank",
+    "domain": "sim.nova.bank.gateway",
+    "source": "Gateway",
+    "public_key": "/DO2QkpWpDDE/acEAZ1c/odwX6yYaM5jUUt1VyeJHnA="
+  },
+  "sim.nova.bank.audit": {
+    "service": "nova.bank",
+    "domain": "sim.nova.bank.audit",
+    "source": "Audit",
+    "public_key": "6ZnNroqzhbAsAURI5VO84R63NJDZ5isOFEm/FThwles="
+  },
+  "sim.orbit.shop.network": {
+    "service": "orbit.shop",
+    "domain": "sim.orbit.shop.network",
+    "source": "Network",
+    "public_key": "x7rRzMHoyHUge6dmt3LkiAIxaif+DFIfKSr413emRX4="
+  },
+  "sim.orbit.shop.review": {
+    "service": "orbit.shop",
+    "domain": "sim.orbit.shop.review",
+    "source": "Review",
+    "public_key": "1e6yENjIjJzOdEPyC97Iz81kA+typNzFf7zPBEjEg3c="
+  },
+  "sim.orbit.shop.detection": {
+    "service": "orbit.shop",
+    "domain": "sim.orbit.shop.detection",
+    "source": "Detection",
+    "public_key": "lx5xRizVHF4sG7+ixFiWyl8RXFhofDRBXQRgsexwYp4="
+  },
+  "sim.orbit.shop.gateway": {
+    "service": "orbit.shop",
+    "domain": "sim.orbit.shop.gateway",
+    "source": "Gateway",
+    "public_key": "WudswRNNL+Ne/Gr2bOk1mvoYBSv/A4LYtQbjJU33Wfo="
+  },
+  "sim.parcel.files.network": {
+    "service": "parcel.files",
+    "domain": "sim.parcel.files.network",
+    "source": "Network",
+    "public_key": "dqB0BnayyGS5JUV1uK8l4rv5yFsHL58+f9kPn+1naK0="
+  },
+  "sim.relay.lab.network": {
+    "service": "relay.lab",
+    "domain": "sim.relay.lab.network",
+    "source": "Network",
+    "public_key": "EvIspubM/str7xtI0GAJ4YcYuWJunxmtgAhTo979BFA="
+  }
+}

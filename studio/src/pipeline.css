@@ -1,0 +1,186 @@
+.pipeline {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  align-items: start;
+  gap: 20px;
+  overflow-wrap: anywhere;
+}
+.pipeline .panel {
+  padding: 22px;
+}
+.pipeline .line,
+.pipeline .modes,
+.pipeLinks,
+.pipeRow,
+.pipeHero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.pipeline fieldset {
+  display: grid;
+  border: 0;
+  margin: 20px 0 0;
+  padding: 0;
+  gap: 15px;
+  min-width: 0;
+}
+.pipeline label {
+  display: grid;
+  gap: 6px;
+  color: var(--soft);
+  font-size: 13px;
+}
+.pipeline select {
+  background: var(--pane);
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  padding: 10px;
+  max-width: 100%;
+  width: 100%;
+  min-width: 0;
+  text-align: left;
+  color: var(--text);
+}
+.pipeline input {
+  max-width: 100%;
+  accent-color: var(--accent);
+}
+.pipeline .checkRow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.pipeline p {
+  margin: 8px 0;
+  color: var(--soft);
+  line-height: 1.65;
+}
+.pipeline aside p {
+  font-size: 12px;
+}
+.pipeline summary {
+  cursor: pointer;
+  font-weight: 650;
+  font-size: 13px;
+}
+.pipeline details {
+  border-top: 1px solid var(--edge);
+  padding: 14px 0 0;
+  margin: 14px 0;
+}
+.pipeline fieldset details {
+  margin: 0;
+}
+.pipePair,
+.pipeStats,
+.pipeStages {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.pipeIntro {
+  margin: 65px auto;
+  max-width: 680px;
+  padding: 20px;
+}
+.pipeIntro h2,
+.pipeHero h2 {
+  margin-top: 12px;
+}
+.pipeIntro svg,
+.pipeStages code,
+.pipeHero .eyebrow,
+.pipeline .pipeWarning,
+.pipeCite {
+  color: var(--accent);
+}
+.pipeStats,
+.pipeStages {
+  grid-template-columns: repeat(auto-fit, minmax(min(132px, 100%), 1fr));
+  margin: 24px 0;
+}
+.pipeStats div,
+.pipeStages div {
+  display: grid;
+  background: var(--pane);
+  padding: 14px;
+  border-radius: 9px;
+  gap: 6px;
+}
+.pipeStats strong {
+  font-size: 22px;
+}
+.pipeHero {
+  margin-top: 24px;
+  align-items: start;
+}
+.pipeHero > div {
+  flex: 1 1 320px;
+}
+.pipeOutput h3 {
+  margin: 24px 0 10px;
+}
+.pipeOutput .modes {
+  margin: 12px 0 22px;
+}
+.pipeLinks:empty {
+  display: none;
+}
+.pipeCite {
+  font: 12px var(--mono);
+  padding: 6px 8px;
+  background: var(--pane);
+  border-radius: 5px;
+  margin: 3px 0;
+}
+.pipeRow {
+  width: 100%;
+  text-align: left;
+  padding: 12px 0;
+  justify-content: start;
+  border-bottom: 1px solid var(--edge);
+}
+.pipeRow div:first-child {
+  flex: 1;
+}
+.pipeRow span,
+.pipeRow .pipeLinks {
+  margin-left: auto;
+}
+.pipeRow p {
+  font-size: 13px;
+  margin: 3px 0;
+}
+@media (max-width: 1280px) {
+  .bar nav {
+    gap: 12px;
+  }
+  .bar .tools span {
+    display: none;
+  }
+}
+@media (max-width: 1040px) {
+  .bar nav button svg {
+    display: none;
+  }
+}
+@media (max-width: 880px) {
+  .pipeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pipeline .panel {
+    padding: 16px;
+  }
+  .pipeIntro {
+    padding: 0;
+    margin: 32px 0;
+  }
+  .bar nav {
+    overflow-x: auto;
+  }
+  .bar nav button {
+    flex-shrink: 0;
+  }
+}

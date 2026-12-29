@@ -1,0 +1,198 @@
+{
+  "baton-rouge": {
+    "all": {
+      "always": {
+        "correct": 1384,
+        "deferred": 731,
+        "n": 2116,
+        "reads": 2116,
+        "wrong": 1
+      },
+      "amount": {
+        "correct": 1016,
+        "deferred": 1089,
+        "n": 2116,
+        "reads": 0,
+        "wrong": 11
+      },
+      "gated": {
+        "correct": 1547,
+        "deferred": 557,
+        "n": 2116,
+        "reads": 1089,
+        "wrong": 12
+      },
+      "single": {
+        "correct": 1311,
+        "deferred": 803,
+        "n": 2116,
+        "reads": 2116,
+        "wrong": 2
+      }
+    },
+    "first": {
+      "always": {
+        "correct": 801,
+        "deferred": 89,
+        "n": 890,
+        "reads": 890,
+        "wrong": 0
+      },
+      "amount": {
+        "correct": 466,
+        "deferred": 420,
+        "n": 890,
+        "reads": 0,
+        "wrong": 4
+      },
+      "gated": {
+        "correct": 803,
+        "deferred": 83,
+        "n": 890,
+        "reads": 420,
+        "wrong": 4
+      },
+      "single": {
+        "correct": 681,
+        "deferred": 208,
+        "n": 890,
+        "reads": 890,
+        "wrong": 1
+      }
+    },
+    "loss": {
+      "always": {
+        "correct": 0,
+        "deferred": 2004,
+        "n": 2116,
+        "reads": 2116,
+        "wrong": 112
+      },
+      "amount": {
+        "correct": 0,
+        "deferred": 1958,
+        "n": 2116,
+        "reads": 0,
+        "wrong": 158
+      },
+      "gated": {
+        "correct": 0,
+        "deferred": 1887,
+        "n": 2116,
+        "reads": 1958,
+        "wrong": 229
+      },
+      "single": {
+        "correct": 0,
+        "deferred": 1997,
+        "n": 2116,
+        "reads": 2116,
+        "wrong": 119
+      }
+    }
+  },
+  "filings": {
+    "ambiguous": 947,
+    "incoming": 47067,
+    "leads": 25262,
+    "matched": 26189,
+    "no_incoming": 657423,
+    "no_outgoing": 20024,
+    "outgoing": 684559,
+    "recovered": 5238,
+    "withheld": 5238,
+    "wrong": 0
+  },
+  "urbana": {
+    "all": {
+      "always": {
+        "correct": 343,
+        "deferred": 26,
+        "n": 370,
+        "reads": 370,
+        "wrong": 1
+      },
+      "amount": {
+        "correct": 257,
+        "deferred": 111,
+        "n": 370,
+        "reads": 0,
+        "wrong": 2
+      },
+      "gated": {
+        "correct": 344,
+        "deferred": 23,
+        "n": 370,
+        "reads": 111,
+        "wrong": 3
+      },
+      "single": {
+        "correct": 278,
+        "deferred": 91,
+        "n": 370,
+        "reads": 370,
+        "wrong": 1
+      }
+    },
+    "first": {
+      "always": {
+        "correct": 228,
+        "deferred": 4,
+        "n": 232,
+        "reads": 232,
+        "wrong": 0
+      },
+      "amount": {
+        "correct": 167,
+        "deferred": 64,
+        "n": 232,
+        "reads": 0,
+        "wrong": 1
+      },
+      "gated": {
+        "correct": 227,
+        "deferred": 4,
+        "n": 232,
+        "reads": 64,
+        "wrong": 1
+      },
+      "single": {
+        "correct": 186,
+        "deferred": 45,
+        "n": 232,
+        "reads": 232,
+        "wrong": 1
+      }
+    },
+    "loss": {
+      "always": {
+        "correct": 0,
+        "deferred": 361,
+        "n": 370,
+        "reads": 370,
+        "wrong": 9
+      },
+      "amount": {
+        "correct": 0,
+        "deferred": 347,
+        "n": 370,
+        "reads": 0,
+        "wrong": 23
+      },
+      "gated": {
+        "correct": 0,
+        "deferred": 342,
+        "n": 370,
+        "reads": 347,
+        "wrong": 28
+      },
+      "single": {
+        "correct": 0,
+        "deferred": 365,
+        "n": 370,
+        "reads": 370,
+        "wrong": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "ehr.zip": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/kashishmudliar/healthcare-ehr-access-logs-insider-threat-dataset?datasetVersionNumber=1",
+    "sha256": "b8c0739f8768fccd021ef7ceed8f59664e9ca5c900a8bb7705255553de99c2f3",
+    "bytes": 181134
+  },
+  "baf.zip": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/sgpjesus/bank-account-fraud-dataset-neurips-2022/Base.csv?datasetVersionNumber=2",
+    "sha256": "3fec019ec7050060c5b8288562ebaaa4a0b76ed18741c4e4ccd2d13ccd12c02c",
+    "bytes": 86391953
+  },
+  "pay.zip": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/rohit8527kmr7518/digital-payment-fraud-detection-benchmark?datasetVersionNumber=3",
+    "sha256": "3505688d8b29f56731f429cad7dc948d8c9d530b42c62560d5c96c2f362e4949",
+    "bytes": 25306678
+  },
+  "users.csv": {
+    "url": "https://raw.githubusercontent.com/shravyatgowda/user-behavior-anomaly-detection-fraud-project/2a12bcc25c3b429d67d305210d11c4568540c096/data/users.csv",
+    "sha256": "0dfcd03894a6466a9ed18d04854fb1c92192ef4c59c271464e9820636a1ed05f",
+    "bytes": 170159
+  },
+  "devices.csv": {
+    "url": "https://raw.githubusercontent.com/shravyatgowda/user-behavior-anomaly-detection-fraud-project/2a12bcc25c3b429d67d305210d11c4568540c096/data/devices.csv",
+    "sha256": "14a9f4029bc596bfe596d632a06af68f984a55d25b67b4d0b8dc8be0377b6025",
+    "bytes": 354609
+  },
+  "labels_ground_truth.csv": {
+    "url": "https://raw.githubusercontent.com/shravyatgowda/user-behavior-anomaly-detection-fraud-project/2a12bcc25c3b429d67d305210d11c4568540c096/data/labels_ground_truth.csv",
+    "sha256": "4b9e409add84a679bbd8143a2bfca90de79a1eb1d154aaedd08fe9c7588c3171",
+    "bytes": 5973
+  },
+  "login_events.csv": {
+    "url": "https://raw.githubusercontent.com/shravyatgowda/user-behavior-anomaly-detection-fraud-project/2a12bcc25c3b429d67d305210d11c4568540c096/data/login_events.csv",
+    "sha256": "12221c4527973c4ad2ba9d46afb8e30436ac19d0526938852db1be4ff008c403",
+    "bytes": 2730064
+  },
+  "investigator.csv": {
+    "url": "https://raw.githubusercontent.com/naspter333/ato_investigator/db0a2edf29037ee0172564c2d1f1f6fbef6663ae/dist/data/events.csv",
+    "sha256": "7180ceb759659222e9a568f58be7ae48027e68e55f600c2c3c17d584406c3701",
+    "bytes": 163441
+  },
+  "manager.csv": {
+    "url": "https://raw.githubusercontent.com/Vikaskum77/AI-Risk-Manager/dece6e5c01864bf9c06fdf74feae6027b9d6e837/ml/data/raw/raw_events.csv",
+    "sha256": "4bc2b37f92a38d9ab10b3df96b1a483a628008bf2f009d3d3fe9c6761349c173",
+    "bytes": 294231
+  }
+}

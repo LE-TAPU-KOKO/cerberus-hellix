@@ -40,3 +40,29 @@ backend/data/processed/
 
 # Explicitly ignore root data folders if any, but backend seems to be the place
 captured_data/
+
+# Cerberus Hellix workstation data
+.hellix/
+*.pcap
+*.pcapng
+*.cap
+*.jsonl
+!bench/demo.jsonl
+!bench/identity.jsonl
+lab/runs/
+.pytest_cache/
+.ruff_cache/
+*.tsbuildinfo
+!bench/context.jsonl
+!bench/select.jsonl
+!bench/contact.jsonl
+!bench/intent.jsonl
+!bench/business.jsonl
+!bench/legitimacy.jsonl
+!bench/coordination.jsonl
+!bench/lineage.jsonl
+!bench/transparency.jsonl
+!bench/transparency-log.jsonl
+!bench/recovery.jsonl
+!bench/recovery-log.jsonl
+!bench/range.jsonl

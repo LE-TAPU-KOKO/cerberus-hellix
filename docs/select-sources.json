@@ -1,0 +1,27 @@
+{
+  "finn.csv": {
+    "url": "https://raw.githubusercontent.com/school-of-software/finngen-synthetic-login-dataset/4370de4ca6afe998b84c2945c08c7b2ee175dcf1/synthetic_login_activity_dataset.csv",
+    "bytes": 9941507,
+    "sha256": "49d448ca7250fe72db1e11cb3bb99441130da29daeed3b1aea467c103092f5bf"
+  },
+  "brady.csv": {
+    "url": "https://raw.githubusercontent.com/BenBrady1/Behavioral_Anomaly_detection/93126dd1a72afd6f1541624a38bfaf8b60c3dd9d/Data/login_events.csv",
+    "bytes": 447674,
+    "sha256": "d127a50e821ff86343d3e4b41248daecc1b5511b55173d56020435f9b840f2a8"
+  },
+  "master.csv": {
+    "url": "https://raw.githubusercontent.com/premashtekar/Identity-Theft-Spoofing-Risk-Analysis-Project---L1/7f78f55622ec3bf9d8dca8e675106764f7232dc0/master_login_data.csv",
+    "bytes": 826381,
+    "sha256": "e95c3207260acea74787d5d792f725ff789ab3e348141c42078bd7610ae7a417"
+  },
+  "anom.csv": {
+    "url": "https://raw.githubusercontent.com/kabirmore-ship-it/AnomX/e56f3c249a2b01538c448dfec2af6e114a7ab59e/data/raw/events.csv",
+    "bytes": 1786676,
+    "sha256": "036fe8fb5e467ada6f74bb57968d6d97042db7c656aa131382bed469072671c6"
+  },
+  "guide.zip": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/Microsoft/microsoft-security-incident-prediction?datasetVersionNumber=2",
+    "bytes": 538287656,
+    "sha256": "23ea64ee8f950c77142935064b3e515f3be1e17120bc229233d932ed4a079ed3"
+  }
+}

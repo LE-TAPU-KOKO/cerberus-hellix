@@ -1,0 +1,22 @@
+{
+  "employee": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/lucamassaron/amazon-employee-access-challenge?datasetVersionNumber=1",
+    "bytes": 1482508,
+    "sha256": "7307f96704ce536e523b072b39f6cdfb4467dd852294864d2dc4321926d3af28"
+  },
+  "loanxes": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/jithendra07/bpi-challenge?datasetVersionNumber=1",
+    "bytes": 30962287,
+    "sha256": "15cc43280a46d13c49bf8560c562973329bb8e9c7c62aa6cefef73ac8bb03c9c"
+  },
+  "procure": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/aaminaalzeri/bpi-challenge-2019?datasetVersionNumber=1",
+    "bytes": 18406571,
+    "sha256": "3be41b841911cdef65b8081d12449c4b072bb78fc67b6ee2d26dc8bee6bbdb4d"
+  },
+  "orders": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/olistbr/brazilian-ecommerce?datasetVersionNumber=2",
+    "bytes": 44717580,
+    "sha256": "967e41e04fc306fe604e2a693f488995a8b41e5047418f8a5c8e4abd6deca784"
+  }
+}

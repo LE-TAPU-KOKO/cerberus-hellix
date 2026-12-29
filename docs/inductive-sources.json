@@ -1,0 +1,27 @@
+{
+  "enterprise.zip": {
+    "sha256": "c9f4e80ab762731a9fdb7dde8a914f0e9febd5901e81beb317706ec482c05ae2",
+    "size": 5113127,
+    "url": "https://www.kaggle.com/api/v1/datasets/download/codewithdaniel1/synthetic-enterprise-auth-logs?datasetVersionNumber=2"
+  },
+  "linux.zip": {
+    "sha256": "856e787a9f8dcec81b69ff51ac2f713e2474cfbb59a1a908a435f22f9dc4c824",
+    "size": 45145264,
+    "url": "https://www.kaggle.com/api/v1/datasets/download/lnorbaci/linux-auth-log-anomalies?datasetVersionNumber=4"
+  },
+  "ssh.tgz": {
+    "sha256": "296610a35773f58b7c295e5407fc5ccdf48beb3c544fc14a6309addf904a2712",
+    "size": 4596666,
+    "url": "https://zenodo.org/api/records/8196385/files/SSH.tar.gz/content"
+  },
+  "wikipedia.prefix": {
+    "sha256": "4e4a5cf710b7e780f169b5720da246c320332d0638e1f4c9581c17e404a5e7bb",
+    "size": 134217728,
+    "url": "https://snap.stanford.edu/jodie/wikipedia.csv"
+  },
+  "reddit.prefix": {
+    "sha256": "c769e2ff3d4be145261914e3a6e362cc7663a6c21e5c361709a8f5e582c5e5f5",
+    "size": 134217728,
+    "url": "https://snap.stanford.edu/jodie/reddit.csv"
+  }
+}

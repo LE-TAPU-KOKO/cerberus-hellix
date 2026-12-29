@@ -1,0 +1,39 @@
+[project]
+name = "cerberus-hellix"
+version = "0.25.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "cryptography>=45",
+  "fastapi>=0.120,<1",
+  "lightgbm>=4.5,<5",
+  "numpy>=2,<3",
+  "scipy>=1.15,<2",
+  "onnxruntime>=1.21,<2",
+  "uvicorn>=0.35,<1",
+  "pysigma>=1,<2",
+  "yara-x>=1,<2",
+  "psutil>=6,<8",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "httpx>=0.28,<1", "ruff>=0.12,<1"]
+research = [
+    "fido2==2.3.0",
+    "defusedxml>=0.7",
+    "duckdb>=1.4,<2",
+    "openpyxl>=3.1.5",
+    "scikit-learn>=1.7,<2",
+]
+browser = ["playwright>=1.50,<2"]
+training = [
+    "onnx>=1.18,<2",
+    "scikit-learn>=1.7,<2",
+    "torch==2.10.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100

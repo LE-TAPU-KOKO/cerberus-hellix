@@ -1,0 +1,19 @@
+# 0.8 cold-start protocol | 27 December 2026
+
+Fixed before running the external comparison. Schema inspection includes the binary encodings and how login success co-occurs with marks. Success, decisions, optional checks, label-derived indicators, absolute dates, site names and raw identifiers are excluded. No target outcomes, target threshold adjustment, target fine-tuning or look-ahead normalization. The three publications in domain-sources.json are spent after this experiment. This is a local protocol, without external preregistration.
+
+* Develop on enterprise, sessions, anom, finn and brady. Fit the earlier 80% of each stream, moving boundary ties into calibration. Freeze a separate strict cutoff for each model at the largest development-site background 99th percentile on the remaining suffixes.
+* Compare relative place rarity, equal-site class-balanced ERM, group DRO, paired intervention training and joint DRO + paired training. Fixed equal-weight mean across three seeds (17, 29, 43), 400 updates each, identical encoder and batches. The joint method is the primary candidate irrespective of results.
+* Assume displayed clock offset and device logging visibility affect measurements only. Pair the same event and history with an eight-hour display change and hidden device telemetry during training. Test a different offset (minus five hours), channel loss and both together. Test the observed input for detection. Measure probability-scale score movement, latent displacement and decision flips. This tests a specified causal model of observation, without identifying causes of compromise.
+* Freeze weights before evaluating risk (login rows), ato and intrux (all logins), three new synthetic publications. No claims of real-site independence. Use city and device (device_id for ato). Start each site empty. Update unlabeled state only after scoring a whole timestamp second. First means no prior second for that account, including all ties. Report all and first separately, prevalence, AP, recall and background marks per 100k unmarked. Pass only with at least 80% recall and at most 1% background flags in every cohort at every site. Undefined means unproven.
+* Separately exercise the signed first-login verifier using new seeds, a stable service, abrupt reversal halfway and an unavailable service. Replay the same recommended requests for fixed vs learned likelihoods. Full independent retrospective audit, delayed by 50 records, with no future or same-time adjudications. Report cost, abstention, Brier score, recall and background burden on each half. No quality transfer between sites. No external challenges or automated enforcement.
+
+
+Development-only amendment before target evaluation. Brady had zero positives in its chronological training prefix, which makes balanced sampling undefined. Use the four two-class prefixes for optimization and retain all five calibration suffixes. Keep the chronological boundary intact.
+
+
+## Independent follow-up after the three primary tests
+
+The primary first cohorts lacked positives. Freeze the same five cards and cutoffs unchanged for two additional publications. Use only game-admin login events (admin, /24 subnet, IP) and the English SOC sample (user, /24 synthetic subnet, endpoint), partitioned into independent site histories by site ID. No translated copies. The SOC target indicates attack-chain membership. The admin target is a publisher attack mark. These have different semantics. Report observation counts and the number of sites meeting the same gate. Treat each publication as one generator.
+
+Also evaluate a separate workload policy on the joint scores. Flag only if at most 1% of the past-plus-current scores equal or exceed the current score in its first/returning stratum. Every tie uses the same strictly prior history. No positive labels are used. Ranks make no guarantee under temporal shift. No target tuning, no refit, no suppression of failed sites.

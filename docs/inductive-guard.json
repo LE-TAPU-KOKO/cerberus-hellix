@@ -1,0 +1,357 @@
+{
+  "enterprise": {
+    "steps": 352,
+    "constrained": 18,
+    "baseline": 0.43046787994391894,
+    "limit": 0.4519912739411149,
+    "peak": 0.4519557035113853,
+    "probe_before": 0.4839823673082528,
+    "probe_after": 0.5164167621551283,
+    "performance": {
+      "all": {
+        "n": 179990,
+        "scored": 179912,
+        "flags": 9125,
+        "nll": 0.025846538071706712,
+        "marked": 64858,
+        "tp": 3958,
+        "recall": 0.061025625212001604,
+        "precision": 0.43375342465753425,
+        "background_per_100k": 4487.89215856582,
+        "ap": 0.26265692385845507
+      },
+      "first": {
+        "n": 498,
+        "scored": 420,
+        "flags": 35,
+        "nll": 2.2629364551909865,
+        "marked": 0,
+        "tp": 0,
+        "recall": null,
+        "precision": 0.0,
+        "background_per_100k": 7028.112449799197,
+        "ap": null
+      },
+      "peer": {
+        "n": 420,
+        "scored": 420,
+        "flags": 35,
+        "nll": 2.2629364551909865,
+        "marked": 0,
+        "tp": 0,
+        "recall": null,
+        "precision": 0.0,
+        "background_per_100k": 8333.333333333334,
+        "ap": null
+      },
+      "unknown": {
+        "n": 78,
+        "scored": 0,
+        "flags": 0,
+        "nll": null,
+        "marked": 0,
+        "tp": 0,
+        "recall": null,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null
+      },
+      "returning": {
+        "n": 179492,
+        "scored": 179492,
+        "flags": 9090,
+        "nll": 0.020611888253385578,
+        "marked": 64858,
+        "tp": 3958,
+        "recall": 0.061025625212001604,
+        "precision": 0.4354235423542354,
+        "background_per_100k": 4476.856778966101,
+        "ap": 0.26365628522691253
+      }
+    }
+  },
+  "linux": {
+    "steps": 947,
+    "constrained": 907,
+    "baseline": 0.43046787994391894,
+    "limit": 0.4519912739411149,
+    "peak": 0.4518970501979052,
+    "probe_before": 0.4839823673082528,
+    "probe_after": 0.505993117410962,
+    "performance": {
+      "all": {
+        "n": 489278,
+        "scored": 478034,
+        "flags": 39454,
+        "nll": 0.3062115668976533,
+        "marked": 39278,
+        "tp": 723,
+        "recall": 0.018407250878354296,
+        "precision": 0.01832513813555026,
+        "background_per_100k": 8606.888888888889,
+        "ap": 0.12926905014589718
+      },
+      "first": {
+        "n": 11245,
+        "scored": 1,
+        "flags": 0,
+        "nll": 3.7818602551376603,
+        "marked": 6,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null
+      },
+      "peer": {
+        "n": 1,
+        "scored": 1,
+        "flags": 0,
+        "nll": 3.7818602551376603,
+        "marked": 1,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": null,
+        "ap": null
+      },
+      "unknown": {
+        "n": 11244,
+        "scored": 0,
+        "flags": 0,
+        "nll": null,
+        "marked": 5,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null
+      },
+      "returning": {
+        "n": 478033,
+        "scored": 478033,
+        "flags": 39454,
+        "nll": 0.306204296168042,
+        "marked": 39272,
+        "tp": 723,
+        "recall": 0.01841006314931758,
+        "precision": 0.01832513813555026,
+        "background_per_100k": 8827.357034923341,
+        "ap": 0.1292430052469113
+      }
+    }
+  },
+  "ssh": {
+    "steps": 381,
+    "constrained": 21,
+    "baseline": 0.43046787994391894,
+    "limit": 0.4519912739411149,
+    "peak": 0.4519370985443873,
+    "probe_before": 0.4839823673082528,
+    "probe_after": 0.4867758576166722,
+    "performance": {
+      "all": {
+        "n": 194651,
+        "scored": 194577,
+        "flags": 3530,
+        "nll": 0.0918214133588502,
+        "marked": null,
+        "tp": null,
+        "recall": null,
+        "precision": null,
+        "background_per_100k": null,
+        "ap": null
+      },
+      "first": {
+        "n": 1750,
+        "scored": 1676,
+        "flags": 45,
+        "nll": 1.813844175072903,
+        "marked": null,
+        "tp": null,
+        "recall": null,
+        "precision": null,
+        "background_per_100k": null,
+        "ap": null
+      },
+      "peer": {
+        "n": 1676,
+        "scored": 1676,
+        "flags": 45,
+        "nll": 1.813844175072903,
+        "marked": null,
+        "tp": null,
+        "recall": null,
+        "precision": null,
+        "background_per_100k": null,
+        "ap": null
+      },
+      "unknown": {
+        "n": 74,
+        "scored": 0,
+        "flags": 0,
+        "nll": null,
+        "marked": null,
+        "tp": null,
+        "recall": null,
+        "precision": null,
+        "background_per_100k": null,
+        "ap": null
+      },
+      "returning": {
+        "n": 192901,
+        "scored": 192901,
+        "flags": 3485,
+        "nll": 0.07685980015501634,
+        "marked": null,
+        "tp": null,
+        "recall": null,
+        "precision": null,
+        "background_per_100k": null,
+        "ap": null
+      }
+    }
+  },
+  "wikipedia": {
+    "steps": 74,
+    "constrained": 0,
+    "baseline": 0.43046787994391894,
+    "limit": 0.4519912739411149,
+    "peak": 0.43915346106743886,
+    "probe_before": 0.4839823673082528,
+    "probe_after": 0.4903351897119088,
+    "performance": {
+      "all": {
+        "n": 37764,
+        "scored": 37214,
+        "flags": 385,
+        "nll": 0.47008175039013256,
+        "marked": 63,
+        "tp": 1,
+        "recall": 0.015873015873015872,
+        "precision": 0.0025974025974025974,
+        "background_per_100k": 1018.5406222646615,
+        "ap": 0.003587811801856456
+      },
+      "first": {
+        "n": 3233,
+        "scored": 2683,
+        "flags": 44,
+        "nll": 2.388213518913452,
+        "marked": 20,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "background_per_100k": 1369.4366635543106,
+        "ap": 0.007702164170834489
+      },
+      "peer": {
+        "n": 2683,
+        "scored": 2683,
+        "flags": 44,
+        "nll": 2.388213518913452,
+        "marked": 18,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "background_per_100k": 1651.0318949343339,
+        "ap": 0.007702164170834489
+      },
+      "unknown": {
+        "n": 550,
+        "scored": 0,
+        "flags": 0,
+        "nll": null,
+        "marked": 2,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null
+      },
+      "returning": {
+        "n": 34531,
+        "scored": 34531,
+        "flags": 341,
+        "nll": 0.3210461726498972,
+        "marked": 43,
+        "tp": 1,
+        "recall": 0.023255813953488372,
+        "precision": 0.002932551319648094,
+        "background_per_100k": 985.8501507770819,
+        "ap": 0.002250453954754187
+      }
+    }
+  },
+  "reddit": {
+    "steps": 75,
+    "constrained": 26,
+    "baseline": 0.43046787994391894,
+    "limit": 0.4519912739411149,
+    "peak": 0.45192575157207643,
+    "probe_before": 0.4839823673082528,
+    "probe_after": 0.49153588174927726,
+    "performance": {
+      "all": {
+        "n": 38096,
+        "scored": 37637,
+        "flags": 393,
+        "nll": 0.9880046670490947,
+        "marked": 1,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "background_per_100k": 1031.631447696548,
+        "ap": 9.386146048432514e-05
+      },
+      "first": {
+        "n": 6699,
+        "scored": 6240,
+        "flags": 80,
+        "nll": 1.7049710645451919,
+        "marked": 0,
+        "tp": 0,
+        "recall": null,
+        "precision": 0.0,
+        "background_per_100k": 1194.208090759815,
+        "ap": null
+      },
+      "peer": {
+        "n": 6240,
+        "scored": 6240,
+        "flags": 80,
+        "nll": 1.7049710645451919,
+        "marked": 0,
+        "tp": 0,
+        "recall": null,
+        "precision": 0.0,
+        "background_per_100k": 1282.051282051282,
+        "ap": null
+      },
+      "unknown": {
+        "n": 459,
+        "scored": 0,
+        "flags": 0,
+        "nll": null,
+        "marked": 0,
+        "tp": 0,
+        "recall": null,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null
+      },
+      "returning": {
+        "n": 31397,
+        "scored": 31397,
+        "flags": 313,
+        "nll": 0.845511106505869,
+        "marked": 1,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "background_per_100k": 996.942285641483,
+        "ap": 0.00014253135689851768
+      }
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "model_sha256": "bd769960db646a5c8e4c452a79546dd8ace3eebb2ea924f0fb094fd106ba5ee8",
+  "sites": {
+    "risk": {
+      "joint": {
+        "n": 400,
+        "scored": 400,
+        "flags": 0,
+        "marked": 0,
+        "tp": 0,
+        "recall": null,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null,
+        "recall95": null,
+        "max": 0.6117300391197205,
+        "cutoff": 0.7099974155426025
+      },
+      "specialist": {
+        "n": 400,
+        "scored": 400,
+        "flags": 1,
+        "marked": 0,
+        "tp": 0,
+        "recall": null,
+        "precision": 0.0,
+        "background_per_100k": 250.0,
+        "ap": null,
+        "recall95": null,
+        "max": 0.5436547994613647,
+        "cutoff": 0.5369642376899719
+      }
+    },
+    "ato": {
+      "joint": {
+        "n": 2500,
+        "scored": 2500,
+        "flags": 0,
+        "marked": 0,
+        "tp": 0,
+        "recall": null,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null,
+        "recall95": null,
+        "max": 0.5909934639930725,
+        "cutoff": 0.7099974155426025
+      },
+      "specialist": {
+        "n": 2500,
+        "scored": 2500,
+        "flags": 1,
+        "marked": 0,
+        "tp": 0,
+        "recall": null,
+        "precision": 0.0,
+        "background_per_100k": 40.0,
+        "ap": null,
+        "recall95": null,
+        "max": 0.5437278151512146,
+        "cutoff": 0.5369642376899719
+      }
+    },
+    "intrux": {
+      "joint": {
+        "n": 50,
+        "scored": 50,
+        "flags": 0,
+        "marked": 0,
+        "tp": 0,
+        "recall": null,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null,
+        "recall95": null,
+        "max": 0.5859390497207642,
+        "cutoff": 0.7099974155426025
+      },
+      "specialist": {
+        "n": 50,
+        "scored": 50,
+        "flags": 1,
+        "marked": 0,
+        "tp": 0,
+        "recall": null,
+        "precision": 0.0,
+        "background_per_100k": 2000.0,
+        "ap": null,
+        "recall95": null,
+        "max": 0.5436547994613647,
+        "cutoff": 0.5369642376899719
+      }
+    },
+    "game": {
+      "joint": {
+        "n": 5,
+        "scored": 5,
+        "flags": 0,
+        "marked": 0,
+        "tp": 0,
+        "recall": null,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null,
+        "recall95": null,
+        "max": 0.497905969619751,
+        "cutoff": 0.7099974155426025
+      },
+      "specialist": {
+        "n": 5,
+        "scored": 5,
+        "flags": 1,
+        "marked": 0,
+        "tp": 0,
+        "recall": null,
+        "precision": 0.0,
+        "background_per_100k": 20000.0,
+        "ap": null,
+        "recall95": null,
+        "max": 0.5440125465393066,
+        "cutoff": 0.5369642376899719
+      }
+    },
+    "soc": {
+      "joint": {
+        "n": 12522,
+        "scored": 12522,
+        "flags": 0,
+        "marked": 69,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.013325387411259536,
+        "recall95": [
+          0.0,
+          0.05273909414400562
+        ],
+        "max": 0.6231692433357239,
+        "cutoff": 0.7099974155426025
+      },
+      "specialist": {
+        "n": 12522,
+        "scored": 12522,
+        "flags": 25,
+        "marked": 69,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "background_per_100k": 200.7548381916004,
+        "ap": 0.003799805473871043,
+        "recall95": [
+          0.0,
+          0.05273909414400562
+        ],
+        "max": 0.5440636277198792,
+        "cutoff": 0.5369642376899719
+      }
+    }
+  }
+}

@@ -1,0 +1,248 @@
+[
+  {
+    "title": "Reported credential finding",
+    "id": "54f244f3-98c0-4669-a0b3-71b7b6090001",
+    "status": "experimental",
+    "description": "Compare the original finding with the owner’s inventory. Rotate any confirmed exposed credential.",
+    "author": "Cerberus Hellix",
+    "logsource": {
+      "product": "hellix",
+      "category": "transaction"
+    },
+    "detection": {
+      "selection": {
+        "secret": true
+      },
+      "condition": "selection"
+    },
+    "level": "high",
+    "tags": [
+      "attack.t1552.001"
+    ]
+  },
+  {
+    "title": "Private key marker in a file",
+    "id": "54f244f3-98c0-4669-a0b3-71b7b6090002",
+    "status": "experimental",
+    "description": "Check whether the file belongs in the release. Remove exposed key material and arrange rotation.",
+    "author": "Cerberus Hellix",
+    "logsource": {
+      "product": "hellix",
+      "category": "transaction"
+    },
+    "detection": {
+      "selection": {
+        "key_marker": true
+      },
+      "condition": "selection"
+    },
+    "level": "high",
+    "tags": [
+      "attack.t1552.001"
+    ]
+  },
+  {
+    "title": "Reported policy denial and recorded action",
+    "id": "54f244f3-98c0-4669-a0b3-71b7b6090003",
+    "status": "experimental",
+    "description": "Check which policy version applied and whether the recorded action was authorized.",
+    "author": "Cerberus Hellix",
+    "logsource": {
+      "product": "hellix",
+      "category": "transaction"
+    },
+    "detection": {
+      "selection": {
+        "policy_denied": true,
+        "action": true
+      },
+      "condition": "selection"
+    },
+    "level": "high"
+  },
+  {
+    "title": "File digest present in endpoint evidence",
+    "id": "54f244f3-98c0-4669-a0b3-71b7b6090004",
+    "status": "experimental",
+    "description": "Review the artifact on the recorded endpoint. A file match alone cannot establish execution.",
+    "author": "Cerberus Hellix",
+    "logsource": {
+      "product": "hellix",
+      "category": "transaction"
+    },
+    "detection": {
+      "selection": {
+        "static_match": true,
+        "endpoint_match": true
+      },
+      "condition": "selection"
+    },
+    "level": "medium"
+  },
+  {
+    "title": "Application span reported an error",
+    "id": "54f244f3-98c0-4669-a0b3-71b7b6090005",
+    "status": "experimental",
+    "description": "Compare the failed span with the application response and audit record.",
+    "author": "Cerberus Hellix",
+    "logsource": {
+      "product": "hellix",
+      "category": "transaction"
+    },
+    "detection": {
+      "selection": {
+        "trace_error": true
+      },
+      "condition": "selection"
+    },
+    "level": "low"
+  },
+  {
+    "title": "Header controls absent from the supplied response",
+    "id": "54f244f3-98c0-4669-a0b3-71b7b6090006",
+    "status": "experimental",
+    "description": "Check whether these headers apply to this response type and deployment.",
+    "author": "Cerberus Hellix",
+    "logsource": {
+      "product": "hellix",
+      "category": "transaction"
+    },
+    "detection": {
+      "selection": {
+        "posture_gap": true
+      },
+      "condition": "selection"
+    },
+    "level": "low"
+  },
+  {
+    "title": "Sensor reported a detection",
+    "id": "54f244f3-98c0-4669-a0b3-71b7b6090007",
+    "status": "experimental",
+    "description": "Inspect the original sensor rule and confirm the corresponding request.",
+    "author": "Cerberus Hellix",
+    "logsource": {
+      "product": "hellix",
+      "category": "transaction"
+    },
+    "detection": {
+      "selection": {
+        "sensor_alert": true
+      },
+      "condition": "selection"
+    },
+    "level": "medium"
+  },
+  {
+    "title": "Denial followed by an application action",
+    "id": "54f244f3-98c0-4669-a0b3-71b7b6090008",
+    "status": "experimental",
+    "description": "Review the signed effect, scope and timing before escalating.",
+    "author": "Cerberus Hellix",
+    "logsource": {
+      "product": "hellix",
+      "category": "transaction"
+    },
+    "detection": {
+      "selection": {
+        "deny_before_action": true
+      },
+      "condition": "selection"
+    },
+    "level": "high"
+  },
+  {
+    "title": "Conflicting enforcement records",
+    "id": "54f244f3-98c0-4669-a0b3-71b7b6090009",
+    "status": "experimental",
+    "description": "Reconcile the gateway, approval and application records.",
+    "author": "Cerberus Hellix",
+    "logsource": {
+      "product": "hellix",
+      "category": "transaction"
+    },
+    "detection": {
+      "selection": {
+        "conflict": true
+      },
+      "condition": "selection"
+    },
+    "level": "high"
+  },
+  {
+    "title": "Server error in HTTP response",
+    "id": "54f244f3-98c0-4669-a0b3-71b7b6090010",
+    "status": "experimental",
+    "description": "Check service health and the related request. A server error alone does not establish abuse.",
+    "author": "Cerberus Hellix",
+    "logsource": {
+      "category": "webserver"
+    },
+    "detection": {
+      "selection": {
+        "sc-status": [
+          500,
+          502,
+          503,
+          504
+        ]
+      },
+      "condition": "selection"
+    },
+    "level": "low"
+  },
+  {
+    "title": "Static capabilities reported",
+    "id": "54f244f3-98c0-4669-a0b3-71b7b6090011",
+    "status": "experimental",
+    "description": "Confirm the file’s purpose and compare it with the approved software inventory.",
+    "author": "Cerberus Hellix",
+    "logsource": {
+      "product": "hellix",
+      "category": "transaction"
+    },
+    "detection": {
+      "selection": {
+        "capability": true
+      },
+      "condition": "selection"
+    },
+    "level": "low"
+  },
+  {
+    "title": "Controlled training marker",
+    "id": "54f244f3-98c0-4669-a0b3-71b7b6090012",
+    "status": "experimental",
+    "description": "This harmless marker tests the local scanning path.",
+    "author": "Cerberus Hellix",
+    "logsource": {
+      "product": "hellix",
+      "category": "transaction"
+    },
+    "detection": {
+      "selection": {
+        "training": true
+      },
+      "condition": "selection"
+    },
+    "level": "informational"
+  },
+  {
+    "title": "Archive with macro project indicator",
+    "id": "54f244f3-98c0-4669-a0b3-71b7b6090013",
+    "status": "experimental",
+    "description": "Inspect the document with an approved offline analysis tool.",
+    "author": "Cerberus Hellix",
+    "logsource": {
+      "product": "hellix",
+      "category": "transaction"
+    },
+    "detection": {
+      "selection": {
+        "macro_marker": true
+      },
+      "condition": "selection"
+    },
+    "level": "medium"
+  }
+]

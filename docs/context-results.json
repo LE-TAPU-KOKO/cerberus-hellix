@@ -1,0 +1,773 @@
+{
+  "login": {
+    "source": {
+      "raw": 450
+    },
+    "slices": {
+      "all": {
+        "models": {
+          "frequency": {
+            "n": 450,
+            "scored": 450,
+            "flags": 0,
+            "marked": 180,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.46533469391122784,
+            "recall95": [
+              0.0,
+              0.02089624981505818
+            ]
+          },
+          "graph": {
+            "n": 450,
+            "scored": 0,
+            "flags": 0,
+            "marked": 180,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": null,
+            "recall95": [
+              0.0,
+              0.02089624981505818
+            ]
+          },
+          "sharing": {
+            "n": 450,
+            "scored": 0,
+            "flags": 0,
+            "marked": 180,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": null,
+            "recall95": [
+              0.0,
+              0.02089624981505818
+            ]
+          },
+          "identity": {
+            "n": 450,
+            "scored": 450,
+            "flags": 0,
+            "marked": 180,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.4366666666666667,
+            "recall95": [
+              0.0,
+              0.02089624981505818
+            ]
+          },
+          "device": {
+            "n": 450,
+            "scored": 450,
+            "flags": 0,
+            "marked": 180,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.8137962962962962,
+            "recall95": [
+              0.0,
+              0.02089624981505818
+            ]
+          },
+          "context": {
+            "n": 450,
+            "scored": 450,
+            "flags": 10,
+            "marked": 180,
+            "tp": 10,
+            "recall": 0.05555555555555555,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "ap": 0.8244254941469967,
+            "recall95": [
+              0.030452943959624,
+              0.09923261143153883
+            ]
+          },
+          "hybrid": {
+            "n": 450,
+            "scored": 450,
+            "flags": 10,
+            "marked": 180,
+            "tp": 10,
+            "recall": 0.05555555555555555,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "ap": 0.8244254941469967,
+            "recall95": [
+              0.030452943959624,
+              0.09923261143153883
+            ]
+          }
+        },
+        "age": 450,
+        "peer": 450,
+        "group": 450
+      }
+    }
+  },
+  "database": {
+    "source": {
+      "raw": 1550
+    },
+    "slices": {
+      "all": {
+        "models": {
+          "frequency": {
+            "n": 1550,
+            "scored": 1550,
+            "flags": 0,
+            "marked": 365,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.23182974558590258,
+            "recall95": [
+              0.0,
+              0.01041531107120238
+            ]
+          },
+          "graph": {
+            "n": 1550,
+            "scored": 801,
+            "flags": 8,
+            "marked": 365,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "background_per_100k": 675.1054852320675,
+            "ap": 0.01616575256662201,
+            "recall95": [
+              0.0,
+              0.01041531107120238
+            ]
+          },
+          "sharing": {
+            "n": 1550,
+            "scored": 1550,
+            "flags": 0,
+            "marked": 365,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.23598454408122577,
+            "recall95": [
+              0.0,
+              0.01041531107120238
+            ]
+          },
+          "identity": {
+            "n": 1550,
+            "scored": 1550,
+            "flags": 0,
+            "marked": 365,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.22824259607771008,
+            "recall95": [
+              0.0,
+              0.01041531107120238
+            ]
+          },
+          "device": {
+            "n": 1550,
+            "scored": 1550,
+            "flags": 0,
+            "marked": 365,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.23598454408122577,
+            "recall95": [
+              0.0,
+              0.01041531107120238
+            ]
+          },
+          "context": {
+            "n": 1550,
+            "scored": 1550,
+            "flags": 0,
+            "marked": 365,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.2177666761042652,
+            "recall95": [
+              0.0,
+              0.01041531107120238
+            ]
+          },
+          "hybrid": {
+            "n": 1550,
+            "scored": 1550,
+            "flags": 8,
+            "marked": 365,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "background_per_100k": 675.1054852320675,
+            "ap": 0.2177666761042652,
+            "recall95": [
+              0.0,
+              0.01041531107120238
+            ]
+          }
+        },
+        "age": 0,
+        "peer": 1550,
+        "group": 1550
+      },
+      "first": {
+        "models": {
+          "frequency": {
+            "n": 796,
+            "scored": 796,
+            "flags": 0,
+            "marked": 365,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.45773444920857037,
+            "recall95": [
+              0.0,
+              0.01041531107120238
+            ]
+          },
+          "graph": {
+            "n": 796,
+            "scored": 47,
+            "flags": 0,
+            "marked": 365,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.45439959851054074,
+            "recall95": [
+              0.0,
+              0.01041531107120238
+            ]
+          },
+          "sharing": {
+            "n": 796,
+            "scored": 796,
+            "flags": 0,
+            "marked": 365,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.4578675950431259,
+            "recall95": [
+              0.0,
+              0.01041531107120238
+            ]
+          },
+          "identity": {
+            "n": 796,
+            "scored": 796,
+            "flags": 0,
+            "marked": 365,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.4550708822112173,
+            "recall95": [
+              0.0,
+              0.01041531107120238
+            ]
+          },
+          "device": {
+            "n": 796,
+            "scored": 796,
+            "flags": 0,
+            "marked": 365,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.4578675950431259,
+            "recall95": [
+              0.0,
+              0.01041531107120238
+            ]
+          },
+          "context": {
+            "n": 796,
+            "scored": 796,
+            "flags": 0,
+            "marked": 365,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.4539195215040194,
+            "recall95": [
+              0.0,
+              0.01041531107120238
+            ]
+          },
+          "hybrid": {
+            "n": 796,
+            "scored": 796,
+            "flags": 0,
+            "marked": 365,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.4539195215040194,
+            "recall95": [
+              0.0,
+              0.01041531107120238
+            ]
+          }
+        },
+        "age": 0,
+        "peer": 796,
+        "group": 796
+      }
+    }
+  },
+  "commerce": {
+    "source": {
+      "raw": 151112
+    },
+    "slices": {
+      "all": {
+        "models": {
+          "frequency": {
+            "n": 151112,
+            "scored": 151112,
+            "flags": 1197,
+            "marked": 14151,
+            "tp": 136,
+            "recall": 0.00961062822415377,
+            "precision": 0.1136173767752715,
+            "background_per_100k": 774.6730821182672,
+            "ap": 0.09868836884146032,
+            "recall95": [
+              0.008130971756488546,
+              0.011356466379166746
+            ]
+          },
+          "graph": {
+            "n": 151112,
+            "scored": 13156,
+            "flags": 0,
+            "marked": 14151,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.945944269957589,
+            "recall95": [
+              0.0,
+              0.00027139830374364623
+            ]
+          },
+          "sharing": {
+            "n": 151112,
+            "scored": 151112,
+            "flags": 6133,
+            "marked": 14151,
+            "tp": 5364,
+            "recall": 0.37905448378206485,
+            "precision": 0.8746127506929724,
+            "background_per_100k": 561.4737041931645,
+            "ap": 0.4732419367159455,
+            "recall95": [
+              0.37109476864278546,
+              0.38707984773723814
+            ]
+          },
+          "identity": {
+            "n": 151112,
+            "scored": 151112,
+            "flags": 7600,
+            "marked": 14151,
+            "tp": 7600,
+            "recall": 0.537064518408593,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "ap": 0.5830609058695031,
+            "recall95": [
+              0.5288400306379532,
+              0.5452688876843826
+            ]
+          },
+          "device": {
+            "n": 151112,
+            "scored": 151112,
+            "flags": 6133,
+            "marked": 14151,
+            "tp": 5364,
+            "recall": 0.37905448378206485,
+            "precision": 0.8746127506929724,
+            "background_per_100k": 561.4737041931645,
+            "ap": 0.49309681929663,
+            "recall95": [
+              0.37109476864278546,
+              0.38707984773723814
+            ]
+          },
+          "context": {
+            "n": 151112,
+            "scored": 151112,
+            "flags": 8409,
+            "marked": 14151,
+            "tp": 7640,
+            "recall": 0.5398911737686383,
+            "precision": 0.9085503627066238,
+            "background_per_100k": 561.4737041931645,
+            "ap": 0.6242375233598978,
+            "recall95": [
+              0.5316695121239167,
+              0.5480911826195695
+            ]
+          },
+          "hybrid": {
+            "n": 151112,
+            "scored": 151112,
+            "flags": 8409,
+            "marked": 14151,
+            "tp": 7640,
+            "recall": 0.5398911737686383,
+            "precision": 0.9085503627066238,
+            "background_per_100k": 561.4737041931645,
+            "ap": 0.6242375233598978,
+            "recall95": [
+              0.5316695121239167,
+              0.5480911826195695
+            ]
+          }
+        },
+        "age": 151112,
+        "peer": 151112,
+        "group": 151112
+      },
+      "first": {
+        "models": {
+          "frequency": {
+            "n": 151112,
+            "scored": 151112,
+            "flags": 1197,
+            "marked": 14151,
+            "tp": 136,
+            "recall": 0.00961062822415377,
+            "precision": 0.1136173767752715,
+            "background_per_100k": 774.6730821182672,
+            "ap": 0.09868836884146032,
+            "recall95": [
+              0.008130971756488546,
+              0.011356466379166746
+            ]
+          },
+          "graph": {
+            "n": 151112,
+            "scored": 13156,
+            "flags": 0,
+            "marked": 14151,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "ap": 0.945944269957589,
+            "recall95": [
+              0.0,
+              0.00027139830374364623
+            ]
+          },
+          "sharing": {
+            "n": 151112,
+            "scored": 151112,
+            "flags": 6133,
+            "marked": 14151,
+            "tp": 5364,
+            "recall": 0.37905448378206485,
+            "precision": 0.8746127506929724,
+            "background_per_100k": 561.4737041931645,
+            "ap": 0.4732419367159455,
+            "recall95": [
+              0.37109476864278546,
+              0.38707984773723814
+            ]
+          },
+          "identity": {
+            "n": 151112,
+            "scored": 151112,
+            "flags": 7600,
+            "marked": 14151,
+            "tp": 7600,
+            "recall": 0.537064518408593,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "ap": 0.5830609058695031,
+            "recall95": [
+              0.5288400306379532,
+              0.5452688876843826
+            ]
+          },
+          "device": {
+            "n": 151112,
+            "scored": 151112,
+            "flags": 6133,
+            "marked": 14151,
+            "tp": 5364,
+            "recall": 0.37905448378206485,
+            "precision": 0.8746127506929724,
+            "background_per_100k": 561.4737041931645,
+            "ap": 0.49309681929663,
+            "recall95": [
+              0.37109476864278546,
+              0.38707984773723814
+            ]
+          },
+          "context": {
+            "n": 151112,
+            "scored": 151112,
+            "flags": 8409,
+            "marked": 14151,
+            "tp": 7640,
+            "recall": 0.5398911737686383,
+            "precision": 0.9085503627066238,
+            "background_per_100k": 561.4737041931645,
+            "ap": 0.6242375233598978,
+            "recall95": [
+              0.5316695121239167,
+              0.5480911826195695
+            ]
+          },
+          "hybrid": {
+            "n": 151112,
+            "scored": 151112,
+            "flags": 8409,
+            "marked": 14151,
+            "tp": 7640,
+            "recall": 0.5398911737686383,
+            "precision": 0.9085503627066238,
+            "background_per_100k": 561.4737041931645,
+            "ap": 0.6242375233598978,
+            "recall95": [
+              0.5316695121239167,
+              0.5480911826195695
+            ]
+          }
+        },
+        "age": 151112,
+        "peer": 151112,
+        "group": 151112
+      }
+    }
+  },
+  "iam": {
+    "source": {
+      "raw": 2184272,
+      "browser": 74467
+    },
+    "slices": {
+      "all": {
+        "models": {
+          "frequency": {
+            "n": 74482,
+            "scored": 74482,
+            "flags": 939,
+            "marked": null,
+            "tp": null,
+            "recall": null,
+            "precision": null,
+            "background_per_100k": null,
+            "ap": null,
+            "recall95": null
+          },
+          "graph": {
+            "n": 74482,
+            "scored": 53291,
+            "flags": 1360,
+            "marked": null,
+            "tp": null,
+            "recall": null,
+            "precision": null,
+            "background_per_100k": null,
+            "ap": null,
+            "recall95": null
+          },
+          "sharing": {
+            "n": 74482,
+            "scored": 74482,
+            "flags": 1811,
+            "marked": null,
+            "tp": null,
+            "recall": null,
+            "precision": null,
+            "background_per_100k": null,
+            "ap": null,
+            "recall95": null
+          },
+          "identity": {
+            "n": 74482,
+            "scored": 73983,
+            "flags": 2,
+            "marked": null,
+            "tp": null,
+            "recall": null,
+            "precision": null,
+            "background_per_100k": null,
+            "ap": null,
+            "recall95": null
+          },
+          "device": {
+            "n": 74482,
+            "scored": 74482,
+            "flags": 1811,
+            "marked": null,
+            "tp": null,
+            "recall": null,
+            "precision": null,
+            "background_per_100k": null,
+            "ap": null,
+            "recall95": null
+          },
+          "context": {
+            "n": 74482,
+            "scored": 74482,
+            "flags": 1813,
+            "marked": null,
+            "tp": null,
+            "recall": null,
+            "precision": null,
+            "background_per_100k": null,
+            "ap": null,
+            "recall95": null
+          },
+          "hybrid": {
+            "n": 74482,
+            "scored": 74482,
+            "flags": 1839,
+            "marked": null,
+            "tp": null,
+            "recall": null,
+            "precision": null,
+            "background_per_100k": null,
+            "ap": null,
+            "recall95": null
+          }
+        },
+        "age": 73983,
+        "peer": 74482,
+        "group": 74482
+      },
+      "first": {
+        "models": {
+          "frequency": {
+            "n": 21743,
+            "scored": 21743,
+            "flags": 252,
+            "marked": null,
+            "tp": null,
+            "recall": null,
+            "precision": null,
+            "background_per_100k": null,
+            "ap": null,
+            "recall95": null
+          },
+          "graph": {
+            "n": 21743,
+            "scored": 552,
+            "flags": 77,
+            "marked": null,
+            "tp": null,
+            "recall": null,
+            "precision": null,
+            "background_per_100k": null,
+            "ap": null,
+            "recall95": null
+          },
+          "sharing": {
+            "n": 21743,
+            "scored": 21743,
+            "flags": 162,
+            "marked": null,
+            "tp": null,
+            "recall": null,
+            "precision": null,
+            "background_per_100k": null,
+            "ap": null,
+            "recall95": null
+          },
+          "identity": {
+            "n": 21743,
+            "scored": 21736,
+            "flags": 2,
+            "marked": null,
+            "tp": null,
+            "recall": null,
+            "precision": null,
+            "background_per_100k": null,
+            "ap": null,
+            "recall95": null
+          },
+          "device": {
+            "n": 21743,
+            "scored": 21743,
+            "flags": 162,
+            "marked": null,
+            "tp": null,
+            "recall": null,
+            "precision": null,
+            "background_per_100k": null,
+            "ap": null,
+            "recall95": null
+          },
+          "context": {
+            "n": 21743,
+            "scored": 21743,
+            "flags": 164,
+            "marked": null,
+            "tp": null,
+            "recall": null,
+            "precision": null,
+            "background_per_100k": null,
+            "ap": null,
+            "recall95": null
+          },
+          "hybrid": {
+            "n": 21743,
+            "scored": 21743,
+            "flags": 187,
+            "marked": null,
+            "tp": null,
+            "recall": null,
+            "precision": null,
+            "background_per_100k": null,
+            "ap": null,
+            "recall95": null
+          }
+        },
+        "age": 21736,
+        "peer": 21743,
+        "group": 21743
+      }
+    }
+  }
+}

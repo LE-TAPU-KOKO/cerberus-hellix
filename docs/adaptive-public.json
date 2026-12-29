@@ -1,0 +1,871 @@
+{
+  "holdout": {
+    "unique": 625,
+    "contradictory": 38,
+    "n": 587,
+    "positive": 315,
+    "sparse_audits": 146,
+    "dense_audits": 583,
+    "natural": {
+      "joint": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 587,
+        "reads": 5,
+        "suspended_slots": 1613,
+        "loss": 1174.17
+      },
+      "cold": {
+        "correct": 4,
+        "wrong_support": 0,
+        "false_review": 105,
+        "undecided": 478,
+        "reads": 1041,
+        "suspended_slots": 0,
+        "loss": 1841.38
+      },
+      "sparse": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 587,
+        "reads": 5,
+        "suspended_slots": 1613,
+        "loss": 1174.17
+      },
+      "dense": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 587,
+        "reads": 5,
+        "suspended_slots": 1617,
+        "loss": 1174.17
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 587,
+        "reads": 0,
+        "suspended_slots": 1613,
+        "loss": 1174.0
+      },
+      "urgent": {
+        "correct": 0,
+        "wrong_support": 2,
+        "false_review": 2,
+        "undecided": 583,
+        "reads": 36,
+        "suspended_slots": 1613,
+        "loss": 3012.55
+      },
+      "majority": {
+        "correct": 70,
+        "wrong_support": 95,
+        "false_review": 235,
+        "undecided": 187,
+        "reads": 1592,
+        "suspended_slots": 0,
+        "loss": 6134.4
+      },
+      "unanimous": {
+        "correct": 6,
+        "wrong_support": 95,
+        "false_review": 105,
+        "undecided": 381,
+        "reads": 1468,
+        "suspended_slots": 0,
+        "loss": 5472.48
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 587,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 1174.0
+      }
+    },
+    "switch": {
+      "joint": {
+        "correct": 24,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 563,
+        "reads": 295,
+        "suspended_slots": 1318,
+        "loss": 1138.27
+      },
+      "cold": {
+        "correct": 1,
+        "wrong_support": 0,
+        "false_review": 65,
+        "undecided": 521,
+        "reads": 1014,
+        "suspended_slots": 0,
+        "loss": 1605.16
+      },
+      "sparse": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 587,
+        "reads": 5,
+        "suspended_slots": 1318,
+        "loss": 1174.17
+      },
+      "dense": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 587,
+        "reads": 5,
+        "suspended_slots": 1436,
+        "loss": 1174.17
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 587,
+        "reads": 0,
+        "suspended_slots": 1318,
+        "loss": 1174.0
+      },
+      "urgent": {
+        "correct": 8,
+        "wrong_support": 2,
+        "false_review": 4,
+        "undecided": 573,
+        "reads": 151,
+        "suspended_slots": 1318,
+        "loss": 2982.7
+      },
+      "majority": {
+        "correct": 103,
+        "wrong_support": 70,
+        "false_review": 184,
+        "undecided": 230,
+        "reads": 1621,
+        "suspended_slots": 0,
+        "loss": 4814.72
+      },
+      "unanimous": {
+        "correct": 14,
+        "wrong_support": 70,
+        "false_review": 65,
+        "undecided": 438,
+        "reads": 1468,
+        "suspended_slots": 0,
+        "loss": 4266.48
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 587,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 1174.0
+      }
+    }
+  },
+  "web": {
+    "unique": 5785,
+    "contradictory": 64,
+    "n": 5721,
+    "positive": 2955,
+    "sparse_audits": 1430,
+    "dense_audits": 5717,
+    "natural": {
+      "joint": {
+        "correct": 2189,
+        "wrong_support": 0,
+        "false_review": 121,
+        "undecided": 3411,
+        "reads": 9976,
+        "suspended_slots": 8814,
+        "loss": 8257.38
+      },
+      "cold": {
+        "correct": 2444,
+        "wrong_support": 0,
+        "false_review": 142,
+        "undecided": 3135,
+        "reads": 11127,
+        "suspended_slots": 0,
+        "loss": 7926.2
+      },
+      "sparse": {
+        "correct": 61,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 5660,
+        "reads": 604,
+        "suspended_slots": 8814,
+        "loss": 11347.95
+      },
+      "dense": {
+        "correct": 37,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 5684,
+        "reads": 434,
+        "suspended_slots": 8929,
+        "loss": 11388.49
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 5721,
+        "reads": 0,
+        "suspended_slots": 8814,
+        "loss": 11442.0
+      },
+      "urgent": {
+        "correct": 1066,
+        "wrong_support": 0,
+        "false_review": 73,
+        "undecided": 4582,
+        "reads": 4048,
+        "suspended_slots": 8814,
+        "loss": 23663.24
+      },
+      "majority": {
+        "correct": 3297,
+        "wrong_support": 0,
+        "false_review": 1458,
+        "undecided": 966,
+        "reads": 14554,
+        "suspended_slots": 0,
+        "loss": 14302.64
+      },
+      "unanimous": {
+        "correct": 2801,
+        "wrong_support": 0,
+        "false_review": 142,
+        "undecided": 2778,
+        "reads": 15053,
+        "suspended_slots": 0,
+        "loss": 7438.56
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 5721,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 11442.0
+      }
+    },
+    "switch": {
+      "joint": {
+        "correct": 1090,
+        "wrong_support": 0,
+        "false_review": 66,
+        "undecided": 4565,
+        "reads": 4976,
+        "suspended_slots": 12575,
+        "loss": 9890.05
+      },
+      "cold": {
+        "correct": 1225,
+        "wrong_support": 0,
+        "false_review": 402,
+        "undecided": 4094,
+        "reads": 10376,
+        "suspended_slots": 0,
+        "loss": 11863.19
+      },
+      "sparse": {
+        "correct": 23,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 5698,
+        "reads": 183,
+        "suspended_slots": 12575,
+        "loss": 11404.47
+      },
+      "dense": {
+        "correct": 14,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 5707,
+        "reads": 155,
+        "suspended_slots": 12625,
+        "loss": 11421.05
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 5721,
+        "reads": 0,
+        "suspended_slots": 12575,
+        "loss": 11442.0
+      },
+      "urgent": {
+        "correct": 487,
+        "wrong_support": 0,
+        "false_review": 30,
+        "undecided": 5204,
+        "reads": 1860,
+        "suspended_slots": 12575,
+        "loss": 26335.16
+      },
+      "majority": {
+        "correct": 1901,
+        "wrong_support": 0,
+        "false_review": 1895,
+        "undecided": 1925,
+        "reads": 15336,
+        "suspended_slots": 0,
+        "loss": 19779.2
+      },
+      "unanimous": {
+        "correct": 1405,
+        "wrong_support": 0,
+        "false_review": 402,
+        "undecided": 3914,
+        "reads": 15053,
+        "suspended_slots": 0,
+        "loss": 11790.56
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 5721,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 11442.0
+      }
+    }
+  },
+  "phi": {
+    "unique": 220086,
+    "n": 10000,
+    "positive": 3874,
+    "sparse_audits": 2499,
+    "dense_audits": 9996,
+    "natural": {
+      "joint": {
+        "correct": 6960,
+        "wrong_support": 8,
+        "false_review": 165,
+        "undecided": 2867,
+        "reads": 26923,
+        "suspended_slots": 5828,
+        "loss": 8807.26
+      },
+      "cold": {
+        "correct": 2078,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 7922,
+        "reads": 14309,
+        "suspended_slots": 0,
+        "loss": 16423.98
+      },
+      "sparse": {
+        "correct": 3857,
+        "wrong_support": 4,
+        "false_review": 66,
+        "undecided": 6073,
+        "reads": 17253,
+        "suspended_slots": 5828,
+        "loss": 13724.45
+      },
+      "dense": {
+        "correct": 3649,
+        "wrong_support": 3,
+        "false_review": 87,
+        "undecided": 6261,
+        "reads": 16459,
+        "suspended_slots": 6305,
+        "loss": 14187.4
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 10000,
+        "reads": 0,
+        "suspended_slots": 5828,
+        "loss": 20000.0
+      },
+      "urgent": {
+        "correct": 4384,
+        "wrong_support": 5,
+        "false_review": 79,
+        "undecided": 5532,
+        "reads": 19795,
+        "suspended_slots": 5828,
+        "loss": 29551.73
+      },
+      "majority": {
+        "correct": 7830,
+        "wrong_support": 9,
+        "false_review": 293,
+        "undecided": 1868,
+        "reads": 27849,
+        "suspended_slots": 0,
+        "loss": 7867.92
+      },
+      "unanimous": {
+        "correct": 6138,
+        "wrong_support": 9,
+        "false_review": 0,
+        "undecided": 3853,
+        "reads": 27067,
+        "suspended_slots": 0,
+        "loss": 9431.36
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 10000,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 20000.0
+      }
+    },
+    "switch": {
+      "joint": {
+        "correct": 3688,
+        "wrong_support": 6,
+        "false_review": 135,
+        "undecided": 6171,
+        "reads": 16860,
+        "suspended_slots": 13424,
+        "loss": 14534.53
+      },
+      "cold": {
+        "correct": 1026,
+        "wrong_support": 0,
+        "false_review": 403,
+        "undecided": 8571,
+        "reads": 18446,
+        "suspended_slots": 0,
+        "loss": 21192.28
+      },
+      "sparse": {
+        "correct": 1846,
+        "wrong_support": 2,
+        "false_review": 40,
+        "undecided": 8112,
+        "reads": 8404,
+        "suspended_slots": 13424,
+        "loss": 17055.26
+      },
+      "dense": {
+        "correct": 1853,
+        "wrong_support": 2,
+        "false_review": 46,
+        "undecided": 8099,
+        "reads": 8373,
+        "suspended_slots": 13459,
+        "loss": 17077.32
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 10000,
+        "reads": 0,
+        "suspended_slots": 13424,
+        "loss": 20000.0
+      },
+      "urgent": {
+        "correct": 2140,
+        "wrong_support": 3,
+        "false_review": 51,
+        "undecided": 7806,
+        "reads": 9708,
+        "suspended_slots": 13424,
+        "loss": 40074.62
+      },
+      "majority": {
+        "correct": 4758,
+        "wrong_support": 37,
+        "false_review": 2688,
+        "undecided": 2517,
+        "reads": 26534,
+        "suspended_slots": 0,
+        "loss": 29340.72
+      },
+      "unanimous": {
+        "correct": 3094,
+        "wrong_support": 37,
+        "false_review": 403,
+        "undecided": 6466,
+        "reads": 27067,
+        "suspended_slots": 0,
+        "loss": 19001.36
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 10000,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 20000.0
+      }
+    }
+  },
+  "spam": {
+    "reference": 101,
+    "workers": 45,
+    "n": 100,
+    "positive": 31,
+    "sparse_audits": 24,
+    "dense_audits": 96,
+    "natural": {
+      "joint": {
+        "correct": 2,
+        "wrong_support": 0,
+        "false_review": 6,
+        "undecided": 92,
+        "reads": 113,
+        "suspended_slots": 4,
+        "loss": 235.95
+      },
+      "cold": {
+        "correct": 3,
+        "wrong_support": 0,
+        "false_review": 6,
+        "undecided": 91,
+        "reads": 118,
+        "suspended_slots": 0,
+        "loss": 234.17
+      },
+      "sparse": {
+        "correct": 2,
+        "wrong_support": 0,
+        "false_review": 6,
+        "undecided": 92,
+        "reads": 113,
+        "suspended_slots": 4,
+        "loss": 235.95
+      },
+      "dense": {
+        "correct": 2,
+        "wrong_support": 0,
+        "false_review": 1,
+        "undecided": 97,
+        "reads": 37,
+        "suspended_slots": 122,
+        "loss": 203.32
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 100,
+        "reads": 0,
+        "suspended_slots": 4,
+        "loss": 200.0
+      },
+      "urgent": {
+        "correct": 14,
+        "wrong_support": 7,
+        "false_review": 6,
+        "undecided": 73,
+        "reads": 153,
+        "suspended_slots": 4,
+        "loss": 699.5
+      },
+      "majority": {
+        "correct": 66,
+        "wrong_support": 28,
+        "false_review": 6,
+        "undecided": 0,
+        "reads": 291,
+        "suspended_slots": 0,
+        "loss": 1183.28
+      },
+      "unanimous": {
+        "correct": 66,
+        "wrong_support": 28,
+        "false_review": 6,
+        "undecided": 0,
+        "reads": 300,
+        "suspended_slots": 0,
+        "loss": 1184.0
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 100,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 200.0
+      }
+    },
+    "switch": {
+      "joint": {
+        "correct": 2,
+        "wrong_support": 0,
+        "false_review": 2,
+        "undecided": 96,
+        "reads": 149,
+        "suspended_slots": 17,
+        "loss": 214.83
+      },
+      "cold": {
+        "correct": 2,
+        "wrong_support": 0,
+        "false_review": 2,
+        "undecided": 96,
+        "reads": 198,
+        "suspended_slots": 0,
+        "loss": 217.37
+      },
+      "sparse": {
+        "correct": 2,
+        "wrong_support": 0,
+        "false_review": 2,
+        "undecided": 96,
+        "reads": 149,
+        "suspended_slots": 17,
+        "loss": 214.83
+      },
+      "dense": {
+        "correct": 2,
+        "wrong_support": 0,
+        "false_review": 1,
+        "undecided": 97,
+        "reads": 38,
+        "suspended_slots": 133,
+        "loss": 203.56
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 100,
+        "reads": 0,
+        "suspended_slots": 17,
+        "loss": 200.0
+      },
+      "urgent": {
+        "correct": 10,
+        "wrong_support": 7,
+        "false_review": 4,
+        "undecided": 79,
+        "reads": 212,
+        "suspended_slots": 17,
+        "loss": 717.61
+      },
+      "majority": {
+        "correct": 40,
+        "wrong_support": 18,
+        "false_review": 37,
+        "undecided": 5,
+        "reads": 251,
+        "suspended_slots": 0,
+        "loss": 1038.08
+      },
+      "unanimous": {
+        "correct": 30,
+        "wrong_support": 18,
+        "false_review": 2,
+        "undecided": 50,
+        "reads": 300,
+        "suspended_slots": 0,
+        "loss": 852.0
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 100,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 200.0
+      }
+    }
+  },
+  "birds": {
+    "reference": 108,
+    "workers": 3,
+    "n": 108,
+    "positive": 48,
+    "sparse_audits": 26,
+    "dense_audits": 104,
+    "natural": {
+      "joint": {
+        "correct": 1,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 107,
+        "reads": 50,
+        "suspended_slots": 100,
+        "loss": 215.81
+      },
+      "cold": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 108,
+        "reads": 134,
+        "suspended_slots": 0,
+        "loss": 220.57
+      },
+      "sparse": {
+        "correct": 1,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 107,
+        "reads": 50,
+        "suspended_slots": 100,
+        "loss": 215.81
+      },
+      "dense": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 108,
+        "reads": 8,
+        "suspended_slots": 240,
+        "loss": 216.26
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 108,
+        "reads": 0,
+        "suspended_slots": 100,
+        "loss": 216.0
+      },
+      "urgent": {
+        "correct": 3,
+        "wrong_support": 2,
+        "false_review": 0,
+        "undecided": 103,
+        "reads": 103,
+        "suspended_slots": 100,
+        "loss": 599.04
+      },
+      "majority": {
+        "correct": 42,
+        "wrong_support": 17,
+        "false_review": 1,
+        "undecided": 48,
+        "reads": 323,
+        "suspended_slots": 0,
+        "loss": 801.2
+      },
+      "unanimous": {
+        "correct": 34,
+        "wrong_support": 17,
+        "false_review": 0,
+        "undecided": 57,
+        "reads": 290,
+        "suspended_slots": 0,
+        "loss": 808.56
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 108,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 216.0
+      }
+    },
+    "switch": {
+      "joint": {
+        "correct": 1,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 107,
+        "reads": 50,
+        "suspended_slots": 116,
+        "loss": 215.81
+      },
+      "cold": {
+        "correct": 9,
+        "wrong_support": 0,
+        "false_review": 1,
+        "undecided": 98,
+        "reads": 197,
+        "suspended_slots": 0,
+        "loss": 212.77
+      },
+      "sparse": {
+        "correct": 1,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 107,
+        "reads": 50,
+        "suspended_slots": 116,
+        "loss": 215.81
+      },
+      "dense": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 108,
+        "reads": 8,
+        "suspended_slots": 220,
+        "loss": 216.26
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 108,
+        "reads": 0,
+        "suspended_slots": 116,
+        "loss": 216.0
+      },
+      "urgent": {
+        "correct": 5,
+        "wrong_support": 2,
+        "false_review": 0,
+        "undecided": 101,
+        "reads": 90,
+        "suspended_slots": 116,
+        "loss": 588.96
+      },
+      "majority": {
+        "correct": 46,
+        "wrong_support": 7,
+        "false_review": 17,
+        "undecided": 38,
+        "reads": 288,
+        "suspended_slots": 0,
+        "loss": 506.4
+      },
+      "unanimous": {
+        "correct": 28,
+        "wrong_support": 7,
+        "false_review": 1,
+        "undecided": 72,
+        "reads": 290,
+        "suspended_slots": 0,
+        "loss": 446.56
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 108,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 216.0
+      }
+    }
+  }
+}

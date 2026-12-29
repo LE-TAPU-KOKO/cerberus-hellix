@@ -1,0 +1,358 @@
+.protect {
+  --ink: #141b2c;
+  --primary: #174ee6;
+  --muted: #546176;
+  --border: #dfe5ef;
+  background: #f7f9fd;
+  letter-spacing: -0.012em;
+}
+.protect .pHeader {
+  background: #fff;
+  border-color: #e2e7ef;
+}
+.protect .pLogo {
+  color: #59657a;
+  letter-spacing: -0.055em;
+}
+.protect .pLogo img {
+  margin-right: 3px;
+}
+.protect .pNav a {
+  font-weight: 640;
+  letter-spacing: -0.015em;
+}
+.protect .pNav a[aria-current] {
+  color: var(--ink);
+  border-bottom-color: var(--primary);
+}
+.protect :is(.pGo, .pGhost, .pStudio, .pSolid, .pOutline, .rxAction) {
+  border-radius: 999px;
+}
+.protect .pStudio {
+  background: #172034;
+  color: white;
+  border-color: transparent;
+}
+.protect .pStudio:hover {
+  background: var(--primary);
+  color: white;
+}
+.protect .pIntro h1 {
+  font-size: 21px;
+  font-weight: 710;
+}
+.protect .pIntro a {
+  color: #445878;
+}
+.protect :is(.pHero, .rxBanner) {
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  color: #10182e;
+  border: 1px solid #dce5f6;
+  border-radius: 28px;
+  box-shadow: 0 10px 40px -35px #56678a;
+  background:
+    radial-gradient(ellipse at 83% 110%, #b6caff, transparent 50%),
+    radial-gradient(ellipse at 67% 8%, #def7ff, transparent 53%),
+    linear-gradient(116deg, #fff 5%, #f2f6ff 44%, #d9e3ff 86%, #fedced);
+}
+.protect .rxBanner {
+  padding: 36px 4.6%;
+  min-height: 308px;
+  background:
+    radial-gradient(ellipse at 89% 100%, #fed9b9, transparent 45%),
+    radial-gradient(ellipse at 63% 93%, #d3d0ff, transparent 53%),
+    linear-gradient(110deg, #fff 5%, #f6f6ff 39%, #d5eaff 79%, #dfdbff);
+}
+.protect .pOn {
+  background: linear-gradient(105deg, #fff, #e7fbff 54%, #b2f5ea);
+}
+.protect :is(.pHero, .rxBanner):before {
+  display: none;
+}
+.protect .artifact {
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  top: 0;
+  width: 54%;
+  height: 100%;
+  background: radial-gradient(
+    ellipse 32% 5% at 49% 92%,
+    #2936882b,
+    transparent
+  );
+}
+.artifact :is(img, canvas) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: opacity 0.3s;
+}
+.protect :is(.rxKicker, .pIndicator) {
+  font: 500 11px var(--mono);
+  color: #305187;
+  letter-spacing: 0.11em;
+  gap: 10px;
+}
+.rxKicker i,
+.protect .pIndicator i {
+  display: block;
+  background: #2059fe;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #3058dd13;
+}
+.protect .pOn .pIndicator i {
+  background: #098060;
+  box-shadow: 0 0 0 5px #11947419;
+}
+.protect :is(.pCopy, .rxBanner) h1 {
+  color: #101726;
+  font-size: clamp(36px, 4.7vw, 65px);
+  letter-spacing: -0.054em;
+  font-weight: 650;
+  line-height: 1.13;
+  margin: 13px 0;
+}
+.protect :is(.pCopy, .rxBanner) p {
+  font-size: 16px;
+  line-height: 1.57;
+  color: #415370;
+  max-width: 410px;
+}
+.protect .rxBanner a.pSolid,
+.protect .pHero .pGo {
+  color: #fff;
+  background: #174ee6;
+  border: 0;
+  box-shadow: 0 4px 14px -7px #133fd9;
+  padding-inline: 23px;
+}
+.protect .pGo svg {
+  color: white;
+}
+.protect .pOn .pGo {
+  background: #162437;
+}
+.protect .pHero .pGhost {
+  background: #ffffffae;
+  border: 1px solid #d6dff3;
+  color: #192a50;
+}
+.protect .pHero .pGhost:hover {
+  background: white;
+  color: var(--primary);
+}
+.protect .rxBanner a.pSolid:hover,
+.protect .pHero .pGo:hover {
+  background: #133bb9;
+  color: white;
+}
+.protect .pBand {
+  color: #415370;
+}
+.protect .pBand span {
+  border-color: #c8d3e8;
+}
+.protect .pCard,
+.protect .rxRooms > a,
+.protect .rxDevice {
+  border-color: #e0e6f0;
+  border-radius: 22px;
+  box-shadow: 0 4px 18px -12px #192c541a;
+}
+.protect .rxIllustration {
+  background:
+    radial-gradient(
+      ellipse at 50% 68%,
+      color-mix(in srgb, var(--room) 17%, white),
+      transparent 71%
+    ),
+    color-mix(in srgb, var(--room) 5%, white);
+}
+.protect .rxIllustration:before {
+  display: none;
+}
+.protect .rxIllustration span {
+  font-size: 11px;
+  left: 18px;
+  top: 15px;
+  opacity: 0.85;
+}
+.protect .rxArt {
+  height: 158px;
+  object-fit: contain;
+  transition: transform 0.5s cubic-bezier(0.2, 0.75, 0.3, 1);
+}
+.protect .rxRooms a:hover {
+  box-shadow: 0 14px 40px -18px #17264935;
+  transform: translateY(-3px);
+}
+.protect .rxRooms a:hover img {
+  transform: translateY(-4px) scale(1.06);
+}
+.protect .rxBar {
+  padding: 12px 22px 12px 11px;
+  background: var(--tint);
+  color: var(--room);
+  border-bottom: 1px solid var(--border);
+  letter-spacing: -0.035em;
+}
+.protect .rxBar img {
+  object-fit: cover;
+}
+.protect .rxBar small {
+  color: var(--room);
+  font: 500 10px var(--mono);
+  letter-spacing: 0.08em;
+}
+.protect .rxBalance {
+  background:
+    radial-gradient(
+      circle at 104% 45%,
+      transparent 36%,
+      #ffffff32 36.1%,
+      transparent 36.5%,
+      transparent 41%,
+      #ffffff55 41.1%,
+      transparent 41.4%
+    ),
+    linear-gradient(137deg, #121d51, #304bd9 65%, #7584ff);
+}
+.protect .rxSteps li i {
+  font-style: normal;
+}
+.protect .rxTitle h1 {
+  font-weight: 680;
+}
+.protect .rxResult h2 {
+  font-weight: 700;
+  font-size: 27px;
+}
+.protect .rxGuide {
+  background: #edf2ff;
+  color: #22468f;
+}
+.protect .rxLog .rxRecord {
+  padding-bottom: 11px;
+}
+.protect .rxLog .rxRecord summary p {
+  margin: 1px 0;
+}
+.protect .rxLog .rxRecord summary small {
+  font: 400 11px var(--mono);
+}
+.protect .rxLog .rxMeta {
+  font-weight: 600;
+}
+.protect .rxResult .pActions {
+  align-items: flex-start;
+  gap: 16px;
+}
+.protect .rxResult .pActions > a {
+  min-height: 38px;
+}
+.protect .rxPlay {
+  --primary: var(--room);
+}
+.protect .rxPlay .pSolid:hover {
+  background: color-mix(in srgb, var(--room), black 15%);
+}
+@media (min-width: 701px) and (max-width: 970px) {
+  .protect .rxBanner > div:first-child {
+    width: 52%;
+  }
+  .protect .pCopy h1 {
+    font-size: 36px;
+  }
+  .protect .pHero button {
+    padding: 0 13px;
+  }
+  .protect .pCopy p,
+  .protect .rxBanner p {
+    font-size: 14px;
+  }
+  .protect .pHeader .pWrap {
+    gap: 6px;
+  }
+}
+@media (max-width: 700px) {
+  .protect .pLogo img {
+    width: 29px;
+  }
+  .protect .artifact {
+    width: 100%;
+    height: 185px;
+    left: 0;
+    right: auto;
+    top: 1px;
+  }
+  .protect .rxBanner {
+    padding: 201px 18px 23px;
+    text-align: center;
+    justify-content: center;
+  }
+  .protect .rxBanner :is(a, .rxKicker) {
+    margin: auto;
+    justify-content: center;
+  }
+  .protect :is(.pCopy, .rxBanner) p {
+    font-size: 14px;
+  }
+  .protect .pCopy h1 {
+    font-size: clamp(27px, 7.1vw, 36px);
+  }
+  .protect .pHero .pGo,
+  .protect .pHero .pGhost {
+    padding: 0 12px;
+  }
+  .protect .pIntro h1 {
+    font-size: 17px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .protect * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.protect button.motionSwitch {
+  position: absolute;
+  z-index: 2;
+  right: 17px;
+  top: 15px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 11px;
+  height: 32px;
+  font: 650 12px var(--sans, sans-serif);
+  border: 1px solid #b8c7e499;
+  background: #ffffffda;
+  color: #243b73;
+  border-radius: 99px;
+  cursor: pointer;
+}
+.protect button.motionSwitch:hover {
+  background: white;
+  border-color: #7699e6;
+}
+.protect button.motionSwitch:focus-visible {
+  outline: 3px solid #1640cd;
+  outline-offset: 2px;
+}
+@media (max-width: 700px) {
+  .protect button.motionSwitch {
+    right: 10px;
+    top: 10px;
+    padding: 0 8px;
+    height: 30px;
+  }
+}

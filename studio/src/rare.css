@@ -1,0 +1,62 @@
+.rareLab .rareBars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(155px, 100%), 1fr));
+  gap: 16px;
+  margin: 20px 0 8px;
+}
+.rareBars strong {
+  font-size: 13px;
+}
+.rareBars > div > div > div {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font: 12px var(--mono);
+  margin-top: 6px;
+}
+.rareBars meter {
+  width: 65%;
+  height: 12px;
+  border: none;
+  background: none;
+}
+.rareBars meter::-webkit-meter-bar {
+  background: var(--edge);
+  border: none;
+}
+.rareBars meter::-webkit-meter-optimum-value {
+  background: var(--dim);
+}
+.rareBars div + div meter::-webkit-meter-optimum-value {
+  background: var(--accent);
+}
+.rareBars meter::-moz-meter-bar {
+  background: var(--dim);
+}
+.rareBars div + div meter::-moz-meter-bar {
+  background: var(--accent);
+}
+.rareLab .positive,
+.rareLab .table tbody tr:last-child td {
+  color: var(--accent);
+}
+.rareRound {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font: 12px var(--mono);
+  margin: 12px 0;
+  color: var(--soft);
+}
+.rareDemo details {
+  margin: 16px 0;
+}
+.rareDemo summary {
+  cursor: pointer;
+}
+.rareDemo {
+  margin-bottom: 24px;
+}
+.rareLab .rareDemo .table tbody tr:last-child td {
+  color: inherit;
+}

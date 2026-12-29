@@ -1,0 +1,27 @@
+{
+  "otc.csv.gz": {
+    "url": "https://snap.stanford.edu/data/soc-sign-bitcoinotc.csv.gz",
+    "bytes": 397258,
+    "sha256": "6424ac981dad3a019f697fc1b9fcd85c19d8d9f039797758e9ffb6fea100c373"
+  },
+  "alpha.csv.gz": {
+    "url": "https://snap.stanford.edu/data/soc-sign-bitcoinalpha.csv.gz",
+    "bytes": 149480,
+    "sha256": "3a178611b9c2f39c9a0dc75936f28557317f1733319b49da4838232b3757cd76"
+  },
+  "wiki.txt.gz": {
+    "url": "https://snap.stanford.edu/data/wiki-RfA.txt.gz",
+    "bytes": 14936383,
+    "sha256": "88d53196fb2564a2e20286dbba818832f718cc352bb181a2101d23d2556f0862"
+  },
+  "yelp.zip": {
+    "url": "https://raw.githubusercontent.com/YingtongDou/CARE-GNN/master/data/YelpChi.zip",
+    "bytes": 17980652,
+    "sha256": "3a31296b951e6c8158dddb783ff2c62709fa987d106bbe21e59f8e119053cec3"
+  },
+  "amazon.zip": {
+    "url": "https://raw.githubusercontent.com/YingtongDou/CARE-GNN/master/data/Amazon.zip",
+    "bytes": 26122297,
+    "sha256": "c1b7a1f8cd8621467d5121b690fef61a7d398e4f582232bb3e8a154424f7a5b9"
+  }
+}

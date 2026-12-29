@@ -1,0 +1,90 @@
+{
+  "lanl": {
+    "transition": {
+      "marked": 261,
+      "rows": 4383570,
+      "flagged": 54767,
+      "tp": 33,
+      "background_flags": 54734,
+      "prevalence": 5.9540511500899954e-05,
+      "recall": 0.12643678160919541,
+      "precision": 0.0006025526320594519,
+      "per_100k": 1248.6913425450955,
+      "ap": 0.0002904160365270755,
+      "waiting": 125441,
+      "marked_while_waiting": 0
+    },
+    "sharing": {
+      "marked": 261,
+      "rows": 4383570,
+      "flagged": 38224,
+      "tp": 0,
+      "background_flags": 38224,
+      "prevalence": 5.9540511500899954e-05,
+      "recall": 0.0,
+      "precision": 0.0,
+      "per_100k": 872.0352592071424,
+      "ap": 0.00010739553846999118,
+      "waiting": 125441,
+      "marked_while_waiting": 0
+    },
+    "edge": {
+      "marked": 261,
+      "rows": 4383570,
+      "flagged": 61042,
+      "tp": 31,
+      "background_flags": 61011,
+      "prevalence": 5.9540511500899954e-05,
+      "recall": 0.11877394636015326,
+      "precision": 0.0005078470561252908,
+      "per_100k": 1391.8936584210696,
+      "ap": 0.004391572615199318,
+      "waiting": 125441,
+      "marked_while_waiting": 0
+    }
+  },
+  "rba": {
+    "transition": {
+      "marked": 22,
+      "rows": 2109343,
+      "flagged": 21393,
+      "tp": 1,
+      "background_flags": 21392,
+      "prevalence": 1.042978785337425e-05,
+      "recall": 0.045454545454545456,
+      "precision": 4.674426214182209e-05,
+      "per_100k": 1014.1652218889396,
+      "ap": 2.33368995945955e-05,
+      "waiting": 1166,
+      "marked_while_waiting": 0
+    },
+    "sharing": {
+      "marked": 22,
+      "rows": 2109343,
+      "flagged": 69717,
+      "tp": 0,
+      "background_flags": 69717,
+      "prevalence": 1.042978785337425e-05,
+      "recall": 0.0,
+      "precision": 0.0,
+      "per_100k": 3305.186835005198,
+      "ap": 9.927645605499166e-06,
+      "waiting": 1166,
+      "marked_while_waiting": 0
+    },
+    "edge": {
+      "marked": 22,
+      "rows": 2109343,
+      "flagged": 29466,
+      "tp": 0,
+      "background_flags": 29466,
+      "prevalence": 1.042978785337425e-05,
+      "recall": 0.0,
+      "precision": 0.0,
+      "per_100k": 1396.9424283928336,
+      "ap": 1.565335356064407e-05,
+      "waiting": 1166,
+      "marked_while_waiting": 0
+    }
+  }
+}

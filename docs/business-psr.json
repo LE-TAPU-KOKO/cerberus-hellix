@@ -1,0 +1,105 @@
+{
+  "url": "https://www.psr.org.uk/information-for-consumers/app-fraud-performance-data/app-fraud-performance-data-2023-tables/",
+  "groups": {
+    "Non-directed": {
+      "pairs": [
+        [
+          4459,
+          2705
+        ],
+        [
+          null,
+          2571
+        ],
+        [
+          3361,
+          2340
+        ],
+        [
+          null,
+          2277
+        ],
+        [
+          2859,
+          1716
+        ],
+        [
+          945,
+          1619
+        ],
+        [
+          null,
+          907
+        ],
+        [
+          787,
+          537
+        ],
+        [
+          430,
+          265
+        ]
+      ],
+      "reported": 9,
+      "paired": 6,
+      "new": 3,
+      "prior_median": 1902.0,
+      "carry_error": 834.5,
+      "median_error": 785.3333333333334
+    },
+    "Directed": {
+      "pairs": [
+        [
+          180,
+          122
+        ],
+        [
+          119,
+          114
+        ],
+        [
+          null,
+          78
+        ],
+        [
+          93,
+          74
+        ],
+        [
+          67,
+          67
+        ],
+        [
+          65,
+          66
+        ],
+        [
+          45,
+          50
+        ],
+        [
+          44,
+          41
+        ],
+        [
+          38,
+          41
+        ],
+        [
+          66,
+          35
+        ],
+        [
+          30,
+          33
+        ]
+      ],
+      "reported": 11,
+      "paired": 10,
+      "new": 1,
+      "prior_median": 65.5,
+      "carry_error": 12.8,
+      "median_error": 24.3
+    }
+  }
+}

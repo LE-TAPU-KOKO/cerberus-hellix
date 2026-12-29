@@ -1,0 +1,17 @@
+{
+  "risk": {
+    "url": "https://raw.githubusercontent.com/Drakeion2532/identity-risk-engine/386c6ee4bff694f0b25177fc184949a422c5bf00/data/identity_events.csv.gz",
+    "bytes": 2134114,
+    "sha256": "85a365d03ee69071af5c971fbf5c56e006babfd3d7f4ea340c15f295ce00f49c"
+  },
+  "ato": {
+    "url": "https://raw.githubusercontent.com/Addin2nd/ato-risk-scoring/19ff27a064856f263129ef39b0bb655d6dd9d5b5/data/login_events.csv.gz",
+    "bytes": 8247066,
+    "sha256": "ab9efd76d175d35420c3738d0798cf860ceb10dc21fff3ad578bd830db9cb7b2"
+  },
+  "intrux": {
+    "url": "https://raw.githubusercontent.com/IshikaBanga26/IntruX/d35fcc3931935af91bf268c02ac6af0e2cba088a/data/login_events.csv",
+    "bytes": 177883,
+    "sha256": "ea4668b1eeb050375f904c3a50ab62a5f87b075f54120f6eba296fef92bce6d4"
+  }
+}

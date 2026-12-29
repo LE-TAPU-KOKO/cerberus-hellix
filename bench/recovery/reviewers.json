@@ -1,0 +1,16 @@
+{
+  "service": "harbor.demo",
+  "head": "15119c9f6f1f749b33eb210524f3e986854a072ca86d16b3f1cec51226c875b5",
+  "reviewers": [
+    {
+      "domain": "oversight-0",
+      "roots": [],
+      "public_key": "vNdPuOObBWvJdZ5wNJr5VVnzBU7WEWnP9K9brx9HYqM="
+    },
+    {
+      "domain": "oversight-1",
+      "roots": [],
+      "public_key": "La+uSNLxbhQIE+Eo8279BAGQXj3zB9kL/J5JbGNsjqY="
+    }
+  ]
+}

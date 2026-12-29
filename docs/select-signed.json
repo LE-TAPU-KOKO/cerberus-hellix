@@ -1,0 +1,454 @@
+{
+  "expected": {
+    "none": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 45,
+      "marked": 139,
+      "tp": 45,
+      "recall": 0.3237410071942446,
+      "precision": 1.0,
+      "background_per_100k": 0.0,
+      "ap": 0.7529617446861973,
+      "recall95": [
+        0.25160171731750375,
+        0.4053609602218125
+      ],
+      "asked": 0,
+      "answered": 0,
+      "replies": {},
+      "undecided": 653,
+      "undecided_marks": 92,
+      "error_when_decided": 0.0014847809948032665,
+      "brier": 0.025861276075727396
+    },
+    "random": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 57,
+      "marked": 139,
+      "tp": 57,
+      "recall": 0.41007194244604317,
+      "precision": 1.0,
+      "background_per_100k": 0.0,
+      "ap": 0.8045692620681174,
+      "recall95": [
+        0.33179421791116376,
+        0.4931867400170588
+      ],
+      "asked": 370,
+      "answered": 360,
+      "replies": {
+        "consistent": 343,
+        "unavailable": 10,
+        "conflict": 17
+      },
+      "undecided": 558,
+      "undecided_marks": 80,
+      "error_when_decided": 0.0013869625520110957,
+      "brier": 0.022953127795543277
+    },
+    "entropy": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 99,
+      "marked": 139,
+      "tp": 99,
+      "recall": 0.7122302158273381,
+      "precision": 1.0,
+      "background_per_100k": 0.0,
+      "ap": 0.928800438737502,
+      "recall95": [
+        0.632059366818631,
+        0.7809855724707637
+      ],
+      "asked": 370,
+      "answered": 345,
+      "replies": {
+        "conflict": 54,
+        "unavailable": 25,
+        "consistent": 291
+      },
+      "undecided": 370,
+      "undecided_marks": 38,
+      "error_when_decided": 0.001226993865030675,
+      "brier": 0.01199338019045031
+    },
+    "risk": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 98,
+      "marked": 139,
+      "tp": 98,
+      "recall": 0.7050359712230215,
+      "precision": 1.0,
+      "background_per_100k": 0.0,
+      "ap": 0.9241923799387255,
+      "recall95": [
+        0.6245329334938796,
+        0.7745104824297728
+      ],
+      "asked": 370,
+      "answered": 327,
+      "replies": {
+        "conflict": 80,
+        "unavailable": 43,
+        "consistent": 247
+      },
+      "undecided": 416,
+      "undecided_marks": 39,
+      "error_when_decided": 0.0012626262626262627,
+      "brier": 0.012142445754223938
+    },
+    "value": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 103,
+      "marked": 139,
+      "tp": 103,
+      "recall": 0.7410071942446043,
+      "precision": 1.0,
+      "background_per_100k": 0.0,
+      "ap": 0.947092936942852,
+      "recall95": [
+        0.6623908321309899,
+        0.8066602006213734
+      ],
+      "asked": 370,
+      "answered": 342,
+      "replies": {
+        "conflict": 58,
+        "unavailable": 28,
+        "consistent": 284
+      },
+      "undecided": 373,
+      "undecided_marks": 34,
+      "error_when_decided": 0.001229256299938537,
+      "brier": 0.010126736222404602
+    },
+    "full": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 105,
+      "marked": 139,
+      "tp": 105,
+      "recall": 0.7553956834532374,
+      "precision": 1.0,
+      "background_per_100k": 0.0,
+      "ap": 0.9567499378900512,
+      "recall95": [
+        0.6776998710026987,
+        0.8193542084811491
+      ],
+      "asked": 503,
+      "answered": 474,
+      "replies": {
+        "conflict": 60,
+        "unavailable": 29,
+        "consistent": 414
+      },
+      "undecided": 241,
+      "undecided_marks": 30,
+      "error_when_decided": 0.0022740193291642978,
+      "brier": 0.00902759857294308
+    }
+  },
+  "degraded": {
+    "none": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 45,
+      "marked": 139,
+      "tp": 45,
+      "recall": 0.3237410071942446,
+      "precision": 1.0,
+      "background_per_100k": 0.0,
+      "ap": 0.7529617446861973,
+      "recall95": [
+        0.25160171731750375,
+        0.4053609602218125
+      ],
+      "asked": 0,
+      "answered": 0,
+      "replies": {},
+      "undecided": 653,
+      "undecided_marks": 92,
+      "error_when_decided": 0.0014847809948032665,
+      "brier": 0.025861276075727396
+    },
+    "random": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 56,
+      "marked": 139,
+      "tp": 48,
+      "recall": 0.34532374100719426,
+      "precision": 0.8571428571428571,
+      "background_per_100k": 429.87641053197206,
+      "ap": 0.7057848424511792,
+      "recall95": [
+        0.2713977670056232,
+        0.42756948063091965
+      ],
+      "asked": 370,
+      "answered": 257,
+      "replies": {
+        "consistent": 215,
+        "conflict": 42,
+        "unavailable": 113
+      },
+      "undecided": 617,
+      "undecided_marks": 89,
+      "error_when_decided": 0.0072306579898770785,
+      "brier": 0.03454710033954294
+    },
+    "entropy": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 103,
+      "marked": 139,
+      "tp": 75,
+      "recall": 0.539568345323741,
+      "precision": 0.7281553398058253,
+      "background_per_100k": 1504.5674368619023,
+      "ap": 0.7231648789296125,
+      "recall95": [
+        0.4567572807295883,
+        0.6202510977819937
+      ],
+      "asked": 370,
+      "answered": 260,
+      "replies": {
+        "consistent": 202,
+        "conflict": 58,
+        "unavailable": 110
+      },
+      "undecided": 453,
+      "undecided_marks": 61,
+      "error_when_decided": 0.0200387847446671,
+      "brier": 0.0354626398067975
+    },
+    "risk": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 91,
+      "marked": 139,
+      "tp": 65,
+      "recall": 0.4676258992805755,
+      "precision": 0.7142857142857143,
+      "background_per_100k": 1397.0983342289092,
+      "ap": 0.7360229494109093,
+      "recall95": [
+        0.38666685696980374,
+        0.5503262878843564
+      ],
+      "asked": 370,
+      "answered": 255,
+      "replies": {
+        "consistent": 179,
+        "conflict": 76,
+        "unavailable": 115
+      },
+      "undecided": 498,
+      "undecided_marks": 71,
+      "error_when_decided": 0.019307589880159785,
+      "brier": 0.03532635977152447
+    },
+    "value": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 107,
+      "marked": 139,
+      "tp": 78,
+      "recall": 0.5611510791366906,
+      "precision": 0.7289719626168224,
+      "background_per_100k": 1558.3019881783987,
+      "ap": 0.7333905848295985,
+      "recall95": [
+        0.47810827478478324,
+        0.6409046738240255
+      ],
+      "asked": 370,
+      "answered": 256,
+      "replies": {
+        "consistent": 194,
+        "conflict": 62,
+        "unavailable": 114
+      },
+      "undecided": 457,
+      "undecided_marks": 58,
+      "error_when_decided": 0.020738820479585224,
+      "brier": 0.034336729551048314
+    },
+    "full": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 119,
+      "marked": 139,
+      "tp": 80,
+      "recall": 0.5755395683453237,
+      "precision": 0.6722689075630253,
+      "background_per_100k": 2095.6475013433637,
+      "ap": 0.7318388919820102,
+      "recall95": [
+        0.49242658902567527,
+        0.6545894063146177
+      ],
+      "asked": 503,
+      "answered": 351,
+      "replies": {
+        "consistent": 277,
+        "conflict": 74,
+        "unavailable": 152
+      },
+      "undecided": 362,
+      "undecided_marks": 54,
+      "error_when_decided": 0.026862026862026864,
+      "brier": 0.03830143555304543
+    }
+  },
+  "missing": {
+    "none": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 45,
+      "marked": 139,
+      "tp": 45,
+      "recall": 0.3237410071942446,
+      "precision": 1.0,
+      "background_per_100k": 0.0,
+      "ap": 0.7529617446861973,
+      "recall95": [
+        0.25160171731750375,
+        0.4053609602218125
+      ],
+      "asked": 0,
+      "answered": 0,
+      "replies": {},
+      "undecided": 653,
+      "undecided_marks": 92,
+      "error_when_decided": 0.0014847809948032665,
+      "brier": 0.025861276075727396
+    },
+    "random": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 45,
+      "marked": 139,
+      "tp": 45,
+      "recall": 0.3237410071942446,
+      "precision": 1.0,
+      "background_per_100k": 0.0,
+      "ap": 0.7529617446861973,
+      "recall95": [
+        0.25160171731750375,
+        0.4053609602218125
+      ],
+      "asked": 370,
+      "answered": 0,
+      "replies": {
+        "missing": 370
+      },
+      "undecided": 653,
+      "undecided_marks": 92,
+      "error_when_decided": 0.0014847809948032665,
+      "brier": 0.025861276075727396
+    },
+    "entropy": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 45,
+      "marked": 139,
+      "tp": 45,
+      "recall": 0.3237410071942446,
+      "precision": 1.0,
+      "background_per_100k": 0.0,
+      "ap": 0.7529617446861973,
+      "recall95": [
+        0.25160171731750375,
+        0.4053609602218125
+      ],
+      "asked": 370,
+      "answered": 0,
+      "replies": {
+        "missing": 370
+      },
+      "undecided": 653,
+      "undecided_marks": 92,
+      "error_when_decided": 0.0014847809948032665,
+      "brier": 0.025861276075727396
+    },
+    "risk": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 45,
+      "marked": 139,
+      "tp": 45,
+      "recall": 0.3237410071942446,
+      "precision": 1.0,
+      "background_per_100k": 0.0,
+      "ap": 0.7529617446861973,
+      "recall95": [
+        0.25160171731750375,
+        0.4053609602218125
+      ],
+      "asked": 370,
+      "answered": 0,
+      "replies": {
+        "missing": 370
+      },
+      "undecided": 653,
+      "undecided_marks": 92,
+      "error_when_decided": 0.0014847809948032665,
+      "brier": 0.025861276075727396
+    },
+    "value": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 45,
+      "marked": 139,
+      "tp": 45,
+      "recall": 0.3237410071942446,
+      "precision": 1.0,
+      "background_per_100k": 0.0,
+      "ap": 0.7529617446861973,
+      "recall95": [
+        0.25160171731750375,
+        0.4053609602218125
+      ],
+      "asked": 370,
+      "answered": 0,
+      "replies": {
+        "missing": 370
+      },
+      "undecided": 653,
+      "undecided_marks": 92,
+      "error_when_decided": 0.0014847809948032665,
+      "brier": 0.025861276075727396
+    },
+    "full": {
+      "n": 2000,
+      "scored": 1850,
+      "flags": 45,
+      "marked": 139,
+      "tp": 45,
+      "recall": 0.3237410071942446,
+      "precision": 1.0,
+      "background_per_100k": 0.0,
+      "ap": 0.7529617446861973,
+      "recall95": [
+        0.25160171731750375,
+        0.4053609602218125
+      ],
+      "asked": 503,
+      "answered": 0,
+      "replies": {
+        "missing": 503
+      },
+      "undecided": 653,
+      "undecided_marks": 92,
+      "error_when_decided": 0.0014847809948032665,
+      "brier": 0.025861276075727396
+    }
+  }
+}

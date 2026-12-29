@@ -1,0 +1,32 @@
+{
+  "ukraine.zip": {
+    "url": "https://zenodo.org/api/records/22850237/files/prozorro-20260919T214200Z-1-001.zip/content",
+    "bytes": 3757887,
+    "sha256": "bf76d42a5540a369ffa151ac1f6c7bfe892dde679f3b08c2bae81db6e77051e2"
+  },
+  "korea.csv": {
+    "url": "https://raw.githubusercontent.com/gwiman/BAR-based-Hybrid-Deep-Learning-Framework-for-Bid-Rigging-Detection/main/data_bid_level.csv",
+    "bytes": 552944,
+    "sha256": "6575a96d4a733ab6eb2b689f3aa5800e42cab33dfc2139f5c13306dd1f9d8c98"
+  },
+  "brazil.xlsx": {
+    "url": "https://ndownloader.figshare.com/files/61185661",
+    "bytes": 16079,
+    "sha256": "15d88b890dfc18734b88eb8589961bb5809ce63e195289c934e85329741efd8f"
+  },
+  "offers.zip": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/shivamb/real-or-fake-fake-jobposting-prediction?datasetVersionNumber=1",
+    "bytes": 16868281,
+    "sha256": "f16bb321da9fb38afb9a028a63a7d9d480889beda9342735927f00f4b2bd15ec"
+  },
+  "sms.zip": {
+    "url": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
+    "bytes": 203415,
+    "sha256": "1587ea43e58e82b14ff1f5425c88e17f8496bfcdb67a583dbff9eefaf9963ce3"
+  },
+  "moz.csv": {
+    "url": "https://huggingface.co/datasets/MOZNLP/MOZ-Smishing/resolve/1092f9d9a545b29ae6be030ee9713b615fc2d987/test.csv",
+    "bytes": 322828,
+    "sha256": "814a11d9b05741c4b47eb0d0784b1fd12a2a076f83a714a9908bdda594986ab8"
+  }
+}

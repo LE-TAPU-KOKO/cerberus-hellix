@@ -1,0 +1,86 @@
+{
+  "FC-Provenance": {
+    "source": "Provenance",
+    "service": "purchasing.demo",
+    "domain": "FC-Provenance",
+    "public_key": "qo15zEaKaNK7zkvUmMLl2v7EebyIM1zwodaXA1rhr30="
+  },
+  "FC-Enrollment": {
+    "source": "Enrollment",
+    "service": "purchasing.demo",
+    "domain": "FC-Enrollment",
+    "public_key": "A7DBaM9q+iQLNvbTgIFruWHyYQcOFIOTYNMGS5vTQ70="
+  },
+  "FC-Relationships": {
+    "source": "Relationships",
+    "service": "purchasing.demo",
+    "domain": "FC-Relationships",
+    "public_key": "Xwk7K50naIOLDgdtye9j1o9ikHtZ4RQ+Yx/E1iRDbGc="
+  },
+  "FC-Authorization": {
+    "source": "Authorization",
+    "service": "purchasing.demo",
+    "domain": "FC-Authorization",
+    "public_key": "P+Wd2RqvELqp+zxMSb1pBGJkBstLEaBthQ7MpRlOuNo="
+  },
+  "FC-Continuity": {
+    "source": "Continuity",
+    "domain": "FC-Continuity",
+    "service": "purchasing.demo",
+    "public_key": "f90C9FlfgaEoAT9/ZLRNEJ2x510DQO6G5NFENHVyVwQ="
+  },
+  "FC-Confirmation": {
+    "source": "Confirmation",
+    "domain": "FC-Confirmation",
+    "service": "purchasing.demo",
+    "public_key": "CNvyfecy3F2vCO9CqIGvCKts81ZKszuk3ISzzdETNdU="
+  },
+  "FC-Permission": {
+    "source": "Permission",
+    "domain": "FC-Permission",
+    "service": "purchasing.demo",
+    "public_key": "pTNcBmxc0P6s1Ga7YdLLV6mPnuwBUW5AHIQiblI8Am0="
+  },
+  "FC-Audit": {
+    "source": "Audit",
+    "domain": "FC-Audit",
+    "service": "purchasing.demo",
+    "public_key": "5PBjEUeTBYFAz56lfF2L7vHvyvRCcbVcuvOBgPEIKDc="
+  },
+  "FC-Mandates": {
+    "source": "Mandates",
+    "domain": "FC-Mandates",
+    "service": "purchasing.demo",
+    "public_key": "CMFuZxzXNrrxjQ9xYQQzTjmdA+iBQTdAAQ4nJdn3m7E="
+  },
+  "FC-Payee": {
+    "source": "Payee",
+    "domain": "FC-Payee",
+    "service": "purchasing.demo",
+    "public_key": "fOBRYxykWJTETHQiTBYjD9Ih65yNrKQcLDiLhgiFrDQ="
+  },
+  "FC-Demand": {
+    "source": "Demand",
+    "domain": "FC-Demand",
+    "service": "purchasing.demo",
+    "public_key": "jW6IKiyWrjPEVSIS71OAaI2lFcPpxwkFeb7wODc0k0A="
+  },
+  "FC-Standing": {
+    "source": "Standing",
+    "domain": "FC-Standing",
+    "service": "purchasing.demo",
+    "public_key": "4JX9VCaNVikAqODRMVqoWElkePRw1JrKcPy/3oR9RvM="
+  },
+  "FC-Callback": {
+    "source": "Callback",
+    "domain": "FC-Callback",
+    "service": "purchasing.demo",
+    "public_key": "QMX19eenKPUo15h/FHM4vUqrseu571AvDtthj7c50zE="
+  },
+  "FC-Communication": {
+    "source": "Communication",
+    "domain": "FC-Communication",
+    "service": "purchasing.demo",
+    "public_key": "KM73mdVwnYURa37puX4fLkhT3I4kZthSfjwwlMmUK5Y="
+  }
+}

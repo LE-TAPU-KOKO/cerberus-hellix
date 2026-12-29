@@ -1,0 +1,50 @@
+{
+  "FC-Provenance": {
+    "source": "Provenance",
+    "service": "dispatch.demo",
+    "domain": "FC-Provenance",
+    "public_key": "UZmerRIpwSFqcEm88Q+aw5oLtvmFwlnDQ+YYvhffcMg="
+  },
+  "FC-Enrollment": {
+    "source": "Enrollment",
+    "service": "dispatch.demo",
+    "domain": "FC-Enrollment",
+    "public_key": "bWUvXsFinMeKMFXHJs1j7JboEwDqgZ6T+kMAN7tF1nU="
+  },
+  "FC-Relationships": {
+    "source": "Relationships",
+    "service": "dispatch.demo",
+    "domain": "FC-Relationships",
+    "public_key": "1GPDhcYeE13x3Ru/gKBIdBrGDx+BE1CcfnXs8AegAII="
+  },
+  "FC-Authorization": {
+    "source": "Authorization",
+    "service": "dispatch.demo",
+    "domain": "FC-Authorization",
+    "public_key": "Or8rdO2nokASn+uwwxzk0kZV5AhoYJuGcd1agguVBVM="
+  },
+  "FC-Continuity": {
+    "source": "Continuity",
+    "domain": "FC-Continuity",
+    "service": "dispatch.demo",
+    "public_key": "kQVhwFBdAxVgpo5pJHkxubR8RV0WYJAEEqHwy+pl0lA="
+  },
+  "FC-Confirmation": {
+    "source": "Confirmation",
+    "domain": "FC-Confirmation",
+    "service": "dispatch.demo",
+    "public_key": "ojs0Si8vXgZz0IyTMN3KnVvqpR77tNLH6LKeOALeGYs="
+  },
+  "FC-Permission": {
+    "source": "Permission",
+    "domain": "FC-Permission",
+    "service": "dispatch.demo",
+    "public_key": "kypVaV8chvXmMydgnZA8Dw9or1v0pv0SAYf82sTyCMk="
+  },
+  "FC-Audit": {
+    "source": "Audit",
+    "domain": "FC-Audit",
+    "service": "dispatch.demo",
+    "public_key": "Dvlhiih8ixOZpR2PAUNIIQ5cYpZ+8TEdIaAJYp6r15A="
+  }
+}

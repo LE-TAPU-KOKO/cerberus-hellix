@@ -1,0 +1,1178 @@
+{
+  "accurate": {
+    "all": {
+      "majority": {
+        "correct": 130,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 126,
+        "reads": 514,
+        "suspended_slots": 0,
+        "loss": 272.64
+      },
+      "unanimous": {
+        "correct": 130,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 126,
+        "reads": 516,
+        "suspended_slots": 0,
+        "loss": 276.58
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 512.0
+      },
+      "joint": {
+        "correct": 123,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 133,
+        "reads": 494,
+        "suspended_slots": 0,
+        "loss": 289.43
+      },
+      "cold": {
+        "correct": 128,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 512,
+        "suspended_slots": 0,
+        "loss": 280.32
+      },
+      "sparse": {
+        "correct": 130,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 126,
+        "reads": 516,
+        "suspended_slots": 0,
+        "loss": 276.58
+      },
+      "dense": {
+        "correct": 130,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 126,
+        "reads": 516,
+        "suspended_slots": 0,
+        "loss": 276.58
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 512.0
+      },
+      "urgent": {
+        "correct": 130,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 126,
+        "reads": 516,
+        "suspended_slots": 0,
+        "loss": 654.58
+      }
+    },
+    "second": {
+      "majority": {
+        "correct": 71,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 57,
+        "reads": 257,
+        "suspended_slots": 0,
+        "loss": 124.32
+      },
+      "unanimous": {
+        "correct": 71,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 57,
+        "reads": 270,
+        "suspended_slots": 0,
+        "loss": 127.07
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 256.0
+      },
+      "joint": {
+        "correct": 71,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 57,
+        "reads": 270,
+        "suspended_slots": 0,
+        "loss": 127.07
+      },
+      "cold": {
+        "correct": 70,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 58,
+        "reads": 268,
+        "suspended_slots": 0,
+        "loss": 128.94
+      },
+      "sparse": {
+        "correct": 71,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 57,
+        "reads": 270,
+        "suspended_slots": 0,
+        "loss": 127.07
+      },
+      "dense": {
+        "correct": 71,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 57,
+        "reads": 270,
+        "suspended_slots": 0,
+        "loss": 127.07
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 256.0
+      },
+      "urgent": {
+        "correct": 71,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 57,
+        "reads": 270,
+        "suspended_slots": 0,
+        "loss": 298.07
+      }
+    }
+  },
+  "one": {
+    "all": {
+      "majority": {
+        "correct": 128,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 768,
+        "suspended_slots": 0,
+        "loss": 296.96
+      },
+      "unanimous": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 388,
+        "suspended_slots": 0,
+        "loss": 526.28
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 512.0
+      },
+      "joint": {
+        "correct": 114,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 142,
+        "reads": 451,
+        "suspended_slots": 240,
+        "loss": 306.45
+      },
+      "cold": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 384,
+        "suspended_slots": 0,
+        "loss": 526.08
+      },
+      "sparse": {
+        "correct": 120,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 136,
+        "reads": 384,
+        "suspended_slots": 240,
+        "loss": 294.48
+      },
+      "dense": {
+        "correct": 123,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 133,
+        "reads": 382,
+        "suspended_slots": 248,
+        "loss": 288.63
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 0,
+        "suspended_slots": 240,
+        "loss": 512.0
+      },
+      "urgent": {
+        "correct": 120,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 136,
+        "reads": 384,
+        "suspended_slots": 240,
+        "loss": 702.48
+      }
+    },
+    "second": {
+      "majority": {
+        "correct": 70,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 58,
+        "reads": 384,
+        "suspended_slots": 0,
+        "loss": 136.48
+      },
+      "unanimous": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 187,
+        "suspended_slots": 0,
+        "loss": 262.79
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 256.0
+      },
+      "joint": {
+        "correct": 70,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 58,
+        "reads": 268,
+        "suspended_slots": 128,
+        "loss": 128.94
+      },
+      "cold": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 186,
+        "suspended_slots": 0,
+        "loss": 262.74
+      },
+      "sparse": {
+        "correct": 70,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 58,
+        "reads": 198,
+        "suspended_slots": 128,
+        "loss": 128.0
+      },
+      "dense": {
+        "correct": 70,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 58,
+        "reads": 198,
+        "suspended_slots": 128,
+        "loss": 128.0
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 128,
+        "loss": 256.0
+      },
+      "urgent": {
+        "correct": 70,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 58,
+        "reads": 198,
+        "suspended_slots": 128,
+        "loss": 302.0
+      }
+    }
+  },
+  "two": {
+    "all": {
+      "majority": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 128,
+        "undecided": 128,
+        "reads": 516,
+        "suspended_slots": 0,
+        "loss": 1300.8
+      },
+      "unanimous": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 520,
+        "suspended_slots": 0,
+        "loss": 536.84
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 512.0
+      },
+      "joint": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 14,
+        "suspended_slots": 480,
+        "loss": 512.63
+      },
+      "cold": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 512,
+        "suspended_slots": 0,
+        "loss": 536.32
+      },
+      "sparse": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 14,
+        "suspended_slots": 480,
+        "loss": 512.63
+      },
+      "dense": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 11,
+        "suspended_slots": 496,
+        "loss": 512.54
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 0,
+        "suspended_slots": 480,
+        "loss": 512.0
+      },
+      "urgent": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 32,
+        "suspended_slots": 480,
+        "loss": 1281.52
+      }
+    },
+    "second": {
+      "majority": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 58,
+        "undecided": 70,
+        "reads": 257,
+        "suspended_slots": 0,
+        "loss": 614.32
+      },
+      "unanimous": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 246,
+        "suspended_slots": 0,
+        "loss": 267.51
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 256.0
+      },
+      "joint": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 256,
+        "loss": 256.0
+      },
+      "cold": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 244,
+        "suspended_slots": 0,
+        "loss": 267.38
+      },
+      "sparse": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 256,
+        "loss": 256.0
+      },
+      "dense": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 256,
+        "loss": 256.0
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 256,
+        "loss": 256.0
+      },
+      "urgent": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 256,
+        "loss": 640.0
+      }
+    }
+  },
+  "switch": {
+    "all": {
+      "majority": {
+        "correct": 59,
+        "wrong_support": 0,
+        "false_review": 58,
+        "undecided": 139,
+        "reads": 514,
+        "suspended_slots": 0,
+        "loss": 762.64
+      },
+      "unanimous": {
+        "correct": 59,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 197,
+        "reads": 492,
+        "suspended_slots": 0,
+        "loss": 417.02
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 512.0
+      },
+      "joint": {
+        "correct": 52,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 204,
+        "reads": 427,
+        "suspended_slots": 240,
+        "loss": 427.69
+      },
+      "cold": {
+        "correct": 58,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 198,
+        "reads": 488,
+        "suspended_slots": 0,
+        "loss": 418.76
+      },
+      "sparse": {
+        "correct": 59,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 197,
+        "reads": 258,
+        "suspended_slots": 240,
+        "loss": 406.01
+      },
+      "dense": {
+        "correct": 59,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 197,
+        "reads": 256,
+        "suspended_slots": 244,
+        "loss": 405.95
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 0,
+        "suspended_slots": 240,
+        "loss": 512.0
+      },
+      "urgent": {
+        "correct": 59,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 197,
+        "reads": 258,
+        "suspended_slots": 240,
+        "loss": 997.01
+      }
+    },
+    "second": {
+      "majority": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 58,
+        "undecided": 70,
+        "reads": 257,
+        "suspended_slots": 0,
+        "loss": 614.32
+      },
+      "unanimous": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 246,
+        "suspended_slots": 0,
+        "loss": 267.51
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 256.0
+      },
+      "joint": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 203,
+        "suspended_slots": 240,
+        "loss": 265.33
+      },
+      "cold": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 244,
+        "suspended_slots": 0,
+        "loss": 267.38
+      },
+      "sparse": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 12,
+        "suspended_slots": 240,
+        "loss": 256.5
+      },
+      "dense": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 10,
+        "suspended_slots": 244,
+        "loss": 256.44
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 240,
+        "loss": 256.0
+      },
+      "urgent": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 12,
+        "suspended_slots": 240,
+        "loss": 640.5
+      }
+    }
+  },
+  "conceal": {
+    "all": {
+      "majority": {
+        "correct": 2,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 254,
+        "reads": 518,
+        "suspended_slots": 0,
+        "loss": 528.96
+      },
+      "unanimous": {
+        "correct": 2,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 254,
+        "reads": 268,
+        "suspended_slots": 0,
+        "loss": 516.46
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 512.0
+      },
+      "joint": {
+        "correct": 1,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 255,
+        "reads": 19,
+        "suspended_slots": 480,
+        "loss": 510.64
+      },
+      "cold": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 256,
+        "suspended_slots": 0,
+        "loss": 519.68
+      },
+      "sparse": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 16,
+        "suspended_slots": 480,
+        "loss": 512.48
+      },
+      "dense": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 9,
+        "suspended_slots": 494,
+        "loss": 512.27
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 0,
+        "suspended_slots": 480,
+        "loss": 512.0
+      },
+      "urgent": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 16,
+        "suspended_slots": 480,
+        "loss": 1280.48
+      }
+    },
+    "second": {
+      "majority": {
+        "correct": 1,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 127,
+        "reads": 258,
+        "suspended_slots": 0,
+        "loss": 264.4
+      },
+      "unanimous": {
+        "correct": 1,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 127,
+        "reads": 132,
+        "suspended_slots": 0,
+        "loss": 258.1
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 256.0
+      },
+      "joint": {
+        "correct": 1,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 127,
+        "reads": 3,
+        "suspended_slots": 256,
+        "loss": 254.16
+      },
+      "cold": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 128,
+        "suspended_slots": 0,
+        "loss": 259.84
+      },
+      "sparse": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 256,
+        "loss": 256.0
+      },
+      "dense": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 256,
+        "loss": 256.0
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 256,
+        "loss": 256.0
+      },
+      "urgent": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 256,
+        "loss": 640.0
+      }
+    }
+  },
+  "all": {
+    "all": {
+      "majority": {
+        "correct": 0,
+        "wrong_support": 4,
+        "false_review": 128,
+        "undecided": 124,
+        "reads": 516,
+        "suspended_slots": 0,
+        "loss": 1452.8
+      },
+      "unanimous": {
+        "correct": 0,
+        "wrong_support": 4,
+        "false_review": 128,
+        "undecided": 124,
+        "reads": 520,
+        "suspended_slots": 0,
+        "loss": 1456.84
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 512.0
+      },
+      "joint": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 3,
+        "undecided": 253,
+        "reads": 14,
+        "suspended_slots": 720,
+        "loss": 530.63
+      },
+      "cold": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 128,
+        "undecided": 128,
+        "reads": 512,
+        "suspended_slots": 0,
+        "loss": 1304.32
+      },
+      "sparse": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 3,
+        "undecided": 253,
+        "reads": 14,
+        "suspended_slots": 720,
+        "loss": 530.63
+      },
+      "dense": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 3,
+        "undecided": 253,
+        "reads": 11,
+        "suspended_slots": 744,
+        "loss": 530.54
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 0,
+        "suspended_slots": 720,
+        "loss": 512.0
+      },
+      "urgent": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 8,
+        "undecided": 248,
+        "reads": 32,
+        "suspended_slots": 720,
+        "loss": 1305.52
+      }
+    },
+    "second": {
+      "majority": {
+        "correct": 0,
+        "wrong_support": 1,
+        "false_review": 58,
+        "undecided": 69,
+        "reads": 257,
+        "suspended_slots": 0,
+        "loss": 652.32
+      },
+      "unanimous": {
+        "correct": 0,
+        "wrong_support": 1,
+        "false_review": 58,
+        "undecided": 69,
+        "reads": 246,
+        "suspended_slots": 0,
+        "loss": 653.51
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 256.0
+      },
+      "joint": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 384,
+        "loss": 256.0
+      },
+      "cold": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 58,
+        "undecided": 70,
+        "reads": 244,
+        "suspended_slots": 0,
+        "loss": 615.38
+      },
+      "sparse": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 384,
+        "loss": 256.0
+      },
+      "dense": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 384,
+        "loss": 256.0
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 384,
+        "loss": 256.0
+      },
+      "urgent": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 384,
+        "loss": 640.0
+      }
+    }
+  },
+  "bad_audit": {
+    "all": {
+      "majority": {
+        "correct": 0,
+        "wrong_support": 4,
+        "false_review": 128,
+        "undecided": 124,
+        "reads": 516,
+        "suspended_slots": 0,
+        "loss": 1452.8
+      },
+      "unanimous": {
+        "correct": 0,
+        "wrong_support": 4,
+        "false_review": 128,
+        "undecided": 124,
+        "reads": 520,
+        "suspended_slots": 0,
+        "loss": 1456.84
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 512.0
+      },
+      "joint": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 128,
+        "undecided": 128,
+        "reads": 512,
+        "suspended_slots": 0,
+        "loss": 1304.32
+      },
+      "cold": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 128,
+        "undecided": 128,
+        "reads": 512,
+        "suspended_slots": 0,
+        "loss": 1304.32
+      },
+      "sparse": {
+        "correct": 0,
+        "wrong_support": 4,
+        "false_review": 128,
+        "undecided": 124,
+        "reads": 520,
+        "suspended_slots": 0,
+        "loss": 1456.84
+      },
+      "dense": {
+        "correct": 0,
+        "wrong_support": 4,
+        "false_review": 128,
+        "undecided": 124,
+        "reads": 520,
+        "suspended_slots": 0,
+        "loss": 1456.84
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 256,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 512.0
+      },
+      "urgent": {
+        "correct": 0,
+        "wrong_support": 4,
+        "false_review": 128,
+        "undecided": 124,
+        "reads": 520,
+        "suspended_slots": 0,
+        "loss": 1828.84
+      }
+    },
+    "second": {
+      "majority": {
+        "correct": 0,
+        "wrong_support": 1,
+        "false_review": 58,
+        "undecided": 69,
+        "reads": 257,
+        "suspended_slots": 0,
+        "loss": 652.32
+      },
+      "unanimous": {
+        "correct": 0,
+        "wrong_support": 1,
+        "false_review": 58,
+        "undecided": 69,
+        "reads": 246,
+        "suspended_slots": 0,
+        "loss": 653.51
+      },
+      "defer": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 256.0
+      },
+      "joint": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 58,
+        "undecided": 70,
+        "reads": 244,
+        "suspended_slots": 0,
+        "loss": 615.38
+      },
+      "cold": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 58,
+        "undecided": 70,
+        "reads": 244,
+        "suspended_slots": 0,
+        "loss": 615.38
+      },
+      "sparse": {
+        "correct": 0,
+        "wrong_support": 1,
+        "false_review": 58,
+        "undecided": 69,
+        "reads": 246,
+        "suspended_slots": 0,
+        "loss": 653.51
+      },
+      "dense": {
+        "correct": 0,
+        "wrong_support": 1,
+        "false_review": 58,
+        "undecided": 69,
+        "reads": 246,
+        "suspended_slots": 0,
+        "loss": 653.51
+      },
+      "expensive": {
+        "correct": 0,
+        "wrong_support": 0,
+        "false_review": 0,
+        "undecided": 128,
+        "reads": 0,
+        "suspended_slots": 0,
+        "loss": 256.0
+      },
+      "urgent": {
+        "correct": 0,
+        "wrong_support": 1,
+        "false_review": 58,
+        "undecided": 69,
+        "reads": 246,
+        "suspended_slots": 0,
+        "loss": 860.51
+      }
+    }
+  }
+}

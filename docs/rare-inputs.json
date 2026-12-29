@@ -1,0 +1,57 @@
+{
+  "sources": {
+    "sdn": {
+      "input": 343888,
+      "valid": 343881,
+      "distinct": 145152,
+      "conflicting": 2717,
+      "overlap": 8121,
+      "eligible": 134314,
+      "positive": 77977
+    },
+    "iot": {
+      "input": 625783,
+      "valid": 625783,
+      "distinct": 59917,
+      "conflicting": 1312,
+      "overlap": 11733,
+      "eligible": 46872,
+      "positive": 38271
+    },
+    "lab": {
+      "input": 873080,
+      "valid": 873080,
+      "distinct": 99825,
+      "conflicting": 10,
+      "overlap": 5,
+      "eligible": 99810,
+      "positive": 1376
+    },
+    "lu": {
+      "input": 442443,
+      "valid": 442443,
+      "distinct": 241950,
+      "conflicting": 323,
+      "overlap": 3216,
+      "eligible": 238411,
+      "positive": 17281
+    },
+    "lit": {
+      "input": 6961335,
+      "valid": 6961335,
+      "distinct": 5921637,
+      "conflicting": 18530,
+      "overlap": 1291,
+      "eligible": 5901816,
+      "positive": 15617
+    }
+  },
+  "development": "0490f4f5024209fe9e0155b0dc046c837b14b15f11f4cf466265f6cb7e534772",
+  "batches": {
+    "sdn": "378ab3f4337bae975b5268b7d42e06dba86bc84f7e491d3d0a0d1f5298b2d7f3",
+    "iot": "b5f317d72a26198f7156feb973bd144ff6f85798834fd01f4ef04b43fc550b2a",
+    "lab": "657cd46822674deac2d3f7a31f2953e5bc2ef593669936fcefda9fc7dc2241b5",
+    "lu": "86348e0a096a13e5464686c85c5924f58df42c0dd19f510ca32d5df7e885c144",
+    "lit": "a0bf42de55adea1540a5261e4848050105acd2247f4aefe5b4123bf16ee1699d"
+  }
+}

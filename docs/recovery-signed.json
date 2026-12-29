@@ -1,0 +1,138 @@
+{
+  "prior": {
+    "correct": 2,
+    "wrong_support": 4,
+    "false_review": 4,
+    "undecided": 246,
+    "reads": 0,
+    "copies": 0
+  },
+  "strict_adaptive": {
+    "correct": 130,
+    "wrong_support": 0,
+    "false_review": 0,
+    "undecided": 126,
+    "reads": 516,
+    "copies": 160
+  },
+  "adaptive0": {
+    "correct": 0,
+    "wrong_support": 0,
+    "false_review": 0,
+    "undecided": 256,
+    "reads": 0,
+    "copies": 160
+  },
+  "adaptive1": {
+    "correct": 0,
+    "wrong_support": 0,
+    "false_review": 0,
+    "undecided": 256,
+    "reads": 256,
+    "copies": 160
+  },
+  "adaptive2": {
+    "correct": 128,
+    "wrong_support": 0,
+    "false_review": 0,
+    "undecided": 128,
+    "reads": 384,
+    "copies": 160
+  },
+  "adaptive3": {
+    "correct": 130,
+    "wrong_support": 0,
+    "false_review": 0,
+    "undecided": 126,
+    "reads": 514,
+    "copies": 160
+  },
+  "fixed": {
+    "correct": 130,
+    "wrong_support": 0,
+    "false_review": 0,
+    "undecided": 126,
+    "reads": 768,
+    "copies": 160
+  },
+  "strict_one_false": {
+    "correct": 0,
+    "wrong_support": 0,
+    "false_review": 0,
+    "undecided": 256,
+    "reads": 388,
+    "copies": 160
+  },
+  "one_false": {
+    "correct": 128,
+    "wrong_support": 0,
+    "false_review": 0,
+    "undecided": 128,
+    "reads": 768,
+    "copies": 160
+  },
+  "strict_two_false": {
+    "correct": 0,
+    "wrong_support": 0,
+    "false_review": 0,
+    "undecided": 256,
+    "reads": 520,
+    "copies": 160
+  },
+  "two_false": {
+    "correct": 0,
+    "wrong_support": 0,
+    "false_review": 128,
+    "undecided": 128,
+    "reads": 516,
+    "copies": 160
+  },
+  "strict_all_false": {
+    "correct": 0,
+    "wrong_support": 4,
+    "false_review": 128,
+    "undecided": 124,
+    "reads": 520,
+    "copies": 160
+  },
+  "all_false": {
+    "correct": 0,
+    "wrong_support": 4,
+    "false_review": 128,
+    "undecided": 124,
+    "reads": 516,
+    "copies": 160
+  },
+  "strict_one_missing": {
+    "correct": 0,
+    "wrong_support": 0,
+    "false_review": 0,
+    "undecided": 256,
+    "reads": 256,
+    "copies": 160
+  },
+  "one_missing": {
+    "correct": 128,
+    "wrong_support": 0,
+    "false_review": 0,
+    "undecided": 128,
+    "reads": 384,
+    "copies": 160
+  },
+  "strict_one_absent": {
+    "correct": 0,
+    "wrong_support": 0,
+    "false_review": 0,
+    "undecided": 256,
+    "reads": 0,
+    "copies": 160
+  },
+  "one_absent": {
+    "correct": 0,
+    "wrong_support": 0,
+    "false_review": 0,
+    "undecided": 256,
+    "reads": 0,
+    "copies": 160
+  }
+}

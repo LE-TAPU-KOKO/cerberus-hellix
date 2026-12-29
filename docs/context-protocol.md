@@ -1,0 +1,25 @@
+# Context study 0.6 • frozen before scoring
+
+All 0.5 sites are spent. Compare fixed, unsupervised transfer on four new publications. No development on their label relationships. No site-specific weight or threshold changes. Inspect schemas and formats for adapters. Process timestamps in order and read prior state before any same-second writes. Reset by site. Use individual rows and report all events and first-timestamp events per account separately. "First" means first observed in scope. Never include results of a login, session summaries, risk outputs, actor or device identifiers as numeric features, or future state.
+
+1. Database login anomaly v1. Use User_ID, timestamp, source IP and DBA role. Score against Anomaly_Label. An IP represents a peer, never a trusted device. No account creation time or device binding. Missing fields stay missing.
+2. Login Fraud Detection v1. Synthetic sessions with no account identifier. Evaluate all rows in a forced no-personal-history setting. IP is the peer. Account age in days and supplied binary fingerprint match are context proxies. The day granularity cannot support minute-level age. Use label. No claim about actual first logins.
+3. Fraud ecommerce v1. User at purchase time, signup time, device ID and class. A separate cross-task test of first-purchase fraud. No assumption of verified enrollment.
+4. IAM-UEBA v1. Count login_portal log_in rows with user actors. Use only earlier create_user events with known target, invalidating on deletion. Peer is geo_ip. Report availability, OS/browser coverage and workload only. Device strings are untrusted. No incident labels.
+
+## Frozen comparisons
+
+- Existing frozen 0.5 graph with its original development limits. If origin and account are new, abstain. Use profile-independent group/hour frequency as a second baseline with available group (DB role, login user agent, commerce browser, IAM OS), smoothing and the delayed 99th percentile after 128 earlier scores, in blocks of 512 through ties. Missing group abstains.
+- Prior distinct other accounts per peer is the sharing baseline (three or more). Exclude the subject. On streams without IDs, disable this statistic.
+- Context points. Account age at most one day adds 1, with 2 additional points if known to be at most one minute. Privileged role adds 1. Device mismatch adds 2, unmanaged or noncompliant adds 1 each. One or two previous other accounts on a peer add 1, three or more add 3. Privileged and explicitly weak authentication together add 2. Flag at 3. These are hypotheses, never probabilities. Compare identity-only, device-only and joint scores. Missing terms add no points and an absent modality abstains on its own. The combined score requires at least one available input.
+- Hybrid adds one point for a frozen graph flag when context exists. Preserve graph alone if no context. Show ablations and a population-based comparator. The operational shadow requires fresh, independent signed context, so dataset proxies are research-only. No synthetic signing of external data to claim trust.
+
+Measure support, coverage, hits, recall including abstentions, precision, eligible average precision, background flags per 100k, and descriptive Wilson intervals on row-wise recall. Mark undefined metrics explicitly. Require 80% recall and at most 1% background flags on both all and first-account slices of each independently labeled login site. Require independently attested context and prospective incident adjudication before operational use. A cross-task result or session proxy cannot clear this gate. Publish negative results. Keep signed fixture tests separate.
+
+## Separate signed pipeline stress test
+
+After the four original sources, test the full signing path under distribution shifts. This is generated locally and cannot establish independent site validity. Simulate first logins only. Fit a logistic model on a managed office, hold out the last 25% of its 4,000 events for a 99th-percentile background threshold. Compare the original temporal graph, fixed joint rules and learned fusion on 2,000 unique accounts per new scenario. Use features available at login only. Restart history for remote work, shared workstations and incidents involving already enrolled devices. Include stale and absent claims. Use fresh ephemeral keys per simulated site. Keep generated truth in a separate table. No deployment based on these tests.
+
+## Follow-up to the signed stress test
+
+After seeing the failure on shared devices, fit a pooled logistic comparator on the three informative simulated settings and drop peer sharing and graph features. Use a separate chronological calibration tail for each site. Choose the maximum of the site-specific 99th percentiles of eligible background scores. Compare both learned variants and the rules on two fresh parameter combinations with distinct seeds, plus a new enrolled-device negative control, each with 2,000 first logins. These are additional simulations from the same generator. No real-site claim.

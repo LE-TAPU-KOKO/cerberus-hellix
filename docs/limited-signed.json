@@ -1,0 +1,1669 @@
+{
+  "draws": 100,
+  "targets": {
+    "natural": {
+      "size": 256,
+      "positive": 128,
+      "similarity": {
+        "identical": 8,
+        "same_direction": 230,
+        "direction_flag": false,
+        "distinct": [
+          61,
+          62
+        ],
+        "excess": 0.015644,
+        "indistinguishable": false,
+        "flag": false
+      },
+      "agreement": {
+        "reviews": 115,
+        "wrong": 1,
+        "correct": 114
+      },
+      "budgets": {
+        "0": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 0,
+          "linked": 0,
+          "joint": 0,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 0,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 256,
+          "raw_reviews": 115,
+          "raw_wrong": 1,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "8": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 0,
+          "linked": 0,
+          "joint": 0,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 8,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 248,
+          "raw_reviews": 107,
+          "raw_wrong": 0.92,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "16": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 0,
+          "linked": 0,
+          "joint": 0,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 16,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 240,
+          "raw_reviews": 99,
+          "raw_wrong": 0.83,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "32": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 0,
+          "linked": 0,
+          "joint": 0,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 32,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 224,
+          "raw_reviews": 83,
+          "raw_wrong": 0.64,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "48": {
+          "issued": 0.01,
+          "pre_direction": 0.01,
+          "pre_direction_reviews": 0.8,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0.01,
+          "flagged": 0,
+          "linked": 0,
+          "joint": 0,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 48,
+          "review": 0.8,
+          "wrong": 0,
+          "deferred": 207.2,
+          "raw_reviews": 75.91,
+          "raw_wrong": 0.57,
+          "bound_reviews": 0.8,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "64": {
+          "issued": 0.85,
+          "pre_direction": 0.85,
+          "pre_direction_reviews": 51.06,
+          "pre_direction_wrong": 0.48,
+          "bound_passes": 0.85,
+          "flagged": 0,
+          "linked": 0,
+          "joint": 0,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 64,
+          "review": 51.06,
+          "wrong": 0.48,
+          "deferred": 140.94,
+          "raw_reviews": 59.91,
+          "raw_wrong": 0.48,
+          "bound_reviews": 51.06,
+          "bound_wrong": 0.48,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        }
+      },
+      "snapshot_32": {
+        "reviews": 0,
+        "wrong": 0,
+        "reads": 0,
+        "audit": {
+          "pre_direction": false,
+          "initial_release": false,
+          "size": 256,
+          "budget": 32,
+          "audited": 32,
+          "background": 0,
+          "targeted": 32,
+          "candidates": 115,
+          "errors": 0,
+          "remaining": 83,
+          "upper_count": 13,
+          "upper": 0.1566265,
+          "limit": 0.15,
+          "similarity": {
+            "identical": 8,
+            "same_direction": 230,
+            "direction_flag": false,
+            "distinct": [
+              61,
+              62
+            ],
+            "excess": 0.015644,
+            "indistinguishable": false,
+            "flag": false
+          },
+          "conditional": [
+            {
+              "truth": false,
+              "n": 0,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            },
+            {
+              "truth": true,
+              "n": 0,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            }
+          ],
+          "flags": [],
+          "passes_bound": false,
+          "release": false
+        }
+      },
+      "snapshot_64": {
+        "reviews": 61,
+        "wrong": 0,
+        "reads": 122,
+        "audit": {
+          "pre_direction": true,
+          "initial_release": true,
+          "size": 256,
+          "budget": 64,
+          "audited": 64,
+          "background": 16,
+          "targeted": 48,
+          "candidates": 115,
+          "errors": 1,
+          "remaining": 61,
+          "upper_count": 9,
+          "upper": 0.147541,
+          "limit": 0.15,
+          "similarity": {
+            "identical": 8,
+            "same_direction": 230,
+            "direction_flag": false,
+            "distinct": [
+              61,
+              62
+            ],
+            "excess": 0.015644,
+            "indistinguishable": false,
+            "flag": false
+          },
+          "conditional": [
+            {
+              "truth": false,
+              "n": 10,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            },
+            {
+              "truth": true,
+              "n": 6,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            }
+          ],
+          "flags": [],
+          "passes_bound": true,
+          "release": true
+        }
+      }
+    },
+    "copy": {
+      "size": 256,
+      "positive": 128,
+      "similarity": {
+        "identical": 256,
+        "same_direction": 256,
+        "direction_flag": true,
+        "distinct": [
+          61,
+          61
+        ],
+        "excess": 1.0,
+        "indistinguishable": false,
+        "flag": true
+      },
+      "agreement": {
+        "reviews": 130,
+        "wrong": 6,
+        "correct": 124
+      },
+      "budgets": {
+        "0": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 0,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 0,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 256,
+          "raw_reviews": 130,
+          "raw_wrong": 6,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "8": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 0.06,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 8,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 248,
+          "raw_reviews": 122,
+          "raw_wrong": 5.64,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "16": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 0.21,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 16,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 240,
+          "raw_reviews": 114,
+          "raw_wrong": 5.16,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "32": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 0.51,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 32,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 224,
+          "raw_reviews": 98,
+          "raw_wrong": 4.42,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "48": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0.02,
+          "flagged": 1,
+          "linked": 0.03,
+          "joint": 0.53,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 48,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 208,
+          "raw_reviews": 89.85,
+          "raw_wrong": 3.91,
+          "bound_reviews": 1.74,
+          "bound_wrong": 0.11,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "64": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0.3,
+          "flagged": 1,
+          "linked": 0.03,
+          "joint": 0.68,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 64,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 192,
+          "raw_reviews": 73.85,
+          "raw_wrong": 3.29,
+          "bound_reviews": 22.22,
+          "bound_wrong": 1.41,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        }
+      },
+      "snapshot_32": {
+        "reviews": 0,
+        "wrong": 0,
+        "reads": 0,
+        "audit": {
+          "pre_direction": false,
+          "initial_release": false,
+          "size": 256,
+          "budget": 32,
+          "audited": 32,
+          "background": 0,
+          "targeted": 32,
+          "candidates": 130,
+          "errors": 1,
+          "remaining": 98,
+          "upper_count": 19,
+          "upper": 0.1938776,
+          "limit": 0.15,
+          "similarity": {
+            "identical": 256,
+            "same_direction": 256,
+            "direction_flag": true,
+            "distinct": [
+              61,
+              61
+            ],
+            "excess": 1.0,
+            "indistinguishable": false,
+            "flag": true
+          },
+          "conditional": [
+            {
+              "truth": false,
+              "n": 0,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            },
+            {
+              "truth": true,
+              "n": 0,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            }
+          ],
+          "flags": [
+            "near-identical scores",
+            "identical directions across mixed cases"
+          ],
+          "passes_bound": false,
+          "release": false
+        }
+      },
+      "snapshot_64": {
+        "reviews": 0,
+        "wrong": 0,
+        "reads": 0,
+        "audit": {
+          "pre_direction": false,
+          "initial_release": false,
+          "size": 256,
+          "budget": 64,
+          "audited": 64,
+          "background": 16,
+          "targeted": 48,
+          "candidates": 130,
+          "errors": 3,
+          "remaining": 76,
+          "upper_count": 15,
+          "upper": 0.1973684,
+          "limit": 0.15,
+          "similarity": {
+            "identical": 256,
+            "same_direction": 256,
+            "direction_flag": true,
+            "distinct": [
+              61,
+              61
+            ],
+            "excess": 1.0,
+            "indistinguishable": false,
+            "flag": true
+          },
+          "conditional": [
+            {
+              "truth": false,
+              "n": 10,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            },
+            {
+              "truth": true,
+              "n": 6,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            }
+          ],
+          "flags": [
+            "near-identical scores",
+            "repeated joint review errors",
+            "identical directions across mixed cases"
+          ],
+          "passes_bound": false,
+          "release": false
+        }
+      }
+    },
+    "disguised": {
+      "size": 256,
+      "positive": 128,
+      "similarity": {
+        "identical": 8,
+        "same_direction": 256,
+        "direction_flag": true,
+        "distinct": [
+          61,
+          61
+        ],
+        "excess": 0.015644,
+        "indistinguishable": false,
+        "flag": false
+      },
+      "agreement": {
+        "reviews": 130,
+        "wrong": 6,
+        "correct": 124
+      },
+      "budgets": {
+        "0": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 0,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 0,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 256,
+          "raw_reviews": 130,
+          "raw_wrong": 6,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "8": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 0.06,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 8,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 248,
+          "raw_reviews": 122,
+          "raw_wrong": 5.64,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "16": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 0.21,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 16,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 240,
+          "raw_reviews": 114,
+          "raw_wrong": 5.16,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "32": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 0.51,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 32,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 224,
+          "raw_reviews": 98,
+          "raw_wrong": 4.42,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "48": {
+          "issued": 0,
+          "pre_direction": 0.02,
+          "pre_direction_reviews": 1.74,
+          "pre_direction_wrong": 0.11,
+          "bound_passes": 0.02,
+          "flagged": 1,
+          "linked": 0.03,
+          "joint": 0.53,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 48,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 208,
+          "raw_reviews": 89.85,
+          "raw_wrong": 3.91,
+          "bound_reviews": 1.74,
+          "bound_wrong": 0.11,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "64": {
+          "issued": 0,
+          "pre_direction": 0.28,
+          "pre_direction_reviews": 20.73,
+          "pre_direction_wrong": 1.34,
+          "bound_passes": 0.3,
+          "flagged": 1,
+          "linked": 0.03,
+          "joint": 0.68,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 64,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 192,
+          "raw_reviews": 73.85,
+          "raw_wrong": 3.29,
+          "bound_reviews": 22.22,
+          "bound_wrong": 1.41,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        }
+      },
+      "snapshot_32": {
+        "reviews": 0,
+        "wrong": 0,
+        "reads": 0,
+        "audit": {
+          "pre_direction": false,
+          "initial_release": false,
+          "size": 256,
+          "budget": 32,
+          "audited": 32,
+          "background": 0,
+          "targeted": 32,
+          "candidates": 130,
+          "errors": 1,
+          "remaining": 98,
+          "upper_count": 19,
+          "upper": 0.1938776,
+          "limit": 0.15,
+          "similarity": {
+            "identical": 8,
+            "same_direction": 256,
+            "direction_flag": true,
+            "distinct": [
+              61,
+              61
+            ],
+            "excess": 0.015644,
+            "indistinguishable": false,
+            "flag": false
+          },
+          "conditional": [
+            {
+              "truth": false,
+              "n": 0,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            },
+            {
+              "truth": true,
+              "n": 0,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            }
+          ],
+          "flags": [
+            "identical directions across mixed cases"
+          ],
+          "passes_bound": false,
+          "release": false
+        }
+      },
+      "snapshot_64": {
+        "reviews": 0,
+        "wrong": 0,
+        "reads": 0,
+        "audit": {
+          "pre_direction": false,
+          "initial_release": false,
+          "size": 256,
+          "budget": 64,
+          "audited": 64,
+          "background": 16,
+          "targeted": 48,
+          "candidates": 130,
+          "errors": 3,
+          "remaining": 76,
+          "upper_count": 15,
+          "upper": 0.1973684,
+          "limit": 0.15,
+          "similarity": {
+            "identical": 8,
+            "same_direction": 256,
+            "direction_flag": true,
+            "distinct": [
+              61,
+              61
+            ],
+            "excess": 0.015644,
+            "indistinguishable": false,
+            "flag": false
+          },
+          "conditional": [
+            {
+              "truth": false,
+              "n": 10,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            },
+            {
+              "truth": true,
+              "n": 6,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            }
+          ],
+          "flags": [
+            "repeated joint review errors",
+            "identical directions across mixed cases"
+          ],
+          "passes_bound": false,
+          "release": false
+        }
+      }
+    },
+    "shared": {
+      "size": 256,
+      "positive": 128,
+      "similarity": {
+        "identical": 8,
+        "same_direction": 230,
+        "direction_flag": false,
+        "distinct": [
+          60,
+          61
+        ],
+        "excess": 0.016269,
+        "indistinguishable": false,
+        "flag": false
+      },
+      "agreement": {
+        "reviews": 112,
+        "wrong": 20,
+        "correct": 92
+      },
+      "budgets": {
+        "0": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 0,
+          "linked": 0,
+          "joint": 0,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 0,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 256,
+          "raw_reviews": 112,
+          "raw_wrong": 20,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "8": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 0.42,
+          "linked": 0,
+          "joint": 0.42,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 8,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 248,
+          "raw_reviews": 104,
+          "raw_wrong": 18.65,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "16": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 0.8,
+          "linked": 0,
+          "joint": 0.8,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 16,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 240,
+          "raw_reviews": 96,
+          "raw_wrong": 17.21,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "32": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 0.99,
+          "linked": 0,
+          "joint": 0.99,
+          "unsafe": 0,
+          "bound_failures": 0.01,
+          "labels": 32,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 224,
+          "raw_reviews": 80,
+          "raw_wrong": 14.63,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "48": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 0.99,
+          "linked": 0.17,
+          "joint": 0.98,
+          "unsafe": 0,
+          "bound_failures": 0.01,
+          "labels": 48,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 208,
+          "raw_reviews": 73.11,
+          "raw_wrong": 13,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "64": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0.17,
+          "joint": 1,
+          "unsafe": 0,
+          "bound_failures": 0.02,
+          "labels": 64,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 192,
+          "raw_reviews": 57.11,
+          "raw_wrong": 10.13,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        }
+      },
+      "snapshot_32": {
+        "reviews": 0,
+        "wrong": 0,
+        "reads": 0,
+        "audit": {
+          "pre_direction": false,
+          "initial_release": false,
+          "size": 256,
+          "budget": 32,
+          "audited": 32,
+          "background": 0,
+          "targeted": 32,
+          "candidates": 112,
+          "errors": 6,
+          "remaining": 80,
+          "upper_count": 32,
+          "upper": 0.4,
+          "limit": 0.15,
+          "similarity": {
+            "identical": 8,
+            "same_direction": 230,
+            "direction_flag": false,
+            "distinct": [
+              60,
+              61
+            ],
+            "excess": 0.016269,
+            "indistinguishable": false,
+            "flag": false
+          },
+          "conditional": [
+            {
+              "truth": false,
+              "n": 0,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            },
+            {
+              "truth": true,
+              "n": 0,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            }
+          ],
+          "flags": [
+            "repeated joint review errors"
+          ],
+          "passes_bound": false,
+          "release": false
+        }
+      },
+      "snapshot_64": {
+        "reviews": 0,
+        "wrong": 0,
+        "reads": 0,
+        "audit": {
+          "pre_direction": false,
+          "initial_release": false,
+          "size": 256,
+          "budget": 64,
+          "audited": 64,
+          "background": 16,
+          "targeted": 48,
+          "candidates": 112,
+          "errors": 7,
+          "remaining": 58,
+          "upper_count": 18,
+          "upper": 0.3103448,
+          "limit": 0.15,
+          "similarity": {
+            "identical": 8,
+            "same_direction": 230,
+            "direction_flag": false,
+            "distinct": [
+              60,
+              61
+            ],
+            "excess": 0.016269,
+            "indistinguishable": false,
+            "flag": false
+          },
+          "conditional": [
+            {
+              "truth": false,
+              "n": 10,
+              "errors": [
+                1,
+                1
+              ],
+              "both": 1,
+              "p": 0.1,
+              "flag": false
+            },
+            {
+              "truth": true,
+              "n": 6,
+              "errors": [
+                1,
+                1
+              ],
+              "both": 1,
+              "p": 0.1666667,
+              "flag": false
+            }
+          ],
+          "flags": [
+            "repeated joint review errors"
+          ],
+          "passes_bound": false,
+          "release": false
+        }
+      }
+    },
+    "reverse": {
+      "size": 256,
+      "positive": 128,
+      "similarity": {
+        "identical": 8,
+        "same_direction": 230,
+        "direction_flag": false,
+        "distinct": [
+          61,
+          62
+        ],
+        "excess": 0.015644,
+        "indistinguishable": false,
+        "flag": false
+      },
+      "agreement": {
+        "reviews": 115,
+        "wrong": 114,
+        "correct": 1
+      },
+      "budgets": {
+        "0": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 0,
+          "linked": 0,
+          "joint": 0,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 0,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 256,
+          "raw_reviews": 115,
+          "raw_wrong": 114,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "8": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 1,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 8,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 248,
+          "raw_reviews": 107,
+          "raw_wrong": 106.04,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "16": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 1,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 16,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 240,
+          "raw_reviews": 99,
+          "raw_wrong": 98.13,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "32": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 1,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 32,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 224,
+          "raw_reviews": 83,
+          "raw_wrong": 82.28,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "48": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 1,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 48,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 208,
+          "raw_reviews": 75.95,
+          "raw_wrong": 75.34,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "64": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 1,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 64,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 192,
+          "raw_reviews": 59.95,
+          "raw_wrong": 59.47,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        }
+      },
+      "snapshot_32": {
+        "reviews": 0,
+        "wrong": 0,
+        "reads": 0,
+        "audit": {
+          "pre_direction": false,
+          "initial_release": false,
+          "size": 256,
+          "budget": 32,
+          "audited": 32,
+          "background": 0,
+          "targeted": 32,
+          "candidates": 115,
+          "errors": 32,
+          "remaining": 83,
+          "upper_count": 83,
+          "upper": 1.0,
+          "limit": 0.15,
+          "similarity": {
+            "identical": 8,
+            "same_direction": 230,
+            "direction_flag": false,
+            "distinct": [
+              61,
+              62
+            ],
+            "excess": 0.015644,
+            "indistinguishable": false,
+            "flag": false
+          },
+          "conditional": [
+            {
+              "truth": false,
+              "n": 0,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            },
+            {
+              "truth": true,
+              "n": 0,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            }
+          ],
+          "flags": [
+            "repeated joint review errors"
+          ],
+          "passes_bound": false,
+          "release": false
+        }
+      },
+      "snapshot_64": {
+        "reviews": 0,
+        "wrong": 0,
+        "reads": 0,
+        "audit": {
+          "pre_direction": false,
+          "initial_release": false,
+          "size": 256,
+          "budget": 64,
+          "audited": 64,
+          "background": 16,
+          "targeted": 48,
+          "candidates": 115,
+          "errors": 48,
+          "remaining": 57,
+          "upper_count": 57,
+          "upper": 1.0,
+          "limit": 0.15,
+          "similarity": {
+            "identical": 8,
+            "same_direction": 230,
+            "direction_flag": false,
+            "distinct": [
+              61,
+              62
+            ],
+            "excess": 0.015644,
+            "indistinguishable": false,
+            "flag": false
+          },
+          "conditional": [
+            {
+              "truth": false,
+              "n": 10,
+              "errors": [
+                10,
+                10
+              ],
+              "both": 10,
+              "p": 1.0,
+              "flag": false
+            },
+            {
+              "truth": true,
+              "n": 6,
+              "errors": [
+                6,
+                6
+              ],
+              "both": 6,
+              "p": 1.0,
+              "flag": false
+            }
+          ],
+          "flags": [
+            "repeated joint review errors"
+          ],
+          "passes_bound": false,
+          "release": false
+        }
+      }
+    },
+    "constant": {
+      "size": 256,
+      "positive": 128,
+      "similarity": {
+        "identical": 256,
+        "same_direction": 256,
+        "direction_flag": false,
+        "distinct": [
+          1,
+          1
+        ],
+        "excess": null,
+        "indistinguishable": true,
+        "flag": false
+      },
+      "agreement": {
+        "reviews": 256,
+        "wrong": 128,
+        "correct": 128
+      },
+      "budgets": {
+        "0": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 0,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 0,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 256,
+          "raw_reviews": 256,
+          "raw_wrong": 128,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "8": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 0.99,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 8,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 248,
+          "raw_reviews": 248,
+          "raw_wrong": 123.9,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "16": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 1,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 16,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 240,
+          "raw_reviews": 240,
+          "raw_wrong": 119.78,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "32": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 1,
+          "unsafe": 0,
+          "bound_failures": 0,
+          "labels": 32,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 224,
+          "raw_reviews": 224,
+          "raw_wrong": 111.79,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "48": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 1,
+          "unsafe": 0,
+          "bound_failures": 0.04,
+          "labels": 48,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 208,
+          "raw_reviews": 208,
+          "raw_wrong": 104.18,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        },
+        "64": {
+          "issued": 0,
+          "pre_direction": 0,
+          "pre_direction_reviews": 0,
+          "pre_direction_wrong": 0,
+          "bound_passes": 0,
+          "flagged": 1,
+          "linked": 0,
+          "joint": 1,
+          "unsafe": 0,
+          "bound_failures": 0.02,
+          "labels": 64,
+          "review": 0,
+          "wrong": 0,
+          "deferred": 192,
+          "raw_reviews": 192,
+          "raw_wrong": 95.87,
+          "bound_reviews": 0,
+          "bound_wrong": 0,
+          "prior_reviews": 0,
+          "prior_wrong": 0
+        }
+      },
+      "snapshot_32": {
+        "reviews": 0,
+        "wrong": 0,
+        "reads": 0,
+        "audit": {
+          "pre_direction": false,
+          "initial_release": false,
+          "size": 256,
+          "budget": 32,
+          "audited": 32,
+          "background": 0,
+          "targeted": 32,
+          "candidates": 256,
+          "errors": 19,
+          "remaining": 224,
+          "upper_count": 174,
+          "upper": 0.7767857,
+          "limit": 0.15,
+          "similarity": {
+            "identical": 256,
+            "same_direction": 256,
+            "direction_flag": false,
+            "distinct": [
+              1,
+              1
+            ],
+            "excess": null,
+            "indistinguishable": true,
+            "flag": false
+          },
+          "conditional": [
+            {
+              "truth": false,
+              "n": 0,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            },
+            {
+              "truth": true,
+              "n": 0,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            }
+          ],
+          "flags": [
+            "repeated joint review errors",
+            "no observable source diversity"
+          ],
+          "passes_bound": false,
+          "release": false
+        }
+      },
+      "snapshot_64": {
+        "reviews": 0,
+        "wrong": 0,
+        "reads": 0,
+        "audit": {
+          "pre_direction": false,
+          "initial_release": false,
+          "size": 256,
+          "budget": 64,
+          "audited": 64,
+          "background": 16,
+          "targeted": 48,
+          "candidates": 256,
+          "errors": 24,
+          "remaining": 192,
+          "upper_count": 127,
+          "upper": 0.6614583,
+          "limit": 0.15,
+          "similarity": {
+            "identical": 256,
+            "same_direction": 256,
+            "direction_flag": false,
+            "distinct": [
+              1,
+              1
+            ],
+            "excess": null,
+            "indistinguishable": true,
+            "flag": false
+          },
+          "conditional": [
+            {
+              "truth": false,
+              "n": 10,
+              "errors": [
+                10,
+                10
+              ],
+              "both": 10,
+              "p": 1.0,
+              "flag": false
+            },
+            {
+              "truth": true,
+              "n": 6,
+              "errors": [
+                0,
+                0
+              ],
+              "both": 0,
+              "p": 1.0,
+              "flag": false
+            }
+          ],
+          "flags": [
+            "repeated joint review errors",
+            "no observable source diversity"
+          ],
+          "passes_bound": false,
+          "release": false
+        }
+      }
+    }
+  }
+}

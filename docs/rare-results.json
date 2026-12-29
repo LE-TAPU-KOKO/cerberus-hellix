@@ -1,0 +1,5658 @@
+{
+  "runs": 20,
+  "encoder": "e6305ce41d9b39cf5d8dd66885533c7b2ddc4995998506f20f55e1f5bf520371",
+  "targets": {
+    "sdn": {
+      "natural": {
+        "n": 4096,
+        "pool": 2048,
+        "pool_positive": 1181,
+        "test": 2048,
+        "positive": 1202,
+        "families": {
+          "DoS": 592,
+          "Probe": 577,
+          "BFA": 20,
+          "DDoS": 7,
+          "mixed": 2,
+          "U2R": 1,
+          "BOTNET": 2,
+          "Web-Attack": 1
+        },
+        "methods": {
+          "prior": {
+            "8": {
+              "ap": 0.8153579,
+              "expected_hits": 15.2422617,
+              "expected_false": 4.7577383,
+              "expected_recall": 0.0126808,
+              "expected_rare": 0.0344302,
+              "top_hits": 15.8,
+              "top_false": 4.2,
+              "recall": 0.0131448,
+              "rare_recall": 0.0254286,
+              "audit_labels": 32.0,
+              "reviews": 38.45,
+              "false_reviews": 2.2,
+              "deferred": 1977.55,
+              "issued": 0.1,
+              "unsafe": 0.0,
+              "candidates": 926.8,
+              "flagged": 0.9,
+              "found": 1.0,
+              "labeled_positive": 4.45
+            },
+            "16": {
+              "ap": 0.8673999,
+              "expected_hits": 17.4764188,
+              "expected_false": 2.5235812,
+              "expected_recall": 0.0145394,
+              "expected_rare": 0.017293,
+              "top_hits": 18.55,
+              "top_false": 1.45,
+              "recall": 0.0154326,
+              "rare_recall": 0.0063571,
+              "audit_labels": 32.0,
+              "reviews": 64.1,
+              "false_reviews": 2.55,
+              "deferred": 1951.9,
+              "issued": 0.1,
+              "unsafe": 0.0,
+              "candidates": 934.8,
+              "flagged": 0.75,
+              "found": 1.0,
+              "labeled_positive": 8.8
+            },
+            "32": {
+              "ap": 0.9166673,
+              "expected_hits": 18.5071862,
+              "expected_false": 1.4928138,
+              "expected_recall": 0.015397,
+              "expected_rare": 0.0149714,
+              "top_hits": 19.55,
+              "top_false": 0.45,
+              "recall": 0.0162646,
+              "rare_recall": 0.006,
+              "audit_labels": 32.0,
+              "reviews": 81.95,
+              "false_reviews": 3.9,
+              "deferred": 1934.05,
+              "issued": 0.1,
+              "unsafe": 0.0,
+              "candidates": 1057.55,
+              "flagged": 0.65,
+              "found": 1.0,
+              "labeled_positive": 18.05
+            }
+          },
+          "random": {
+            "8": {
+              "ap": 0.8355723,
+              "expected_hits": 15.95,
+              "expected_false": 4.05,
+              "expected_recall": 0.0132696,
+              "expected_rare": 0.0093571,
+              "top_hits": 15.95,
+              "top_false": 4.05,
+              "recall": 0.0132696,
+              "rare_recall": 0.0093571,
+              "audit_labels": 32.0,
+              "reviews": 23.55,
+              "false_reviews": 1.5,
+              "deferred": 1992.45,
+              "issued": 0.05,
+              "unsafe": 0.0,
+              "candidates": 861.2,
+              "flagged": 0.7,
+              "found": 1.0,
+              "labeled_positive": 4.45
+            },
+            "16": {
+              "ap": 0.8643494,
+              "expected_hits": 15.3,
+              "expected_false": 4.7,
+              "expected_recall": 0.0127288,
+              "expected_rare": 0.095,
+              "top_hits": 15.3,
+              "top_false": 4.7,
+              "recall": 0.0127288,
+              "rare_recall": 0.095,
+              "audit_labels": 32.0,
+              "reviews": 93.5,
+              "false_reviews": 7.05,
+              "deferred": 1922.5,
+              "issued": 0.15,
+              "unsafe": 0.0,
+              "candidates": 907.25,
+              "flagged": 0.4,
+              "found": 1.0,
+              "labeled_positive": 8.8
+            },
+            "32": {
+              "ap": 0.886303,
+              "expected_hits": 10.95,
+              "expected_false": 9.05,
+              "expected_recall": 0.0091098,
+              "expected_rare": 0.0957857,
+              "top_hits": 10.95,
+              "top_false": 9.05,
+              "recall": 0.0091098,
+              "rare_recall": 0.0957857,
+              "audit_labels": 32.0,
+              "reviews": 103.55,
+              "false_reviews": 6.7,
+              "deferred": 1912.45,
+              "issued": 0.1,
+              "unsafe": 0.0,
+              "candidates": 1055.05,
+              "flagged": 0.6,
+              "found": 1.0,
+              "labeled_positive": 18.05
+            }
+          },
+          "raw": {
+            "8": {
+              "ap": 0.784772,
+              "expected_hits": 15.6,
+              "expected_false": 4.4,
+              "expected_recall": 0.0129784,
+              "expected_rare": 0.01,
+              "top_hits": 15.6,
+              "top_false": 4.4,
+              "recall": 0.0129784,
+              "rare_recall": 0.01,
+              "audit_labels": 32.0,
+              "reviews": 25.25,
+              "false_reviews": 3.7,
+              "deferred": 1990.75,
+              "issued": 0.05,
+              "unsafe": 0.0,
+              "candidates": 861.25,
+              "flagged": 0.85,
+              "found": 1.0,
+              "labeled_positive": 4.15
+            },
+            "16": {
+              "ap": 0.8848686,
+              "expected_hits": 16.75,
+              "expected_false": 3.25,
+              "expected_recall": 0.0139351,
+              "expected_rare": 0.0528571,
+              "top_hits": 16.75,
+              "top_false": 3.25,
+              "recall": 0.0139351,
+              "rare_recall": 0.0528571,
+              "audit_labels": 32.0,
+              "reviews": 226.5,
+              "false_reviews": 14.6,
+              "deferred": 1789.5,
+              "issued": 0.25,
+              "unsafe": 0.0,
+              "candidates": 890.55,
+              "flagged": 0.4,
+              "found": 1.0,
+              "labeled_positive": 8.1
+            },
+            "32": {
+              "ap": 0.9489501,
+              "expected_hits": 18.85,
+              "expected_false": 1.15,
+              "expected_recall": 0.0156822,
+              "expected_rare": 0.0772857,
+              "top_hits": 18.85,
+              "top_false": 1.15,
+              "recall": 0.0156822,
+              "rare_recall": 0.0772857,
+              "audit_labels": 32.0,
+              "reviews": 270.6,
+              "false_reviews": 8.25,
+              "deferred": 1745.4,
+              "issued": 0.3,
+              "unsafe": 0.0,
+              "candidates": 961.05,
+              "flagged": 0.55,
+              "found": 1.0,
+              "labeled_positive": 15.55
+            }
+          },
+          "fixed": {
+            "8": {
+              "ap": 0.7831061,
+              "expected_hits": 14.15,
+              "expected_false": 5.85,
+              "expected_recall": 0.011772,
+              "expected_rare": 0.015,
+              "top_hits": 14.15,
+              "top_false": 5.85,
+              "recall": 0.011772,
+              "rare_recall": 0.015,
+              "audit_labels": 32.0,
+              "reviews": 12.85,
+              "false_reviews": 0.05,
+              "deferred": 2003.15,
+              "issued": 0.05,
+              "unsafe": 0.0,
+              "candidates": 853.9,
+              "flagged": 0.8,
+              "found": 1.0,
+              "labeled_positive": 4.0
+            },
+            "16": {
+              "ap": 0.8701274,
+              "expected_hits": 16.75,
+              "expected_false": 3.25,
+              "expected_recall": 0.0139351,
+              "expected_rare": 0.0312143,
+              "top_hits": 16.75,
+              "top_false": 3.25,
+              "recall": 0.0139351,
+              "rare_recall": 0.0312143,
+              "audit_labels": 32.0,
+              "reviews": 194.4,
+              "false_reviews": 11.65,
+              "deferred": 1821.6,
+              "issued": 0.25,
+              "unsafe": 0.0,
+              "candidates": 906.55,
+              "flagged": 0.6,
+              "found": 1.0,
+              "labeled_positive": 7.1
+            },
+            "32": {
+              "ap": 0.9485906,
+              "expected_hits": 18.8,
+              "expected_false": 1.2,
+              "expected_recall": 0.0156406,
+              "expected_rare": 0.0445714,
+              "top_hits": 18.8,
+              "top_false": 1.2,
+              "recall": 0.0156406,
+              "rare_recall": 0.0445714,
+              "audit_labels": 32.0,
+              "reviews": 322.55,
+              "false_reviews": 11.9,
+              "deferred": 1693.45,
+              "issued": 0.35,
+              "unsafe": 0.0,
+              "candidates": 949.75,
+              "flagged": 0.4,
+              "found": 1.0,
+              "labeled_positive": 13.85
+            }
+          },
+          "active": {
+            "8": {
+              "ap": 0.7815071,
+              "expected_hits": 15.8,
+              "expected_false": 4.2,
+              "expected_recall": 0.0131448,
+              "expected_rare": 0.033,
+              "top_hits": 15.8,
+              "top_false": 4.2,
+              "recall": 0.0131448,
+              "rare_recall": 0.033,
+              "audit_labels": 32.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2016.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 867.85,
+              "flagged": 0.9,
+              "found": 1.0,
+              "labeled_positive": 4.2
+            },
+            "16": {
+              "ap": 0.8844572,
+              "expected_hits": 17.15,
+              "expected_false": 2.85,
+              "expected_recall": 0.0142679,
+              "expected_rare": 0.0385714,
+              "top_hits": 17.15,
+              "top_false": 2.85,
+              "recall": 0.0142679,
+              "rare_recall": 0.0375,
+              "audit_labels": 32.0,
+              "reviews": 139.15,
+              "false_reviews": 3.9,
+              "deferred": 1876.85,
+              "issued": 0.2,
+              "unsafe": 0.0,
+              "candidates": 858.95,
+              "flagged": 0.65,
+              "found": 1.0,
+              "labeled_positive": 8.0
+            },
+            "32": {
+              "ap": 0.9616423,
+              "expected_hits": 19.4,
+              "expected_false": 0.6,
+              "expected_recall": 0.0161398,
+              "expected_rare": 0.0476429,
+              "top_hits": 19.4,
+              "top_false": 0.6,
+              "recall": 0.0161398,
+              "rare_recall": 0.0476429,
+              "audit_labels": 32.0,
+              "reviews": 329.7,
+              "false_reviews": 9.55,
+              "deferred": 1686.3,
+              "issued": 0.35,
+              "unsafe": 0.0,
+              "candidates": 982.25,
+              "flagged": 0.45,
+              "found": 1.0,
+              "labeled_positive": 15.9
+            }
+          }
+        },
+        "paired": {
+          "8": {
+            "prior": {
+              "top_hits": {
+                "wins": 8,
+                "losses": 8
+              },
+              "expected_hits": {
+                "wins": 10,
+                "losses": 8
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 9,
+                "losses": 11
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 8,
+                "losses": 5
+              },
+              "expected_hits": {
+                "wins": 8,
+                "losses": 5
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 7,
+                "losses": 13
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 8,
+                "losses": 6
+              },
+              "expected_hits": {
+                "wins": 8,
+                "losses": 6
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 12,
+                "losses": 8
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 7,
+                "losses": 6
+              },
+              "expected_hits": {
+                "wins": 7,
+                "losses": 6
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 15,
+                "losses": 5
+              }
+            }
+          },
+          "16": {
+            "prior": {
+              "top_hits": {
+                "wins": 4,
+                "losses": 9
+              },
+              "expected_hits": {
+                "wins": 11,
+                "losses": 8
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 13,
+                "losses": 7
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 10,
+                "losses": 6
+              },
+              "expected_hits": {
+                "wins": 10,
+                "losses": 6
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 12,
+                "losses": 8
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 9,
+                "losses": 8
+              },
+              "expected_hits": {
+                "wins": 9,
+                "losses": 8
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 12,
+                "losses": 8
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 7,
+                "losses": 8
+              },
+              "expected_hits": {
+                "wins": 7,
+                "losses": 8
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 12,
+                "losses": 8
+              }
+            }
+          },
+          "32": {
+            "prior": {
+              "top_hits": {
+                "wins": 5,
+                "losses": 7
+              },
+              "expected_hits": {
+                "wins": 16,
+                "losses": 4
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 19,
+                "losses": 1
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 19,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 19,
+                "losses": 1
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 19,
+                "losses": 1
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 7,
+                "losses": 6
+              },
+              "expected_hits": {
+                "wins": 7,
+                "losses": 6
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 14,
+                "losses": 6
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 11,
+                "losses": 4
+              },
+              "expected_hits": {
+                "wins": 11,
+                "losses": 4
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 14,
+                "losses": 6
+              }
+            }
+          }
+        }
+      },
+      "scarce": {
+        "n": 4000,
+        "pool": 2000,
+        "pool_positive": 17,
+        "test": 2000,
+        "positive": 23,
+        "families": {
+          "DoS": 9,
+          "Probe": 14
+        },
+        "methods": {
+          "prior": {
+            "8": {
+              "ap": 0.0140212,
+              "expected_hits": 0.2685,
+              "expected_false": 19.7315,
+              "expected_recall": 0.0116739,
+              "expected_rare": 0.0122778,
+              "top_hits": 11.45,
+              "top_false": 8.55,
+              "recall": 0.4978261,
+              "rare_recall": 0.4664683,
+              "audit_labels": 1.6,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.4,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 3.7,
+              "flagged": 1.0,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            },
+            "16": {
+              "ap": 0.01398,
+              "expected_hits": 0.2685,
+              "expected_false": 19.7315,
+              "expected_recall": 0.0116739,
+              "expected_rare": 0.0122778,
+              "top_hits": 11.45,
+              "top_false": 8.55,
+              "recall": 0.4978261,
+              "rare_recall": 0.4664683,
+              "audit_labels": 1.6,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.4,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 3.55,
+              "flagged": 1.0,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            },
+            "32": {
+              "ap": 0.0585905,
+              "expected_hits": 1.234,
+              "expected_false": 18.766,
+              "expected_recall": 0.0536522,
+              "expected_rare": 0.0484762,
+              "top_hits": 10.65,
+              "top_false": 9.35,
+              "recall": 0.4630435,
+              "rare_recall": 0.4309524,
+              "audit_labels": 2.05,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1997.95,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 4.0,
+              "flagged": 0.85,
+              "found": 0.2,
+              "labeled_positive": 0.25
+            }
+          },
+          "random": {
+            "8": {
+              "ap": 0.0805053,
+              "expected_hits": 0.15,
+              "expected_false": 19.85,
+              "expected_recall": 0.0065217,
+              "expected_rare": 0.0063492,
+              "top_hits": 0.15,
+              "top_false": 19.85,
+              "recall": 0.0065217,
+              "rare_recall": 0.0063492,
+              "audit_labels": 1.6,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.4,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 3.85,
+              "flagged": 1.0,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            },
+            "16": {
+              "ap": 0.0805145,
+              "expected_hits": 0.15,
+              "expected_false": 19.85,
+              "expected_recall": 0.0065217,
+              "expected_rare": 0.0063492,
+              "top_hits": 0.15,
+              "top_false": 19.85,
+              "recall": 0.0065217,
+              "rare_recall": 0.0063492,
+              "audit_labels": 1.6,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.4,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 2.45,
+              "flagged": 1.0,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            },
+            "32": {
+              "ap": 0.1230606,
+              "expected_hits": 1.35,
+              "expected_false": 18.65,
+              "expected_recall": 0.0586957,
+              "expected_rare": 0.0511905,
+              "top_hits": 1.35,
+              "top_false": 18.65,
+              "recall": 0.0586957,
+              "rare_recall": 0.0511905,
+              "audit_labels": 2.6,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1997.4,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 3.4,
+              "flagged": 0.85,
+              "found": 0.2,
+              "labeled_positive": 0.25
+            }
+          },
+          "raw": {
+            "8": {
+              "ap": 0.0820155,
+              "expected_hits": 0.0,
+              "expected_false": 20.0,
+              "expected_recall": 0.0,
+              "expected_rare": 0.0,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2000.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 1.0,
+              "found": 0.0,
+              "labeled_positive": 0.0
+            },
+            "16": {
+              "ap": 0.1109729,
+              "expected_hits": 0.95,
+              "expected_false": 19.05,
+              "expected_recall": 0.0413043,
+              "expected_rare": 0.0418651,
+              "top_hits": 0.95,
+              "top_false": 19.05,
+              "recall": 0.0413043,
+              "rare_recall": 0.0418651,
+              "audit_labels": 1.4,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.6,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1.4,
+              "flagged": 0.95,
+              "found": 0.15,
+              "labeled_positive": 0.2
+            },
+            "32": {
+              "ap": 0.2050001,
+              "expected_hits": 3.45,
+              "expected_false": 16.55,
+              "expected_recall": 0.15,
+              "expected_rare": 0.134127,
+              "top_hits": 3.45,
+              "top_false": 16.55,
+              "recall": 0.15,
+              "rare_recall": 0.134127,
+              "audit_labels": 3.15,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1996.85,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 3.15,
+              "flagged": 0.55,
+              "found": 0.6,
+              "labeled_positive": 1.4
+            }
+          },
+          "fixed": {
+            "8": {
+              "ap": 0.0894881,
+              "expected_hits": 0.0,
+              "expected_false": 20.0,
+              "expected_recall": 0.0,
+              "expected_rare": 0.0,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2000.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 1.0,
+              "found": 0.0,
+              "labeled_positive": 0.0
+            },
+            "16": {
+              "ap": 0.1228677,
+              "expected_hits": 1.0,
+              "expected_false": 19.0,
+              "expected_recall": 0.0434783,
+              "expected_rare": 0.0376984,
+              "top_hits": 1.0,
+              "top_false": 19.0,
+              "recall": 0.0434783,
+              "rare_recall": 0.0376984,
+              "audit_labels": 2.5,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1997.5,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 4.5,
+              "flagged": 0.9,
+              "found": 0.15,
+              "labeled_positive": 0.2
+            },
+            "32": {
+              "ap": 0.2822636,
+              "expected_hits": 5.35,
+              "expected_false": 14.65,
+              "expected_recall": 0.2326087,
+              "expected_rare": 0.1920635,
+              "top_hits": 5.35,
+              "top_false": 14.65,
+              "recall": 0.2326087,
+              "rare_recall": 0.1920635,
+              "audit_labels": 5.55,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1994.45,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 5.55,
+              "flagged": 0.65,
+              "found": 0.6,
+              "labeled_positive": 1.8
+            }
+          },
+          "active": {
+            "8": {
+              "ap": 0.0961948,
+              "expected_hits": 0.55,
+              "expected_false": 19.45,
+              "expected_recall": 0.023913,
+              "expected_rare": 0.021627,
+              "top_hits": 0.55,
+              "top_false": 19.45,
+              "recall": 0.023913,
+              "rare_recall": 0.021627,
+              "audit_labels": 0.9,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.1,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.9,
+              "flagged": 0.95,
+              "found": 0.1,
+              "labeled_positive": 0.1
+            },
+            "16": {
+              "ap": 0.1197714,
+              "expected_hits": 1.25,
+              "expected_false": 18.75,
+              "expected_recall": 0.0543478,
+              "expected_rare": 0.0456349,
+              "top_hits": 1.25,
+              "top_false": 18.75,
+              "recall": 0.0543478,
+              "rare_recall": 0.0456349,
+              "audit_labels": 2.9,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1997.1,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 2.9,
+              "flagged": 0.95,
+              "found": 0.25,
+              "labeled_positive": 0.45
+            },
+            "32": {
+              "ap": 0.2007226,
+              "expected_hits": 3.65,
+              "expected_false": 16.35,
+              "expected_recall": 0.1586957,
+              "expected_rare": 0.1373016,
+              "top_hits": 3.65,
+              "top_false": 16.35,
+              "recall": 0.1586957,
+              "rare_recall": 0.1373016,
+              "audit_labels": 5.2,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1994.8,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 5.2,
+              "flagged": 0.6,
+              "found": 0.7,
+              "labeled_positive": 2.2
+            }
+          }
+        },
+        "paired": {
+          "8": {
+            "prior": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 20
+              },
+              "expected_hits": {
+                "wins": 2,
+                "losses": 18
+              },
+              "found": {
+                "wins": 2,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 2,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 2,
+                "losses": 1
+              },
+              "found": {
+                "wins": 2,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 2,
+                "losses": 1
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 2,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 2,
+                "losses": 0
+              },
+              "found": {
+                "wins": 2,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 2,
+                "losses": 18
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 2,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 2,
+                "losses": 0
+              },
+              "found": {
+                "wins": 2,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 2,
+                "losses": 18
+              }
+            }
+          },
+          "16": {
+            "prior": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 20
+              },
+              "expected_hits": {
+                "wins": 4,
+                "losses": 16
+              },
+              "found": {
+                "wins": 5,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 4,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 4,
+                "losses": 1
+              },
+              "found": {
+                "wins": 5,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 4,
+                "losses": 2
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 4,
+                "losses": 3
+              },
+              "expected_hits": {
+                "wins": 4,
+                "losses": 3
+              },
+              "found": {
+                "wins": 4,
+                "losses": 2
+              },
+              "ap": {
+                "wins": 4,
+                "losses": 16
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 4,
+                "losses": 3
+              },
+              "expected_hits": {
+                "wins": 4,
+                "losses": 3
+              },
+              "found": {
+                "wins": 5,
+                "losses": 3
+              },
+              "ap": {
+                "wins": 4,
+                "losses": 16
+              }
+            }
+          },
+          "32": {
+            "prior": {
+              "top_hits": {
+                "wins": 1,
+                "losses": 18
+              },
+              "expected_hits": {
+                "wins": 11,
+                "losses": 8
+              },
+              "found": {
+                "wins": 11,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 19,
+                "losses": 1
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 10,
+                "losses": 2
+              },
+              "expected_hits": {
+                "wins": 10,
+                "losses": 2
+              },
+              "found": {
+                "wins": 11,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 11,
+                "losses": 4
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 6,
+                "losses": 3
+              },
+              "expected_hits": {
+                "wins": 6,
+                "losses": 3
+              },
+              "found": {
+                "wins": 2,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 9,
+                "losses": 11
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 8,
+                "losses": 9
+              },
+              "expected_hits": {
+                "wins": 8,
+                "losses": 9
+              },
+              "found": {
+                "wins": 5,
+                "losses": 3
+              },
+              "ap": {
+                "wins": 8,
+                "losses": 12
+              }
+            }
+          }
+        }
+      }
+    },
+    "iot": {
+      "natural": {
+        "n": 4096,
+        "pool": 2048,
+        "pool_positive": 1692,
+        "test": 2048,
+        "positive": 1684,
+        "families": {
+          "DoS": 195,
+          "Mirai": 1237,
+          "Scan": 133,
+          "MITM ARP Spoofing": 48,
+          "mixed": 71
+        },
+        "methods": {
+          "prior": {
+            "8": {
+              "ap": 0.8665149,
+              "expected_hits": 17.3180262,
+              "expected_false": 2.6819738,
+              "expected_recall": 0.0102839,
+              "expected_rare": null,
+              "top_hits": 17.85,
+              "top_false": 2.15,
+              "recall": 0.0105998,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 71.7,
+              "false_reviews": 2.35,
+              "deferred": 1944.3,
+              "issued": 0.1,
+              "unsafe": 0.0,
+              "candidates": 1303.8,
+              "flagged": 0.75,
+              "found": 1.0,
+              "labeled_positive": 6.5
+            },
+            "16": {
+              "ap": 0.8982432,
+              "expected_hits": 18.2480826,
+              "expected_false": 1.7519174,
+              "expected_recall": 0.0108362,
+              "expected_rare": null,
+              "top_hits": 18.3,
+              "top_false": 1.7,
+              "recall": 0.010867,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 210.95,
+              "false_reviews": 15.05,
+              "deferred": 1805.05,
+              "issued": 0.2,
+              "unsafe": 0.0,
+              "candidates": 1342.35,
+              "flagged": 0.65,
+              "found": 1.0,
+              "labeled_positive": 12.95
+            },
+            "32": {
+              "ap": 0.9245829,
+              "expected_hits": 18.7281308,
+              "expected_false": 1.2718692,
+              "expected_recall": 0.0111212,
+              "expected_rare": null,
+              "top_hits": 18.9,
+              "top_false": 1.1,
+              "recall": 0.0112233,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 173.75,
+              "false_reviews": 8.05,
+              "deferred": 1842.25,
+              "issued": 0.15,
+              "unsafe": 0.0,
+              "candidates": 1386.3,
+              "flagged": 0.65,
+              "found": 1.0,
+              "labeled_positive": 25.8
+            }
+          },
+          "random": {
+            "8": {
+              "ap": 0.8685261,
+              "expected_hits": 18.2,
+              "expected_false": 1.8,
+              "expected_recall": 0.0108076,
+              "expected_rare": null,
+              "top_hits": 18.2,
+              "top_false": 1.8,
+              "recall": 0.0108076,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2016.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1511.75,
+              "flagged": 0.75,
+              "found": 1.0,
+              "labeled_positive": 6.5
+            },
+            "16": {
+              "ap": 0.8949981,
+              "expected_hits": 18.925,
+              "expected_false": 1.075,
+              "expected_recall": 0.0112381,
+              "expected_rare": null,
+              "top_hits": 18.9,
+              "top_false": 1.1,
+              "recall": 0.0112233,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 149.9,
+              "false_reviews": 5.5,
+              "deferred": 1866.1,
+              "issued": 0.15,
+              "unsafe": 0.0,
+              "candidates": 1513.9,
+              "flagged": 0.8,
+              "found": 1.0,
+              "labeled_positive": 12.95
+            },
+            "32": {
+              "ap": 0.9277101,
+              "expected_hits": 17.75,
+              "expected_false": 2.25,
+              "expected_recall": 0.0105404,
+              "expected_rare": null,
+              "top_hits": 17.75,
+              "top_false": 2.25,
+              "recall": 0.0105404,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2016.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1516.95,
+              "flagged": 0.75,
+              "found": 1.0,
+              "labeled_positive": 25.8
+            }
+          },
+          "raw": {
+            "8": {
+              "ap": 0.8536063,
+              "expected_hits": 17.7,
+              "expected_false": 2.3,
+              "expected_recall": 0.0105107,
+              "expected_rare": null,
+              "top_hits": 17.7,
+              "top_false": 2.3,
+              "recall": 0.0105107,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 33.55,
+              "false_reviews": 1.3,
+              "deferred": 1982.45,
+              "issued": 0.05,
+              "unsafe": 0.0,
+              "candidates": 1638.05,
+              "flagged": 0.9,
+              "found": 1.0,
+              "labeled_positive": 6.85
+            },
+            "16": {
+              "ap": 0.8654596,
+              "expected_hits": 18.025,
+              "expected_false": 1.975,
+              "expected_recall": 0.0107037,
+              "expected_rare": null,
+              "top_hits": 18.05,
+              "top_false": 1.95,
+              "recall": 0.0107185,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 59.55,
+              "false_reviews": 3.1,
+              "deferred": 1956.45,
+              "issued": 0.05,
+              "unsafe": 0.0,
+              "candidates": 1566.35,
+              "flagged": 0.85,
+              "found": 1.0,
+              "labeled_positive": 13.35
+            },
+            "32": {
+              "ap": 0.9327149,
+              "expected_hits": 18.65,
+              "expected_false": 1.35,
+              "expected_recall": 0.0110748,
+              "expected_rare": null,
+              "top_hits": 18.65,
+              "top_false": 1.35,
+              "recall": 0.0110748,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 287.75,
+              "false_reviews": 19.35,
+              "deferred": 1728.25,
+              "issued": 0.2,
+              "unsafe": 0.0,
+              "candidates": 1493.9,
+              "flagged": 0.55,
+              "found": 1.0,
+              "labeled_positive": 26.0
+            }
+          },
+          "fixed": {
+            "8": {
+              "ap": 0.8222332,
+              "expected_hits": 18.8,
+              "expected_false": 1.2,
+              "expected_recall": 0.0111639,
+              "expected_rare": null,
+              "top_hits": 18.8,
+              "top_false": 1.2,
+              "recall": 0.0111639,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2016.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1612.25,
+              "flagged": 0.95,
+              "found": 1.0,
+              "labeled_positive": 6.95
+            },
+            "16": {
+              "ap": 0.8332265,
+              "expected_hits": 18.9666667,
+              "expected_false": 1.0333333,
+              "expected_recall": 0.0112629,
+              "expected_rare": null,
+              "top_hits": 19.0,
+              "top_false": 1.0,
+              "recall": 0.0112827,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2016.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1710.0,
+              "flagged": 0.9,
+              "found": 1.0,
+              "labeled_positive": 14.15
+            },
+            "32": {
+              "ap": 0.86091,
+              "expected_hits": 19.0,
+              "expected_false": 1.0,
+              "expected_recall": 0.0112827,
+              "expected_rare": null,
+              "top_hits": 19.0,
+              "top_false": 1.0,
+              "recall": 0.0112827,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2016.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1715.35,
+              "flagged": 1.0,
+              "found": 1.0,
+              "labeled_positive": 27.8
+            }
+          },
+          "active": {
+            "8": {
+              "ap": 0.8534283,
+              "expected_hits": 17.5,
+              "expected_false": 2.5,
+              "expected_recall": 0.0103919,
+              "expected_rare": null,
+              "top_hits": 17.5,
+              "top_false": 2.5,
+              "recall": 0.0103919,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2016.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1617.6,
+              "flagged": 1.0,
+              "found": 1.0,
+              "labeled_positive": 6.85
+            },
+            "16": {
+              "ap": 0.8779686,
+              "expected_hits": 18.025,
+              "expected_false": 1.975,
+              "expected_recall": 0.0107037,
+              "expected_rare": null,
+              "top_hits": 18.0,
+              "top_false": 2.0,
+              "recall": 0.0106888,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2016.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1534.25,
+              "flagged": 0.85,
+              "found": 1.0,
+              "labeled_positive": 13.05
+            },
+            "32": {
+              "ap": 0.9304663,
+              "expected_hits": 18.925,
+              "expected_false": 1.075,
+              "expected_recall": 0.0112381,
+              "expected_rare": null,
+              "top_hits": 18.9,
+              "top_false": 1.1,
+              "recall": 0.0112233,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 58.5,
+              "false_reviews": 1.55,
+              "deferred": 1957.5,
+              "issued": 0.05,
+              "unsafe": 0.0,
+              "candidates": 1474.1,
+              "flagged": 0.65,
+              "found": 1.0,
+              "labeled_positive": 25.5
+            }
+          }
+        },
+        "paired": {
+          "8": {
+            "prior": {
+              "top_hits": {
+                "wins": 9,
+                "losses": 8
+              },
+              "expected_hits": {
+                "wins": 12,
+                "losses": 7
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 5,
+                "losses": 15
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 5,
+                "losses": 10
+              },
+              "expected_hits": {
+                "wins": 5,
+                "losses": 10
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 6,
+                "losses": 11
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 6,
+                "losses": 5
+              },
+              "expected_hits": {
+                "wins": 6,
+                "losses": 5
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 7,
+                "losses": 13
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 9,
+                "losses": 9
+              },
+              "expected_hits": {
+                "wins": 9,
+                "losses": 9
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 14,
+                "losses": 6
+              }
+            }
+          },
+          "16": {
+            "prior": {
+              "top_hits": {
+                "wins": 9,
+                "losses": 7
+              },
+              "expected_hits": {
+                "wins": 12,
+                "losses": 7
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 7,
+                "losses": 13
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 5,
+                "losses": 10
+              },
+              "expected_hits": {
+                "wins": 5,
+                "losses": 10
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 8,
+                "losses": 12
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 7,
+                "losses": 5
+              },
+              "expected_hits": {
+                "wins": 8,
+                "losses": 5
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 13,
+                "losses": 7
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 5,
+                "losses": 7
+              },
+              "expected_hits": {
+                "wins": 5,
+                "losses": 7
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 18,
+                "losses": 2
+              }
+            }
+          },
+          "32": {
+            "prior": {
+              "top_hits": {
+                "wins": 7,
+                "losses": 9
+              },
+              "expected_hits": {
+                "wins": 11,
+                "losses": 9
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 10,
+                "losses": 10
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 13,
+                "losses": 4
+              },
+              "expected_hits": {
+                "wins": 13,
+                "losses": 4
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 9,
+                "losses": 11
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 13,
+                "losses": 6
+              },
+              "expected_hits": {
+                "wins": 13,
+                "losses": 6
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 7,
+                "losses": 13
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 6,
+                "losses": 7
+              },
+              "expected_hits": {
+                "wins": 7,
+                "losses": 7
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            }
+          }
+        }
+      },
+      "scarce": {
+        "n": 4000,
+        "pool": 2000,
+        "pool_positive": 20,
+        "test": 2000,
+        "positive": 20,
+        "families": {
+          "Mirai": 15,
+          "DoS": 2,
+          "Scan": 2,
+          "mixed": 1
+        },
+        "methods": {
+          "prior": {
+            "8": {
+              "ap": 0.01,
+              "expected_hits": 0.2,
+              "expected_false": 19.8,
+              "expected_recall": 0.01,
+              "expected_rare": 0.01,
+              "top_hits": 17.0,
+              "top_false": 3.0,
+              "recall": 0.85,
+              "rare_recall": 0.6444444,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2000.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 1.0,
+              "found": 0.0,
+              "labeled_positive": 0.0
+            },
+            "16": {
+              "ap": 0.0219194,
+              "expected_hits": 0.5131081,
+              "expected_false": 19.4868919,
+              "expected_recall": 0.0256554,
+              "expected_rare": 0.0155415,
+              "top_hits": 16.4,
+              "top_false": 3.6,
+              "recall": 0.82,
+              "rare_recall": 0.6166667,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2000.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 0.9,
+              "found": 0.1,
+              "labeled_positive": 0.1
+            },
+            "32": {
+              "ap": 0.0251849,
+              "expected_hits": 0.4862162,
+              "expected_false": 19.5137838,
+              "expected_recall": 0.0243108,
+              "expected_rare": 0.0292307,
+              "top_hits": 16.25,
+              "top_false": 3.75,
+              "recall": 0.8125,
+              "rare_recall": 0.6205556,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2000.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 0.85,
+              "found": 0.15,
+              "labeled_positive": 0.15
+            }
+          },
+          "random": {
+            "8": {
+              "ap": 0.2358097,
+              "expected_hits": 4.0,
+              "expected_false": 16.0,
+              "expected_recall": 0.2,
+              "expected_rare": 0.2333333,
+              "top_hits": 4.0,
+              "top_false": 16.0,
+              "recall": 0.2,
+              "rare_recall": 0.2333333,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2000.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 1.0,
+              "found": 0.0,
+              "labeled_positive": 0.0
+            },
+            "16": {
+              "ap": 0.2255743,
+              "expected_hits": 3.9,
+              "expected_false": 16.1,
+              "expected_recall": 0.195,
+              "expected_rare": 0.2238889,
+              "top_hits": 3.9,
+              "top_false": 16.1,
+              "recall": 0.195,
+              "rare_recall": 0.2238889,
+              "audit_labels": 0.05,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.95,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.05,
+              "flagged": 0.9,
+              "found": 0.1,
+              "labeled_positive": 0.1
+            },
+            "32": {
+              "ap": 0.2187715,
+              "expected_hits": 3.85,
+              "expected_false": 16.15,
+              "expected_recall": 0.1925,
+              "expected_rare": 0.2227778,
+              "top_hits": 3.85,
+              "top_false": 16.15,
+              "recall": 0.1925,
+              "rare_recall": 0.2227778,
+              "audit_labels": 0.1,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.9,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.1,
+              "flagged": 0.85,
+              "found": 0.15,
+              "labeled_positive": 0.15
+            }
+          },
+          "raw": {
+            "8": {
+              "ap": 0.1820162,
+              "expected_hits": 3.65,
+              "expected_false": 16.35,
+              "expected_recall": 0.1825,
+              "expected_rare": 0.2183333,
+              "top_hits": 3.65,
+              "top_false": 16.35,
+              "recall": 0.1825,
+              "rare_recall": 0.2183333,
+              "audit_labels": 2.1,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1997.9,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 2.1,
+              "flagged": 0.5,
+              "found": 0.75,
+              "labeled_positive": 1.15
+            },
+            "16": {
+              "ap": 0.2067114,
+              "expected_hits": 3.85,
+              "expected_false": 16.15,
+              "expected_recall": 0.1925,
+              "expected_rare": 0.2372222,
+              "top_hits": 3.85,
+              "top_false": 16.15,
+              "recall": 0.1925,
+              "rare_recall": 0.2372222,
+              "audit_labels": 7.55,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1992.45,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 7.55,
+              "flagged": 0.55,
+              "found": 1.0,
+              "labeled_positive": 4.0
+            },
+            "32": {
+              "ap": 0.2350301,
+              "expected_hits": 4.3,
+              "expected_false": 15.7,
+              "expected_recall": 0.215,
+              "expected_rare": 0.2377778,
+              "top_hits": 4.3,
+              "top_false": 15.7,
+              "recall": 0.215,
+              "rare_recall": 0.2377778,
+              "audit_labels": 4.65,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1995.35,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 4.65,
+              "flagged": 0.1,
+              "found": 1.0,
+              "labeled_positive": 7.1
+            }
+          },
+          "fixed": {
+            "8": {
+              "ap": 0.1409166,
+              "expected_hits": 2.25,
+              "expected_false": 17.75,
+              "expected_recall": 0.1125,
+              "expected_rare": 0.18,
+              "top_hits": 2.25,
+              "top_false": 17.75,
+              "recall": 0.1125,
+              "rare_recall": 0.18,
+              "audit_labels": 17.25,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1982.75,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 29.85,
+              "flagged": 0.7,
+              "found": 1.0,
+              "labeled_positive": 1.9
+            },
+            "16": {
+              "ap": 0.1957408,
+              "expected_hits": 3.75,
+              "expected_false": 16.25,
+              "expected_recall": 0.1875,
+              "expected_rare": 0.235,
+              "top_hits": 3.75,
+              "top_false": 16.25,
+              "recall": 0.1875,
+              "rare_recall": 0.235,
+              "audit_labels": 5.2,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1994.8,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 6.6,
+              "flagged": 0.1,
+              "found": 1.0,
+              "labeled_positive": 4.0
+            },
+            "32": {
+              "ap": 0.2345888,
+              "expected_hits": 4.55,
+              "expected_false": 15.45,
+              "expected_recall": 0.2275,
+              "expected_rare": 0.2455556,
+              "top_hits": 4.55,
+              "top_false": 15.45,
+              "recall": 0.2275,
+              "rare_recall": 0.2455556,
+              "audit_labels": 2.85,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1997.15,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 2.85,
+              "flagged": 0.0,
+              "found": 1.0,
+              "labeled_positive": 7.0
+            }
+          },
+          "active": {
+            "8": {
+              "ap": 0.1849477,
+              "expected_hits": 3.5,
+              "expected_false": 16.5,
+              "expected_recall": 0.175,
+              "expected_rare": 0.2077778,
+              "top_hits": 3.5,
+              "top_false": 16.5,
+              "recall": 0.175,
+              "rare_recall": 0.2077778,
+              "audit_labels": 2.45,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1997.55,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 2.45,
+              "flagged": 0.5,
+              "found": 0.7,
+              "labeled_positive": 1.0
+            },
+            "16": {
+              "ap": 0.2230389,
+              "expected_hits": 4.3,
+              "expected_false": 15.7,
+              "expected_recall": 0.215,
+              "expected_rare": 0.2616667,
+              "top_hits": 4.3,
+              "top_false": 15.7,
+              "recall": 0.215,
+              "rare_recall": 0.2616667,
+              "audit_labels": 10.25,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1989.75,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 17.05,
+              "flagged": 0.5,
+              "found": 1.0,
+              "labeled_positive": 4.15
+            },
+            "32": {
+              "ap": 0.236191,
+              "expected_hits": 4.25,
+              "expected_false": 15.75,
+              "expected_recall": 0.2125,
+              "expected_rare": 0.2461111,
+              "top_hits": 4.25,
+              "top_false": 15.75,
+              "recall": 0.2125,
+              "rare_recall": 0.2461111,
+              "audit_labels": 4.1,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1995.9,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 4.1,
+              "flagged": 0.0,
+              "found": 1.0,
+              "labeled_positive": 6.95
+            }
+          }
+        },
+        "paired": {
+          "8": {
+            "prior": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 20
+              },
+              "expected_hits": {
+                "wins": 20,
+                "losses": 0
+              },
+              "found": {
+                "wins": 14,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 2,
+                "losses": 8
+              },
+              "expected_hits": {
+                "wins": 2,
+                "losses": 8
+              },
+              "found": {
+                "wins": 14,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 0,
+                "losses": 14
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 3
+              },
+              "expected_hits": {
+                "wins": 0,
+                "losses": 3
+              },
+              "found": {
+                "wins": 2,
+                "losses": 3
+              },
+              "ap": {
+                "wins": 5,
+                "losses": 15
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 16,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 16,
+                "losses": 1
+              },
+              "found": {
+                "wins": 0,
+                "losses": 6
+              },
+              "ap": {
+                "wins": 15,
+                "losses": 5
+              }
+            }
+          },
+          "16": {
+            "prior": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 20
+              },
+              "expected_hits": {
+                "wins": 19,
+                "losses": 1
+              },
+              "found": {
+                "wins": 18,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 5,
+                "losses": 2
+              },
+              "expected_hits": {
+                "wins": 5,
+                "losses": 2
+              },
+              "found": {
+                "wins": 18,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 7,
+                "losses": 13
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 5,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 5,
+                "losses": 1
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 11,
+                "losses": 9
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 9,
+                "losses": 2
+              },
+              "expected_hits": {
+                "wins": 9,
+                "losses": 2
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 16,
+                "losses": 4
+              }
+            }
+          },
+          "32": {
+            "prior": {
+              "top_hits": {
+                "wins": 1,
+                "losses": 19
+              },
+              "expected_hits": {
+                "wins": 20,
+                "losses": 0
+              },
+              "found": {
+                "wins": 17,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 7,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 7,
+                "losses": 1
+              },
+              "found": {
+                "wins": 17,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 8,
+                "losses": 12
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 4,
+                "losses": 3
+              },
+              "expected_hits": {
+                "wins": 4,
+                "losses": 3
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 12,
+                "losses": 8
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 3,
+                "losses": 9
+              },
+              "expected_hits": {
+                "wins": 3,
+                "losses": 9
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 10,
+                "losses": 10
+              }
+            }
+          }
+        }
+      }
+    },
+    "lab": {
+      "natural": {
+        "n": 4096,
+        "pool": 2048,
+        "pool_positive": 32,
+        "test": 2048,
+        "positive": 39,
+        "families": {
+          "ssh_brute": 8,
+          "mixed": 1,
+          "syn_flood": 6,
+          "ftp_brute": 19,
+          "web_scan": 2,
+          "recon_scan": 1,
+          "icmp_flood": 1,
+          "http_brute": 1
+        },
+        "methods": {
+          "prior": {
+            "8": {
+              "ap": 0.0905834,
+              "expected_hits": 2.4546875,
+              "expected_false": 17.5453125,
+              "expected_recall": 0.0629407,
+              "expected_rare": 0.0491659,
+              "top_hits": 2.15,
+              "top_false": 17.85,
+              "recall": 0.0551282,
+              "rare_recall": 0.0413534,
+              "audit_labels": 2.75,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2045.25,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 2.75,
+              "flagged": 1.0,
+              "found": 0.2,
+              "labeled_positive": 0.2
+            },
+            "16": {
+              "ap": 0.1170348,
+              "expected_hits": 2.9921875,
+              "expected_false": 17.0078125,
+              "expected_recall": 0.0767228,
+              "expected_rare": 0.0394854,
+              "top_hits": 2.7,
+              "top_false": 17.3,
+              "recall": 0.0692308,
+              "rare_recall": 0.0334586,
+              "audit_labels": 3.8,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2044.2,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 3.8,
+              "flagged": 1.0,
+              "found": 0.2,
+              "labeled_positive": 0.25
+            },
+            "32": {
+              "ap": 0.2296698,
+              "expected_hits": 6.4475586,
+              "expected_false": 13.5524414,
+              "expected_recall": 0.165322,
+              "expected_rare": 0.0816609,
+              "top_hits": 6.2,
+              "top_false": 13.8,
+              "recall": 0.1589744,
+              "rare_recall": 0.0753133,
+              "audit_labels": 6.75,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2041.25,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 6.75,
+              "flagged": 1.0,
+              "found": 0.35,
+              "labeled_positive": 0.5
+            }
+          },
+          "random": {
+            "8": {
+              "ap": 0.192259,
+              "expected_hits": 3.65,
+              "expected_false": 16.35,
+              "expected_recall": 0.0935897,
+              "expected_rare": 0.1116541,
+              "top_hits": 3.65,
+              "top_false": 16.35,
+              "recall": 0.0935897,
+              "rare_recall": 0.1116541,
+              "audit_labels": 2.5,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2045.5,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 2.5,
+              "flagged": 0.85,
+              "found": 0.2,
+              "labeled_positive": 0.2
+            },
+            "16": {
+              "ap": 0.2159338,
+              "expected_hits": 4.4,
+              "expected_false": 15.6,
+              "expected_recall": 0.1128205,
+              "expected_rare": 0.1109023,
+              "top_hits": 4.4,
+              "top_false": 15.6,
+              "recall": 0.1128205,
+              "rare_recall": 0.1109023,
+              "audit_labels": 3.4,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2044.6,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 3.4,
+              "flagged": 0.85,
+              "found": 0.2,
+              "labeled_positive": 0.25
+            },
+            "32": {
+              "ap": 0.332546,
+              "expected_hits": 7.85,
+              "expected_false": 12.15,
+              "expected_recall": 0.2012821,
+              "expected_rare": 0.1460526,
+              "top_hits": 7.85,
+              "top_false": 12.15,
+              "recall": 0.2012821,
+              "rare_recall": 0.1460526,
+              "audit_labels": 6.6,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2041.4,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 6.6,
+              "flagged": 0.75,
+              "found": 0.35,
+              "labeled_positive": 0.5
+            }
+          },
+          "raw": {
+            "8": {
+              "ap": 0.2835016,
+              "expected_hits": 5.45,
+              "expected_false": 14.55,
+              "expected_recall": 0.1397436,
+              "expected_rare": 0.1571429,
+              "top_hits": 5.45,
+              "top_false": 14.55,
+              "recall": 0.1397436,
+              "rare_recall": 0.1571429,
+              "audit_labels": 5.4,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2042.6,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 5.8,
+              "flagged": 0.75,
+              "found": 0.35,
+              "labeled_positive": 0.65
+            },
+            "16": {
+              "ap": 0.6170339,
+              "expected_hits": 14.85,
+              "expected_false": 5.15,
+              "expected_recall": 0.3807692,
+              "expected_rare": 0.3724937,
+              "top_hits": 14.85,
+              "top_false": 5.15,
+              "recall": 0.3807692,
+              "rare_recall": 0.3724937,
+              "audit_labels": 13.25,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2034.75,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 16.05,
+              "flagged": 0.25,
+              "found": 1.0,
+              "labeled_positive": 3.15
+            },
+            "32": {
+              "ap": 0.8755736,
+              "expected_hits": 19.5,
+              "expected_false": 0.5,
+              "expected_recall": 0.5,
+              "expected_rare": 0.3999843,
+              "top_hits": 19.5,
+              "top_false": 0.5,
+              "recall": 0.5,
+              "rare_recall": 0.3999843,
+              "audit_labels": 21.65,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2026.35,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 23.1,
+              "flagged": 0.05,
+              "found": 1.0,
+              "labeled_positive": 8.55
+            }
+          },
+          "fixed": {
+            "8": {
+              "ap": 0.6483619,
+              "expected_hits": 16.45,
+              "expected_false": 3.55,
+              "expected_recall": 0.4217949,
+              "expected_rare": 0.2443609,
+              "top_hits": 16.45,
+              "top_false": 3.55,
+              "recall": 0.4217949,
+              "rare_recall": 0.2443609,
+              "audit_labels": 18.2,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2029.8,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 19.1,
+              "flagged": 0.25,
+              "found": 1.0,
+              "labeled_positive": 1.85
+            },
+            "16": {
+              "ap": 0.7748962,
+              "expected_hits": 19.7,
+              "expected_false": 0.3,
+              "expected_recall": 0.5051282,
+              "expected_rare": 0.3662907,
+              "top_hits": 19.7,
+              "top_false": 0.3,
+              "recall": 0.5051282,
+              "rare_recall": 0.3662907,
+              "audit_labels": 24.7,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2023.3,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 25.2,
+              "flagged": 0.2,
+              "found": 1.0,
+              "labeled_positive": 5.1
+            },
+            "32": {
+              "ap": 0.8288442,
+              "expected_hits": 19.8,
+              "expected_false": 0.2,
+              "expected_recall": 0.5076923,
+              "expected_rare": 0.400047,
+              "top_hits": 19.8,
+              "top_false": 0.2,
+              "recall": 0.5076923,
+              "rare_recall": 0.400047,
+              "audit_labels": 26.8,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2021.2,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 27.0,
+              "flagged": 0.1,
+              "found": 1.0,
+              "labeled_positive": 10.6
+            }
+          },
+          "active": {
+            "8": {
+              "ap": 0.2494013,
+              "expected_hits": 5.4,
+              "expected_false": 14.6,
+              "expected_recall": 0.1384615,
+              "expected_rare": 0.1496241,
+              "top_hits": 5.4,
+              "top_false": 14.6,
+              "recall": 0.1384615,
+              "rare_recall": 0.1496241,
+              "audit_labels": 3.45,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2044.55,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 3.45,
+              "flagged": 0.7,
+              "found": 0.35,
+              "labeled_positive": 0.6
+            },
+            "16": {
+              "ap": 0.6213416,
+              "expected_hits": 15.05,
+              "expected_false": 4.95,
+              "expected_recall": 0.3858974,
+              "expected_rare": 0.3658521,
+              "top_hits": 15.05,
+              "top_false": 4.95,
+              "recall": 0.3858974,
+              "rare_recall": 0.3658521,
+              "audit_labels": 11.7,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2036.3,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 11.7,
+              "flagged": 0.2,
+              "found": 1.0,
+              "labeled_positive": 2.9
+            },
+            "32": {
+              "ap": 0.840131,
+              "expected_hits": 19.1,
+              "expected_false": 0.9,
+              "expected_recall": 0.4897436,
+              "expected_rare": 0.3652726,
+              "top_hits": 19.1,
+              "top_false": 0.9,
+              "recall": 0.4897436,
+              "rare_recall": 0.3652726,
+              "audit_labels": 19.95,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2028.05,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 20.15,
+              "flagged": 0.1,
+              "found": 1.0,
+              "labeled_positive": 8.2
+            }
+          }
+        },
+        "paired": {
+          "8": {
+            "prior": {
+              "top_hits": {
+                "wins": 16,
+                "losses": 3
+              },
+              "expected_hits": {
+                "wins": 16,
+                "losses": 3
+              },
+              "found": {
+                "wins": 6,
+                "losses": 3
+              },
+              "ap": {
+                "wins": 18,
+                "losses": 2
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 6,
+                "losses": 3
+              },
+              "expected_hits": {
+                "wins": 6,
+                "losses": 3
+              },
+              "found": {
+                "wins": 6,
+                "losses": 3
+              },
+              "ap": {
+                "wins": 6,
+                "losses": 4
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 13,
+                "losses": 4
+              },
+              "expected_hits": {
+                "wins": 13,
+                "losses": 4
+              },
+              "found": {
+                "wins": 1,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 3,
+                "losses": 17
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 2,
+                "losses": 16
+              },
+              "expected_hits": {
+                "wins": 2,
+                "losses": 16
+              },
+              "found": {
+                "wins": 0,
+                "losses": 13
+              },
+              "ap": {
+                "wins": 3,
+                "losses": 17
+              }
+            }
+          },
+          "16": {
+            "prior": {
+              "top_hits": {
+                "wins": 18,
+                "losses": 2
+              },
+              "expected_hits": {
+                "wins": 18,
+                "losses": 2
+              },
+              "found": {
+                "wins": 16,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 18,
+                "losses": 2
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 18,
+                "losses": 2
+              },
+              "expected_hits": {
+                "wins": 18,
+                "losses": 2
+              },
+              "found": {
+                "wins": 16,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 17,
+                "losses": 3
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 9,
+                "losses": 5
+              },
+              "expected_hits": {
+                "wins": 9,
+                "losses": 5
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 9,
+                "losses": 11
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 1,
+                "losses": 14
+              },
+              "expected_hits": {
+                "wins": 1,
+                "losses": 14
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 3,
+                "losses": 17
+              }
+            }
+          },
+          "32": {
+            "prior": {
+              "top_hits": {
+                "wins": 19,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 19,
+                "losses": 1
+              },
+              "found": {
+                "wins": 13,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 17,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 17,
+                "losses": 1
+              },
+              "found": {
+                "wins": 13,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 17,
+                "losses": 3
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 1,
+                "losses": 6
+              },
+              "expected_hits": {
+                "wins": 1,
+                "losses": 6
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 4,
+                "losses": 16
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 1,
+                "losses": 6
+              },
+              "expected_hits": {
+                "wins": 1,
+                "losses": 6
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 11,
+                "losses": 9
+              }
+            }
+          }
+        }
+      },
+      "scarce": {
+        "n": 4000,
+        "pool": 2000,
+        "pool_positive": 17,
+        "test": 2000,
+        "positive": 23,
+        "families": {
+          "ssh_brute": 7,
+          "syn_flood": 4,
+          "mixed": 1,
+          "ftp_brute": 9,
+          "web_scan": 1,
+          "icmp_flood": 1
+        },
+        "methods": {
+          "prior": {
+            "8": {
+              "ap": 0.0115,
+              "expected_hits": 0.23,
+              "expected_false": 19.77,
+              "expected_recall": 0.01,
+              "expected_rare": 0.01,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2000.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 1.0,
+              "found": 0.0,
+              "labeled_positive": 0.0
+            },
+            "16": {
+              "ap": 0.0234627,
+              "expected_hits": 0.4685,
+              "expected_false": 19.5315,
+              "expected_recall": 0.0203696,
+              "expected_rare": 0.0295,
+              "top_hits": 0.25,
+              "top_false": 19.75,
+              "recall": 0.0108696,
+              "rare_recall": 0.02,
+              "audit_labels": 0.15,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.85,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.15,
+              "flagged": 0.95,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            },
+            "32": {
+              "ap": 0.0517618,
+              "expected_hits": 1.1959543,
+              "expected_false": 18.8040457,
+              "expected_recall": 0.051998,
+              "expected_rare": 0.0545469,
+              "top_hits": 1.0,
+              "top_false": 19.0,
+              "recall": 0.0434783,
+              "rare_recall": 0.0460317,
+              "audit_labels": 0.55,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.45,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.55,
+              "flagged": 0.9,
+              "found": 0.15,
+              "labeled_positive": 0.15
+            }
+          },
+          "random": {
+            "8": {
+              "ap": 0.3072424,
+              "expected_hits": 3.0,
+              "expected_false": 17.0,
+              "expected_recall": 0.1304348,
+              "expected_rare": 0.2722222,
+              "top_hits": 3.0,
+              "top_false": 17.0,
+              "recall": 0.1304348,
+              "rare_recall": 0.2722222,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2000.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 1.0,
+              "found": 0.0,
+              "labeled_positive": 0.0
+            },
+            "16": {
+              "ap": 0.317519,
+              "expected_hits": 3.5,
+              "expected_false": 16.5,
+              "expected_recall": 0.1521739,
+              "expected_rare": 0.2875,
+              "top_hits": 3.5,
+              "top_false": 16.5,
+              "recall": 0.1521739,
+              "rare_recall": 0.2875,
+              "audit_labels": 0.15,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.85,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.15,
+              "flagged": 0.95,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            },
+            "32": {
+              "ap": 0.3406108,
+              "expected_hits": 4.3,
+              "expected_false": 15.7,
+              "expected_recall": 0.1869565,
+              "expected_rare": 0.3091667,
+              "top_hits": 4.3,
+              "top_false": 15.7,
+              "recall": 0.1869565,
+              "rare_recall": 0.3091667,
+              "audit_labels": 0.55,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.45,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.55,
+              "flagged": 0.85,
+              "found": 0.15,
+              "labeled_positive": 0.15
+            }
+          },
+          "raw": {
+            "8": {
+              "ap": 0.3650646,
+              "expected_hits": 6.75,
+              "expected_false": 13.25,
+              "expected_recall": 0.2934783,
+              "expected_rare": 0.417619,
+              "top_hits": 6.75,
+              "top_false": 13.25,
+              "recall": 0.2934783,
+              "rare_recall": 0.417619,
+              "audit_labels": 0.4,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.6,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.4,
+              "flagged": 0.35,
+              "found": 0.65,
+              "labeled_positive": 0.95
+            },
+            "16": {
+              "ap": 0.5559765,
+              "expected_hits": 10.55,
+              "expected_false": 9.45,
+              "expected_recall": 0.4586957,
+              "expected_rare": 0.465,
+              "top_hits": 10.55,
+              "top_false": 9.45,
+              "recall": 0.4586957,
+              "rare_recall": 0.465,
+              "audit_labels": 4.3,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1995.7,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 4.8,
+              "flagged": 0.25,
+              "found": 0.95,
+              "labeled_positive": 2.65
+            },
+            "32": {
+              "ap": 0.831807,
+              "expected_hits": 16.25,
+              "expected_false": 3.75,
+              "expected_recall": 0.7065217,
+              "expected_rare": 0.6596825,
+              "top_hits": 16.25,
+              "top_false": 3.75,
+              "recall": 0.7065217,
+              "rare_recall": 0.6596825,
+              "audit_labels": 13.85,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1986.15,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 13.85,
+              "flagged": 0.0,
+              "found": 1.0,
+              "labeled_positive": 8.4
+            }
+          },
+          "fixed": {
+            "8": {
+              "ap": 0.3405389,
+              "expected_hits": 4.75,
+              "expected_false": 15.25,
+              "expected_recall": 0.2065217,
+              "expected_rare": 0.2850794,
+              "top_hits": 4.75,
+              "top_false": 15.25,
+              "recall": 0.2065217,
+              "rare_recall": 0.2850794,
+              "audit_labels": 2.85,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1997.15,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 2.85,
+              "flagged": 0.05,
+              "found": 1.0,
+              "labeled_positive": 1.7
+            },
+            "16": {
+              "ap": 0.5285244,
+              "expected_hits": 7.95,
+              "expected_false": 12.05,
+              "expected_recall": 0.3456522,
+              "expected_rare": 0.4064286,
+              "top_hits": 7.95,
+              "top_false": 12.05,
+              "recall": 0.3456522,
+              "rare_recall": 0.4064286,
+              "audit_labels": 13.4,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1986.6,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 15.0,
+              "flagged": 0.4,
+              "found": 1.0,
+              "labeled_positive": 4.05
+            },
+            "32": {
+              "ap": 0.6209169,
+              "expected_hits": 11.65,
+              "expected_false": 8.35,
+              "expected_recall": 0.5065217,
+              "expected_rare": 0.5692857,
+              "top_hits": 11.65,
+              "top_false": 8.35,
+              "recall": 0.5065217,
+              "rare_recall": 0.5692857,
+              "audit_labels": 12.05,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1987.95,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 12.05,
+              "flagged": 0.3,
+              "found": 1.0,
+              "labeled_positive": 8.15
+            }
+          },
+          "active": {
+            "8": {
+              "ap": 0.3589727,
+              "expected_hits": 6.4,
+              "expected_false": 13.6,
+              "expected_recall": 0.2782609,
+              "expected_rare": 0.3800397,
+              "top_hits": 6.4,
+              "top_false": 13.6,
+              "recall": 0.2782609,
+              "rare_recall": 0.3800397,
+              "audit_labels": 0.7,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.3,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.7,
+              "flagged": 0.4,
+              "found": 0.65,
+              "labeled_positive": 1.0
+            },
+            "16": {
+              "ap": 0.5632549,
+              "expected_hits": 10.75,
+              "expected_false": 9.25,
+              "expected_recall": 0.4673913,
+              "expected_rare": 0.4288889,
+              "top_hits": 10.75,
+              "top_false": 9.25,
+              "recall": 0.4673913,
+              "rare_recall": 0.4288889,
+              "audit_labels": 5.65,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1994.35,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 6.8,
+              "flagged": 0.15,
+              "found": 1.0,
+              "labeled_positive": 2.6
+            },
+            "32": {
+              "ap": 0.8205889,
+              "expected_hits": 16.25,
+              "expected_false": 3.75,
+              "expected_recall": 0.7065217,
+              "expected_rare": 0.6589286,
+              "top_hits": 16.25,
+              "top_false": 3.75,
+              "recall": 0.7065217,
+              "rare_recall": 0.6589286,
+              "audit_labels": 12.85,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1987.15,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 13.65,
+              "flagged": 0.05,
+              "found": 1.0,
+              "labeled_positive": 8.1
+            }
+          }
+        },
+        "paired": {
+          "8": {
+            "prior": {
+              "top_hits": {
+                "wins": 19,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 19,
+                "losses": 1
+              },
+              "found": {
+                "wins": 13,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 11,
+                "losses": 2
+              },
+              "expected_hits": {
+                "wins": 11,
+                "losses": 2
+              },
+              "found": {
+                "wins": 13,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 9,
+                "losses": 4
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 5,
+                "losses": 8
+              },
+              "expected_hits": {
+                "wins": 5,
+                "losses": 8
+              },
+              "found": {
+                "wins": 1,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 9,
+                "losses": 11
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 11,
+                "losses": 8
+              },
+              "expected_hits": {
+                "wins": 11,
+                "losses": 8
+              },
+              "found": {
+                "wins": 0,
+                "losses": 7
+              },
+              "ap": {
+                "wins": 10,
+                "losses": 10
+              }
+            }
+          },
+          "16": {
+            "prior": {
+              "top_hits": {
+                "wins": 19,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 19,
+                "losses": 1
+              },
+              "found": {
+                "wins": 19,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 18,
+                "losses": 2
+              },
+              "expected_hits": {
+                "wins": 18,
+                "losses": 2
+              },
+              "found": {
+                "wins": 19,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 14,
+                "losses": 6
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 6,
+                "losses": 6
+              },
+              "expected_hits": {
+                "wins": 6,
+                "losses": 6
+              },
+              "found": {
+                "wins": 1,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 8,
+                "losses": 12
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 16,
+                "losses": 4
+              },
+              "expected_hits": {
+                "wins": 16,
+                "losses": 4
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 12,
+                "losses": 8
+              }
+            }
+          },
+          "32": {
+            "prior": {
+              "top_hits": {
+                "wins": 20,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 20,
+                "losses": 0
+              },
+              "found": {
+                "wins": 17,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 20,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 20,
+                "losses": 0
+              },
+              "found": {
+                "wins": 17,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 7,
+                "losses": 8
+              },
+              "expected_hits": {
+                "wins": 7,
+                "losses": 8
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 7,
+                "losses": 13
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 19,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 19,
+                "losses": 1
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 19,
+                "losses": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "lu": {
+      "natural": {
+        "n": 4096,
+        "pool": 2048,
+        "pool_positive": 139,
+        "test": 2048,
+        "positive": 156,
+        "families": {
+          "untyped": 156
+        },
+        "methods": {
+          "prior": {
+            "8": {
+              "ap": 0.2721622,
+              "expected_hits": 7.1128906,
+              "expected_false": 12.8871094,
+              "expected_recall": 0.0455955,
+              "expected_rare": null,
+              "top_hits": 7.35,
+              "top_false": 12.65,
+              "recall": 0.0471154,
+              "rare_recall": null,
+              "audit_labels": 7.2,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2040.8,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 7.5,
+              "flagged": 0.6,
+              "found": 0.45,
+              "labeled_positive": 0.45
+            },
+            "16": {
+              "ap": 0.4593566,
+              "expected_hits": 11.4903646,
+              "expected_false": 8.5096354,
+              "expected_recall": 0.0736562,
+              "expected_rare": null,
+              "top_hits": 11.65,
+              "top_false": 8.35,
+              "recall": 0.0746795,
+              "rare_recall": null,
+              "audit_labels": 14.45,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2033.55,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 17.45,
+              "flagged": 0.4,
+              "found": 0.7,
+              "labeled_positive": 0.85
+            },
+            "32": {
+              "ap": 0.5554324,
+              "expected_hits": 13.7689732,
+              "expected_false": 6.2310268,
+              "expected_recall": 0.0882626,
+              "expected_rare": null,
+              "top_hits": 13.85,
+              "top_false": 6.15,
+              "recall": 0.0887821,
+              "rare_recall": null,
+              "audit_labels": 21.2,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2026.8,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 41.65,
+              "flagged": 0.65,
+              "found": 0.8,
+              "labeled_positive": 1.9
+            }
+          },
+          "random": {
+            "8": {
+              "ap": 0.3695815,
+              "expected_hits": 14.05,
+              "expected_false": 5.95,
+              "expected_recall": 0.0900641,
+              "expected_rare": null,
+              "top_hits": 14.05,
+              "top_false": 5.95,
+              "recall": 0.0900641,
+              "rare_recall": null,
+              "audit_labels": 9.8,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2038.2,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 10.85,
+              "flagged": 0.8,
+              "found": 0.45,
+              "labeled_positive": 0.45
+            },
+            "16": {
+              "ap": 0.5203349,
+              "expected_hits": 15.15,
+              "expected_false": 4.85,
+              "expected_recall": 0.0971154,
+              "expected_rare": null,
+              "top_hits": 15.15,
+              "top_false": 4.85,
+              "recall": 0.0971154,
+              "rare_recall": null,
+              "audit_labels": 15.15,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2032.85,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 18.4,
+              "flagged": 0.65,
+              "found": 0.7,
+              "labeled_positive": 0.85
+            },
+            "32": {
+              "ap": 0.6103927,
+              "expected_hits": 16.25,
+              "expected_false": 3.75,
+              "expected_recall": 0.1041667,
+              "expected_rare": null,
+              "top_hits": 16.25,
+              "top_false": 3.75,
+              "recall": 0.1041667,
+              "rare_recall": null,
+              "audit_labels": 21.1,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2026.9,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 39.7,
+              "flagged": 0.7,
+              "found": 0.8,
+              "labeled_positive": 1.9
+            }
+          },
+          "raw": {
+            "8": {
+              "ap": 0.454387,
+              "expected_hits": 14.45,
+              "expected_false": 5.55,
+              "expected_recall": 0.0926282,
+              "expected_rare": null,
+              "top_hits": 14.45,
+              "top_false": 5.55,
+              "recall": 0.0926282,
+              "rare_recall": null,
+              "audit_labels": 12.1,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2035.9,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 38.0,
+              "flagged": 0.95,
+              "found": 0.6,
+              "labeled_positive": 1.0
+            },
+            "16": {
+              "ap": 0.6547288,
+              "expected_hits": 15.4,
+              "expected_false": 4.6,
+              "expected_recall": 0.0987179,
+              "expected_rare": null,
+              "top_hits": 15.4,
+              "top_false": 4.6,
+              "recall": 0.0987179,
+              "rare_recall": null,
+              "audit_labels": 25.5,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2022.5,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 59.65,
+              "flagged": 0.85,
+              "found": 1.0,
+              "labeled_positive": 3.65
+            },
+            "32": {
+              "ap": 0.8266517,
+              "expected_hits": 18.05,
+              "expected_false": 1.95,
+              "expected_recall": 0.1157051,
+              "expected_rare": null,
+              "top_hits": 18.05,
+              "top_false": 1.95,
+              "recall": 0.1157051,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2016.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 101.8,
+              "flagged": 0.8,
+              "found": 1.0,
+              "labeled_positive": 9.5
+            }
+          },
+          "fixed": {
+            "8": {
+              "ap": 0.4418088,
+              "expected_hits": 14.9,
+              "expected_false": 5.1,
+              "expected_recall": 0.0955128,
+              "expected_rare": null,
+              "top_hits": 14.9,
+              "top_false": 5.1,
+              "recall": 0.0955128,
+              "rare_recall": null,
+              "audit_labels": 12.75,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2035.25,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 38.45,
+              "flagged": 1.0,
+              "found": 0.55,
+              "labeled_positive": 1.05
+            },
+            "16": {
+              "ap": 0.8002952,
+              "expected_hits": 19.1,
+              "expected_false": 0.9,
+              "expected_recall": 0.1224359,
+              "expected_rare": null,
+              "top_hits": 19.1,
+              "top_false": 0.9,
+              "recall": 0.1224359,
+              "rare_recall": null,
+              "audit_labels": 31.9,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2016.1,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 80.95,
+              "flagged": 0.8,
+              "found": 1.0,
+              "labeled_positive": 4.3
+            },
+            "32": {
+              "ap": 0.8442068,
+              "expected_hits": 17.55,
+              "expected_false": 2.45,
+              "expected_recall": 0.1125,
+              "expected_rare": null,
+              "top_hits": 17.55,
+              "top_false": 2.45,
+              "recall": 0.1125,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2016.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 96.8,
+              "flagged": 0.65,
+              "found": 1.0,
+              "labeled_positive": 9.8
+            }
+          },
+          "active": {
+            "8": {
+              "ap": 0.4688716,
+              "expected_hits": 15.0,
+              "expected_false": 5.0,
+              "expected_recall": 0.0961538,
+              "expected_rare": null,
+              "top_hits": 15.0,
+              "top_false": 5.0,
+              "recall": 0.0961538,
+              "rare_recall": null,
+              "audit_labels": 12.4,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2035.6,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 32.95,
+              "flagged": 0.7,
+              "found": 0.65,
+              "labeled_positive": 1.05
+            },
+            "16": {
+              "ap": 0.7064608,
+              "expected_hits": 17.1,
+              "expected_false": 2.9,
+              "expected_recall": 0.1096154,
+              "expected_rare": null,
+              "top_hits": 17.1,
+              "top_false": 2.9,
+              "recall": 0.1096154,
+              "rare_recall": null,
+              "audit_labels": 28.7,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2019.3,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 61.8,
+              "flagged": 0.7,
+              "found": 1.0,
+              "labeled_positive": 3.95
+            },
+            "32": {
+              "ap": 0.8080218,
+              "expected_hits": 17.95,
+              "expected_false": 2.05,
+              "expected_recall": 0.1150641,
+              "expected_rare": null,
+              "top_hits": 17.95,
+              "top_false": 2.05,
+              "recall": 0.1150641,
+              "rare_recall": null,
+              "audit_labels": 32.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2016.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 95.35,
+              "flagged": 0.8,
+              "found": 1.0,
+              "labeled_positive": 9.55
+            }
+          }
+        },
+        "paired": {
+          "8": {
+            "prior": {
+              "top_hits": {
+                "wins": 15,
+                "losses": 4
+              },
+              "expected_hits": {
+                "wins": 15,
+                "losses": 4
+              },
+              "found": {
+                "wins": 4,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 18,
+                "losses": 2
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 7,
+                "losses": 5
+              },
+              "expected_hits": {
+                "wins": 7,
+                "losses": 5
+              },
+              "found": {
+                "wins": 4,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 11,
+                "losses": 2
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 6,
+                "losses": 2
+              },
+              "expected_hits": {
+                "wins": 6,
+                "losses": 2
+              },
+              "found": {
+                "wins": 2,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 6,
+                "losses": 14
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 6,
+                "losses": 4
+              },
+              "expected_hits": {
+                "wins": 6,
+                "losses": 4
+              },
+              "found": {
+                "wins": 4,
+                "losses": 2
+              },
+              "ap": {
+                "wins": 8,
+                "losses": 12
+              }
+            }
+          },
+          "16": {
+            "prior": {
+              "top_hits": {
+                "wins": 11,
+                "losses": 7
+              },
+              "expected_hits": {
+                "wins": 11,
+                "losses": 7
+              },
+              "found": {
+                "wins": 6,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 16,
+                "losses": 4
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 12,
+                "losses": 7
+              },
+              "expected_hits": {
+                "wins": 12,
+                "losses": 7
+              },
+              "found": {
+                "wins": 6,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 16,
+                "losses": 4
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 10,
+                "losses": 3
+              },
+              "expected_hits": {
+                "wins": 10,
+                "losses": 3
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 13,
+                "losses": 7
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 3,
+                "losses": 14
+              },
+              "expected_hits": {
+                "wins": 3,
+                "losses": 14
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 3,
+                "losses": 17
+              }
+            }
+          },
+          "32": {
+            "prior": {
+              "top_hits": {
+                "wins": 12,
+                "losses": 7
+              },
+              "expected_hits": {
+                "wins": 12,
+                "losses": 7
+              },
+              "found": {
+                "wins": 4,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 14,
+                "losses": 6
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 11,
+                "losses": 7
+              },
+              "expected_hits": {
+                "wins": 11,
+                "losses": 7
+              },
+              "found": {
+                "wins": 4,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 13,
+                "losses": 7
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 7,
+                "losses": 6
+              },
+              "expected_hits": {
+                "wins": 7,
+                "losses": 6
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 10,
+                "losses": 10
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 7,
+                "losses": 7
+              },
+              "expected_hits": {
+                "wins": 7,
+                "losses": 7
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 5,
+                "losses": 15
+              }
+            }
+          }
+        }
+      },
+      "scarce": {
+        "n": 4000,
+        "pool": 2000,
+        "pool_positive": 22,
+        "test": 2000,
+        "positive": 18,
+        "families": {
+          "untyped": 18
+        },
+        "methods": {
+          "prior": {
+            "8": {
+              "ap": 0.009,
+              "expected_hits": 0.18,
+              "expected_false": 19.82,
+              "expected_recall": 0.01,
+              "expected_rare": null,
+              "top_hits": 1.0,
+              "top_false": 19.0,
+              "recall": 0.0555556,
+              "rare_recall": null,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2000.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 1.0,
+              "found": 0.0,
+              "labeled_positive": 0.0
+            },
+            "16": {
+              "ap": 0.0339404,
+              "expected_hits": 0.671,
+              "expected_false": 19.329,
+              "expected_recall": 0.0372778,
+              "expected_rare": null,
+              "top_hits": 1.45,
+              "top_false": 18.55,
+              "recall": 0.0805556,
+              "rare_recall": null,
+              "audit_labels": 0.2,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.8,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.2,
+              "flagged": 0.95,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            },
+            "32": {
+              "ap": 0.1365982,
+              "expected_hits": 2.7191148,
+              "expected_false": 17.2808852,
+              "expected_recall": 0.1510619,
+              "expected_rare": null,
+              "top_hits": 3.25,
+              "top_false": 16.75,
+              "recall": 0.1805556,
+              "rare_recall": null,
+              "audit_labels": 1.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1.0,
+              "flagged": 0.7,
+              "found": 0.35,
+              "labeled_positive": 0.45
+            }
+          },
+          "random": {
+            "8": {
+              "ap": 0.2144416,
+              "expected_hits": 3.0,
+              "expected_false": 17.0,
+              "expected_recall": 0.1666667,
+              "expected_rare": null,
+              "top_hits": 3.0,
+              "top_false": 17.0,
+              "recall": 0.1666667,
+              "rare_recall": null,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2000.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 1.0,
+              "found": 0.0,
+              "labeled_positive": 0.0
+            },
+            "16": {
+              "ap": 0.2299217,
+              "expected_hits": 3.35,
+              "expected_false": 16.65,
+              "expected_recall": 0.1861111,
+              "expected_rare": null,
+              "top_hits": 3.35,
+              "top_false": 16.65,
+              "recall": 0.1861111,
+              "rare_recall": null,
+              "audit_labels": 0.2,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.8,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.2,
+              "flagged": 0.95,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            },
+            "32": {
+              "ap": 0.2861112,
+              "expected_hits": 4.55,
+              "expected_false": 15.45,
+              "expected_recall": 0.2527778,
+              "expected_rare": null,
+              "top_hits": 4.55,
+              "top_false": 15.45,
+              "recall": 0.2527778,
+              "rare_recall": null,
+              "audit_labels": 1.05,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.95,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1.05,
+              "flagged": 0.65,
+              "found": 0.35,
+              "labeled_positive": 0.45
+            }
+          },
+          "raw": {
+            "8": {
+              "ap": 0.2189249,
+              "expected_hits": 3.5,
+              "expected_false": 16.5,
+              "expected_recall": 0.1944444,
+              "expected_rare": null,
+              "top_hits": 3.5,
+              "top_false": 16.5,
+              "recall": 0.1944444,
+              "rare_recall": null,
+              "audit_labels": 1.7,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.3,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1.7,
+              "flagged": 1.0,
+              "found": 0.35,
+              "labeled_positive": 0.35
+            },
+            "16": {
+              "ap": 0.2586277,
+              "expected_hits": 4.55,
+              "expected_false": 15.45,
+              "expected_recall": 0.2527778,
+              "expected_rare": null,
+              "top_hits": 4.55,
+              "top_false": 15.45,
+              "recall": 0.2527778,
+              "rare_recall": null,
+              "audit_labels": 1.4,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.6,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1.4,
+              "flagged": 0.6,
+              "found": 0.6,
+              "labeled_positive": 1.2
+            },
+            "32": {
+              "ap": 0.2461082,
+              "expected_hits": 3.05,
+              "expected_false": 16.95,
+              "expected_recall": 0.1694444,
+              "expected_rare": null,
+              "top_hits": 3.05,
+              "top_false": 16.95,
+              "recall": 0.1694444,
+              "rare_recall": null,
+              "audit_labels": 1.55,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.45,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1.55,
+              "flagged": 0.1,
+              "found": 0.95,
+              "labeled_positive": 4.3
+            }
+          },
+          "fixed": {
+            "8": {
+              "ap": 0.3431993,
+              "expected_hits": 5.6,
+              "expected_false": 14.4,
+              "expected_recall": 0.3111111,
+              "expected_rare": null,
+              "top_hits": 5.6,
+              "top_false": 14.4,
+              "recall": 0.3111111,
+              "rare_recall": null,
+              "audit_labels": 1.5,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.5,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1.5,
+              "flagged": 0.95,
+              "found": 0.25,
+              "labeled_positive": 0.25
+            },
+            "16": {
+              "ap": 0.4344885,
+              "expected_hits": 7.2,
+              "expected_false": 12.8,
+              "expected_recall": 0.4,
+              "expected_rare": null,
+              "top_hits": 7.2,
+              "top_false": 12.8,
+              "recall": 0.4,
+              "rare_recall": null,
+              "audit_labels": 1.5,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.5,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1.5,
+              "flagged": 0.5,
+              "found": 0.6,
+              "labeled_positive": 1.25
+            },
+            "32": {
+              "ap": 0.4131077,
+              "expected_hits": 7.75,
+              "expected_false": 12.25,
+              "expected_recall": 0.4305556,
+              "expected_rare": null,
+              "top_hits": 7.75,
+              "top_false": 12.25,
+              "recall": 0.4305556,
+              "rare_recall": null,
+              "audit_labels": 1.8,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.2,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1.8,
+              "flagged": 0.1,
+              "found": 0.95,
+              "labeled_positive": 5.0
+            }
+          },
+          "active": {
+            "8": {
+              "ap": 0.2179454,
+              "expected_hits": 3.35,
+              "expected_false": 16.65,
+              "expected_recall": 0.1861111,
+              "expected_rare": null,
+              "top_hits": 3.35,
+              "top_false": 16.65,
+              "recall": 0.1861111,
+              "rare_recall": null,
+              "audit_labels": 0.8,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.2,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.8,
+              "flagged": 1.0,
+              "found": 0.15,
+              "labeled_positive": 0.15
+            },
+            "16": {
+              "ap": 0.2762327,
+              "expected_hits": 4.5,
+              "expected_false": 15.5,
+              "expected_recall": 0.25,
+              "expected_rare": null,
+              "top_hits": 4.5,
+              "top_false": 15.5,
+              "recall": 0.25,
+              "rare_recall": null,
+              "audit_labels": 1.3,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.7,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1.3,
+              "flagged": 0.55,
+              "found": 0.55,
+              "labeled_positive": 1.1
+            },
+            "32": {
+              "ap": 0.2623663,
+              "expected_hits": 4.1,
+              "expected_false": 15.9,
+              "expected_recall": 0.2277778,
+              "expected_rare": null,
+              "top_hits": 4.1,
+              "top_false": 15.9,
+              "recall": 0.2277778,
+              "rare_recall": null,
+              "audit_labels": 1.25,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.75,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1.25,
+              "flagged": 0.1,
+              "found": 0.95,
+              "labeled_positive": 3.85
+            }
+          }
+        },
+        "paired": {
+          "8": {
+            "prior": {
+              "top_hits": {
+                "wins": 20,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 20,
+                "losses": 0
+              },
+              "found": {
+                "wins": 3,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 2,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 2,
+                "losses": 0
+              },
+              "found": {
+                "wins": 3,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 3,
+                "losses": 0
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 2
+              },
+              "expected_hits": {
+                "wins": 0,
+                "losses": 2
+              },
+              "found": {
+                "wins": 0,
+                "losses": 4
+              },
+              "ap": {
+                "wins": 14,
+                "losses": 6
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 2,
+                "losses": 17
+              },
+              "expected_hits": {
+                "wins": 2,
+                "losses": 17
+              },
+              "found": {
+                "wins": 1,
+                "losses": 3
+              },
+              "ap": {
+                "wins": 3,
+                "losses": 17
+              }
+            }
+          },
+          "16": {
+            "prior": {
+              "top_hits": {
+                "wins": 18,
+                "losses": 2
+              },
+              "expected_hits": {
+                "wins": 18,
+                "losses": 2
+              },
+              "found": {
+                "wins": 11,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 19,
+                "losses": 1
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 8,
+                "losses": 2
+              },
+              "expected_hits": {
+                "wins": 8,
+                "losses": 2
+              },
+              "found": {
+                "wins": 11,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 7,
+                "losses": 5
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 5,
+                "losses": 6
+              },
+              "expected_hits": {
+                "wins": 5,
+                "losses": 6
+              },
+              "found": {
+                "wins": 2,
+                "losses": 3
+              },
+              "ap": {
+                "wins": 11,
+                "losses": 9
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 4,
+                "losses": 16
+              },
+              "expected_hits": {
+                "wins": 4,
+                "losses": 16
+              },
+              "found": {
+                "wins": 4,
+                "losses": 5
+              },
+              "ap": {
+                "wins": 3,
+                "losses": 17
+              }
+            }
+          },
+          "32": {
+            "prior": {
+              "top_hits": {
+                "wins": 13,
+                "losses": 6
+              },
+              "expected_hits": {
+                "wins": 13,
+                "losses": 6
+              },
+              "found": {
+                "wins": 12,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 15,
+                "losses": 5
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 7,
+                "losses": 8
+              },
+              "expected_hits": {
+                "wins": 7,
+                "losses": 8
+              },
+              "found": {
+                "wins": 12,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 10,
+                "losses": 9
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 8,
+                "losses": 7
+              },
+              "expected_hits": {
+                "wins": 8,
+                "losses": 7
+              },
+              "found": {
+                "wins": 1,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 10,
+                "losses": 10
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 2,
+                "losses": 17
+              },
+              "expected_hits": {
+                "wins": 2,
+                "losses": 17
+              },
+              "found": {
+                "wins": 1,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 3,
+                "losses": 17
+              }
+            }
+          }
+        }
+      }
+    },
+    "lit": {
+      "natural": {
+        "n": 4096,
+        "pool": 2048,
+        "pool_positive": 5,
+        "test": 2048,
+        "positive": 4,
+        "families": {
+          "udp_f": 1,
+          "icmp_smf": 2,
+          "tcp_red_w": 1
+        },
+        "methods": {
+          "prior": {
+            "8": {
+              "ap": 0.0019531,
+              "expected_hits": 0.0390625,
+              "expected_false": 19.9609375,
+              "expected_recall": 0.0097656,
+              "expected_rare": 0.0097656,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2048.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 1.0,
+              "found": 0.0,
+              "labeled_positive": 0.0
+            },
+            "16": {
+              "ap": 0.0027008,
+              "expected_hits": 0.0621094,
+              "expected_false": 19.9378906,
+              "expected_recall": 0.0155273,
+              "expected_rare": 0.0176107,
+              "top_hits": 0.05,
+              "top_false": 19.95,
+              "recall": 0.0125,
+              "rare_recall": 0.0166667,
+              "audit_labels": 0.25,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2047.75,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.25,
+              "flagged": 1.0,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            },
+            "32": {
+              "ap": 0.0029283,
+              "expected_hits": 0.0871094,
+              "expected_false": 19.9128906,
+              "expected_recall": 0.0217773,
+              "expected_rare": 0.025944,
+              "top_hits": 0.05,
+              "top_false": 19.95,
+              "recall": 0.0125,
+              "rare_recall": 0.0166667,
+              "audit_labels": 0.15,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2047.85,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.15,
+              "flagged": 1.0,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            }
+          },
+          "random": {
+            "8": {
+              "ap": 0.0041399,
+              "expected_hits": 0.0,
+              "expected_false": 20.0,
+              "expected_recall": 0.0,
+              "expected_rare": 0.0,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2048.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 1.0,
+              "found": 0.0,
+              "labeled_positive": 0.0
+            },
+            "16": {
+              "ap": 0.0047151,
+              "expected_hits": 0.0,
+              "expected_false": 20.0,
+              "expected_recall": 0.0,
+              "expected_rare": 0.0,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.7,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2047.3,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.7,
+              "flagged": 1.0,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            },
+            "32": {
+              "ap": 0.0049752,
+              "expected_hits": 0.0,
+              "expected_false": 20.0,
+              "expected_recall": 0.0,
+              "expected_rare": 0.0,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.35,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2047.65,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.35,
+              "flagged": 1.0,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            }
+          },
+          "raw": {
+            "8": {
+              "ap": 0.0040301,
+              "expected_hits": 0.0,
+              "expected_false": 20.0,
+              "expected_recall": 0.0,
+              "expected_rare": 0.0,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.55,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2047.45,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.55,
+              "flagged": 1.0,
+              "found": 0.1,
+              "labeled_positive": 0.1
+            },
+            "16": {
+              "ap": 0.0059897,
+              "expected_hits": 0.0,
+              "expected_false": 20.0,
+              "expected_recall": 0.0,
+              "expected_rare": 0.0,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.1,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2047.9,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.1,
+              "flagged": 0.5,
+              "found": 0.5,
+              "labeled_positive": 0.5
+            },
+            "32": {
+              "ap": 0.0042809,
+              "expected_hits": 0.0,
+              "expected_false": 20.0,
+              "expected_recall": 0.0,
+              "expected_rare": 0.0,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2048.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 0.2,
+              "found": 0.8,
+              "labeled_positive": 0.8
+            }
+          },
+          "fixed": {
+            "8": {
+              "ap": 0.0074424,
+              "expected_hits": 0.0,
+              "expected_false": 20.0,
+              "expected_recall": 0.0,
+              "expected_rare": 0.0,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.7,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2047.3,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.7,
+              "flagged": 1.0,
+              "found": 0.15,
+              "labeled_positive": 0.15
+            },
+            "16": {
+              "ap": 0.0078425,
+              "expected_hits": 0.0,
+              "expected_false": 20.0,
+              "expected_recall": 0.0,
+              "expected_rare": 0.0,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2048.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 0.5,
+              "found": 0.5,
+              "labeled_positive": 0.5
+            },
+            "32": {
+              "ap": 0.0123565,
+              "expected_hits": 0.1,
+              "expected_false": 19.9,
+              "expected_recall": 0.025,
+              "expected_rare": 0.025,
+              "top_hits": 0.1,
+              "top_false": 19.9,
+              "recall": 0.025,
+              "rare_recall": 0.025,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2048.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 0.3,
+              "found": 0.7,
+              "labeled_positive": 0.7
+            }
+          },
+          "active": {
+            "8": {
+              "ap": 0.0043936,
+              "expected_hits": 0.0,
+              "expected_false": 20.0,
+              "expected_recall": 0.0,
+              "expected_rare": 0.0,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.9,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2047.1,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.9,
+              "flagged": 1.0,
+              "found": 0.15,
+              "labeled_positive": 0.15
+            },
+            "16": {
+              "ap": 0.0064391,
+              "expected_hits": 0.0,
+              "expected_false": 20.0,
+              "expected_recall": 0.0,
+              "expected_rare": 0.0,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.05,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2047.95,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.05,
+              "flagged": 0.6,
+              "found": 0.4,
+              "labeled_positive": 0.4
+            },
+            "32": {
+              "ap": 0.0083716,
+              "expected_hits": 0.1,
+              "expected_false": 19.9,
+              "expected_recall": 0.025,
+              "expected_rare": 0.025,
+              "top_hits": 0.1,
+              "top_false": 19.9,
+              "recall": 0.025,
+              "rare_recall": 0.025,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2048.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 0.4,
+              "found": 0.6,
+              "labeled_positive": 0.7
+            }
+          }
+        },
+        "paired": {
+          "8": {
+            "prior": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 0,
+                "losses": 20
+              },
+              "found": {
+                "wins": 3,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "found": {
+                "wins": 3,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 3,
+                "losses": 0
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "found": {
+                "wins": 1,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "found": {
+                "wins": 1,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 1,
+                "losses": 19
+              }
+            }
+          },
+          "16": {
+            "prior": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 0,
+                "losses": 20
+              },
+              "found": {
+                "wins": 8,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 19,
+                "losses": 1
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "found": {
+                "wins": 8,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 8,
+                "losses": 1
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "found": {
+                "wins": 1,
+                "losses": 3
+              },
+              "ap": {
+                "wins": 16,
+                "losses": 4
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "found": {
+                "wins": 3,
+                "losses": 5
+              },
+              "ap": {
+                "wins": 8,
+                "losses": 12
+              }
+            }
+          },
+          "32": {
+            "prior": {
+              "top_hits": {
+                "wins": 1,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 1,
+                "losses": 19
+              },
+              "found": {
+                "wins": 12,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 19,
+                "losses": 1
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 1,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 1,
+                "losses": 0
+              },
+              "found": {
+                "wins": 12,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 3,
+                "losses": 10
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 1,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 1,
+                "losses": 0
+              },
+              "found": {
+                "wins": 2,
+                "losses": 6
+              },
+              "ap": {
+                "wins": 10,
+                "losses": 10
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 1,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 1,
+                "losses": 1
+              },
+              "found": {
+                "wins": 3,
+                "losses": 5
+              },
+              "ap": {
+                "wins": 1,
+                "losses": 19
+              }
+            }
+          }
+        }
+      },
+      "scarce": {
+        "n": 4000,
+        "pool": 2000,
+        "pool_positive": 23,
+        "test": 2000,
+        "positive": 17,
+        "families": {
+          "tcp_red_w": 6,
+          "icmp_smf": 8,
+          "udp_f": 2,
+          "http_f": 1
+        },
+        "methods": {
+          "prior": {
+            "8": {
+              "ap": 0.0085,
+              "expected_hits": 0.17,
+              "expected_false": 19.83,
+              "expected_recall": 0.01,
+              "expected_rare": 0.01,
+              "top_hits": 0.0,
+              "top_false": 20.0,
+              "recall": 0.0,
+              "rare_recall": 0.0,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2000.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 1.0,
+              "found": 0.0,
+              "labeled_positive": 0.0
+            },
+            "16": {
+              "ap": 0.0207767,
+              "expected_hits": 0.453,
+              "expected_false": 19.547,
+              "expected_recall": 0.0266471,
+              "expected_rare": 0.0188958,
+              "top_hits": 0.3,
+              "top_false": 19.7,
+              "recall": 0.0176471,
+              "rare_recall": 0.0098958,
+              "audit_labels": 0.15,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.85,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.15,
+              "flagged": 0.95,
+              "found": 0.1,
+              "labeled_positive": 0.1
+            },
+            "32": {
+              "ap": 0.0412941,
+              "expected_hits": 1.1605,
+              "expected_false": 18.8395,
+              "expected_recall": 0.0682647,
+              "expected_rare": 0.0544167,
+              "top_hits": 1.05,
+              "top_false": 18.95,
+              "recall": 0.0617647,
+              "rare_recall": 0.0479167,
+              "audit_labels": 0.6,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.4,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.6,
+              "flagged": 0.7,
+              "found": 0.35,
+              "labeled_positive": 0.4
+            }
+          },
+          "random": {
+            "8": {
+              "ap": 0.0275513,
+              "expected_hits": 1.0,
+              "expected_false": 19.0,
+              "expected_recall": 0.0588235,
+              "expected_rare": 0.03125,
+              "top_hits": 1.0,
+              "top_false": 19.0,
+              "recall": 0.0588235,
+              "rare_recall": 0.03125,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2000.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 1.0,
+              "found": 0.0,
+              "labeled_positive": 0.0
+            },
+            "16": {
+              "ap": 0.0407343,
+              "expected_hits": 1.3,
+              "expected_false": 18.7,
+              "expected_recall": 0.0764706,
+              "expected_rare": 0.0411458,
+              "top_hits": 1.3,
+              "top_false": 18.7,
+              "recall": 0.0764706,
+              "rare_recall": 0.0411458,
+              "audit_labels": 0.4,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.6,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.4,
+              "flagged": 0.95,
+              "found": 0.1,
+              "labeled_positive": 0.1
+            },
+            "32": {
+              "ap": 0.0554626,
+              "expected_hits": 1.55,
+              "expected_false": 18.45,
+              "expected_recall": 0.0911765,
+              "expected_rare": 0.0583333,
+              "top_hits": 1.55,
+              "top_false": 18.45,
+              "recall": 0.0911765,
+              "rare_recall": 0.0583333,
+              "audit_labels": 1.5,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1998.5,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 1.5,
+              "flagged": 0.95,
+              "found": 0.35,
+              "labeled_positive": 0.4
+            }
+          },
+          "raw": {
+            "8": {
+              "ap": 0.0279638,
+              "expected_hits": 1.0,
+              "expected_false": 19.0,
+              "expected_recall": 0.0588235,
+              "expected_rare": 0.03125,
+              "top_hits": 1.0,
+              "top_false": 19.0,
+              "recall": 0.0588235,
+              "rare_recall": 0.03125,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2000.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 1.0,
+              "found": 0.0,
+              "labeled_positive": 0.0
+            },
+            "16": {
+              "ap": 0.0380807,
+              "expected_hits": 1.2,
+              "expected_false": 18.8,
+              "expected_recall": 0.0705882,
+              "expected_rare": 0.0375,
+              "top_hits": 1.2,
+              "top_false": 18.8,
+              "recall": 0.0705882,
+              "rare_recall": 0.0375,
+              "audit_labels": 0.25,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.75,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.25,
+              "flagged": 1.0,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            },
+            "32": {
+              "ap": 0.053544,
+              "expected_hits": 1.55,
+              "expected_false": 18.45,
+              "expected_recall": 0.0911765,
+              "expected_rare": 0.0671875,
+              "top_hits": 1.55,
+              "top_false": 18.45,
+              "recall": 0.0911765,
+              "rare_recall": 0.0671875,
+              "audit_labels": 0.75,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.25,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.75,
+              "flagged": 0.8,
+              "found": 0.25,
+              "labeled_positive": 0.4
+            }
+          },
+          "fixed": {
+            "8": {
+              "ap": 0.0472431,
+              "expected_hits": 1.15,
+              "expected_false": 18.85,
+              "expected_recall": 0.0676471,
+              "expected_rare": 0.0359375,
+              "top_hits": 1.15,
+              "top_false": 18.85,
+              "recall": 0.0676471,
+              "rare_recall": 0.0359375,
+              "audit_labels": 0.05,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.95,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.05,
+              "flagged": 0.95,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            },
+            "16": {
+              "ap": 0.055511,
+              "expected_hits": 1.25,
+              "expected_false": 18.75,
+              "expected_recall": 0.0735294,
+              "expected_rare": 0.0484375,
+              "top_hits": 1.25,
+              "top_false": 18.75,
+              "recall": 0.0735294,
+              "rare_recall": 0.0484375,
+              "audit_labels": 0.8,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.2,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.8,
+              "flagged": 0.95,
+              "found": 0.1,
+              "labeled_positive": 0.1
+            },
+            "32": {
+              "ap": 0.086755,
+              "expected_hits": 2.1,
+              "expected_false": 17.9,
+              "expected_recall": 0.1235294,
+              "expected_rare": 0.0760417,
+              "top_hits": 2.1,
+              "top_false": 17.9,
+              "recall": 0.1235294,
+              "rare_recall": 0.0760417,
+              "audit_labels": 0.4,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.6,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.4,
+              "flagged": 0.65,
+              "found": 0.35,
+              "labeled_positive": 0.8
+            }
+          },
+          "active": {
+            "8": {
+              "ap": 0.0275513,
+              "expected_hits": 1.0,
+              "expected_false": 19.0,
+              "expected_recall": 0.0588235,
+              "expected_rare": 0.03125,
+              "top_hits": 1.0,
+              "top_false": 19.0,
+              "recall": 0.0588235,
+              "rare_recall": 0.03125,
+              "audit_labels": 0.0,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 2000.0,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.0,
+              "flagged": 1.0,
+              "found": 0.0,
+              "labeled_positive": 0.0
+            },
+            "16": {
+              "ap": 0.0375197,
+              "expected_hits": 1.2,
+              "expected_false": 18.8,
+              "expected_recall": 0.0705882,
+              "expected_rare": 0.046875,
+              "top_hits": 1.2,
+              "top_false": 18.8,
+              "recall": 0.0705882,
+              "rare_recall": 0.046875,
+              "audit_labels": 0.3,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.7,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.3,
+              "flagged": 1.0,
+              "found": 0.05,
+              "labeled_positive": 0.05
+            },
+            "32": {
+              "ap": 0.0491069,
+              "expected_hits": 1.45,
+              "expected_false": 18.55,
+              "expected_recall": 0.0852941,
+              "expected_rare": 0.0546875,
+              "top_hits": 1.45,
+              "top_false": 18.55,
+              "recall": 0.0852941,
+              "rare_recall": 0.0546875,
+              "audit_labels": 0.15,
+              "reviews": 0.0,
+              "false_reviews": 0.0,
+              "deferred": 1999.85,
+              "issued": 0.0,
+              "unsafe": 0.0,
+              "candidates": 0.15,
+              "flagged": 0.85,
+              "found": 0.2,
+              "labeled_positive": 0.35
+            }
+          }
+        },
+        "paired": {
+          "8": {
+            "prior": {
+              "top_hits": {
+                "wins": 20,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 20,
+                "losses": 0
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 20,
+                "losses": 0
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "expected_hits": {
+                "wins": 0,
+                "losses": 0
+              },
+              "found": {
+                "wins": 0,
+                "losses": 0
+              },
+              "ap": {
+                "wins": 0,
+                "losses": 20
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 0,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 0,
+                "losses": 1
+              },
+              "found": {
+                "wins": 0,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 0,
+                "losses": 20
+              }
+            }
+          },
+          "16": {
+            "prior": {
+              "top_hits": {
+                "wins": 18,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 18,
+                "losses": 1
+              },
+              "found": {
+                "wins": 1,
+                "losses": 2
+              },
+              "ap": {
+                "wins": 18,
+                "losses": 2
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 1,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 1,
+                "losses": 1
+              },
+              "found": {
+                "wins": 1,
+                "losses": 2
+              },
+              "ap": {
+                "wins": 1,
+                "losses": 2
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 1,
+                "losses": 1
+              },
+              "expected_hits": {
+                "wins": 1,
+                "losses": 1
+              },
+              "found": {
+                "wins": 1,
+                "losses": 1
+              },
+              "ap": {
+                "wins": 1,
+                "losses": 19
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 1,
+                "losses": 2
+              },
+              "expected_hits": {
+                "wins": 1,
+                "losses": 2
+              },
+              "found": {
+                "wins": 1,
+                "losses": 2
+              },
+              "ap": {
+                "wins": 1,
+                "losses": 19
+              }
+            }
+          },
+          "32": {
+            "prior": {
+              "top_hits": {
+                "wins": 14,
+                "losses": 4
+              },
+              "expected_hits": {
+                "wins": 14,
+                "losses": 5
+              },
+              "found": {
+                "wins": 3,
+                "losses": 6
+              },
+              "ap": {
+                "wins": 17,
+                "losses": 3
+              }
+            },
+            "random": {
+              "top_hits": {
+                "wins": 5,
+                "losses": 3
+              },
+              "expected_hits": {
+                "wins": 5,
+                "losses": 3
+              },
+              "found": {
+                "wins": 3,
+                "losses": 6
+              },
+              "ap": {
+                "wins": 6,
+                "losses": 4
+              }
+            },
+            "raw": {
+              "top_hits": {
+                "wins": 5,
+                "losses": 4
+              },
+              "expected_hits": {
+                "wins": 5,
+                "losses": 4
+              },
+              "found": {
+                "wins": 4,
+                "losses": 5
+              },
+              "ap": {
+                "wins": 5,
+                "losses": 15
+              }
+            },
+            "fixed": {
+              "top_hits": {
+                "wins": 2,
+                "losses": 8
+              },
+              "expected_hits": {
+                "wins": 2,
+                "losses": 8
+              },
+              "found": {
+                "wins": 3,
+                "losses": 6
+              },
+              "ap": {
+                "wins": 3,
+                "losses": 17
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

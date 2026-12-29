@@ -1,0 +1,32 @@
+{
+  "chicago-contracts": {
+    "url": "https://data.cityofchicago.org/resource/rsxa-ify5.csv?%24select=purchase_order_contract_number%2Cvendor_name&%24where=approval_date+%3E%3D+%272018-01-01%27+and+approval_date+%3C+%272024-01-01%27+and+purchase_order_contract_number+is+not+null+and+vendor_name+is+not+null&%24group=purchase_order_contract_number%2Cvendor_name&%24order=purchase_order_contract_number%2Cvendor_name&%24limit=200000",
+    "bytes": 856622,
+    "sha256": "54ac8c5aa1c7b2f87253590ac8476fe979db7c2a9dd59cdf71a23f5fbbc0c0ca"
+  },
+  "chicago-payments": {
+    "url": "https://data.cityofchicago.org/resource/s4vu-giwb.csv?%24select=contract_number%2Cvendor_name&%24where=check_date+%3D+%272024%27+and+contract_number+is+not+null+and+vendor_name+is+not+null&%24group=contract_number%2Cvendor_name&%24order=contract_number%2Cvendor_name&%24limit=200000",
+    "bytes": 155003,
+    "sha256": "e18ff21324027f682690447863baa87a5c7e115a807083523f0097c3d8963792"
+  },
+  "baton-contracts": {
+    "url": "https://data.brla.gov/resource/2ung-w7t4.csv?%24select=source_document%2Cvendor_name_1&%24where=input_date+%3E%3D+%272018-01-01%27+and+input_date+%3C+%272024-01-01%27+and+source_document+is+not+null+and+vendor_name_1+is+not+null&%24group=source_document%2Cvendor_name_1&%24order=source_document%2Cvendor_name_1&%24limit=200000",
+    "bytes": 2219025,
+    "sha256": "67d9be8ede1984a70f7dc33dbb7107e217a0e94a9c6637877136252b98fd1f5d"
+  },
+  "baton-payments": {
+    "url": "https://data.brla.gov/resource/7qhq-wwsg.csv?%24select=source_document%2Cvendor_name&%24where=check_date+%3E%3D+%272024-01-01%27+and+check_date+%3C+%272025-01-01%27+and+source_document+is+not+null+and+vendor_name+is+not+null&%24group=source_document%2Cvendor_name&%24order=source_document%2Cvendor_name&%24limit=200000",
+    "bytes": 370345,
+    "sha256": "efa1ffdab33901d8a57fc3bb26bd184153610c1d286ec61bd551d771d099c24c"
+  },
+  "cook-contracts": {
+    "url": "https://datacatalog.cookcountyil.gov/resource/qh8j-6k63.csv?%24select=vendor_number%2Cvendor_name&%24where=start_date+%3E%3D+%272018-01-01%27+and+start_date+%3C+%272024-01-01%27+and+vendor_number+is+not+null+and+vendor_name+is+not+null&%24group=vendor_number%2Cvendor_name&%24order=vendor_number%2Cvendor_name&%24limit=200000",
+    "bytes": 13120,
+    "sha256": "9c4549ad5d971e6ea8d747626967246330a97b7b5d5d17a91d7f0d1a3f5abc84"
+  },
+  "cook-payments": {
+    "url": "https://datacatalog.cookcountyil.gov/resource/4h27-5s9x.csv?%24select=vendor_number%2Cvendor_name&%24where=check_date+%3E%3D+%272024-01-01%27+and+check_date+%3C+%272025-01-01%27+and+vendor_number+is+not+null+and+vendor_name+is+not+null&%24group=vendor_number%2Cvendor_name&%24order=vendor_number%2Cvendor_name&%24limit=200000",
+    "bytes": 257517,
+    "sha256": "f454a435e52b14e7d13321621c2148b7d88d1bf3778f96332e675abe746f5794"
+  }
+}

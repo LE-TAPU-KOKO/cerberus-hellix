@@ -1,0 +1,26 @@
+{
+  "cert": {
+    "start": 0,
+    "stop": 58514706,
+    "sha256": "a770601339829d544535b3cb08b2f2020a1feaa81bd88cdbfc2d452444f12a13",
+    "url": "https://huggingface.co/datasets/jinmang2/cert_insider_threat/resolve/010e4562bb025ea15ea73c7a1f9231037b237ad2/r4.2/logon.csv"
+  },
+  "truth": {
+    "start": 0,
+    "stop": 4846,
+    "sha256": "606635837c684ad11e464075ecf97bc5df325ff7d7f64614d2d8c8af18051669",
+    "url": "https://huggingface.co/datasets/Taqui/lanl-cyber-datasets/resolve/26b44e74f7ee7fd76acd37c1bef97064a423c977/lanl-2015/redteam.txt.gz"
+  },
+  "rba": {
+    "start": 0,
+    "stop": 671088640,
+    "sha256": "8a9729800d761f46e20f87ace86f946db2d8d042d2557f9854e49c7a067b7915",
+    "url": "https://huggingface.co/datasets/ersindemirel94/rba-dataset/resolve/933d3a43ceba49f4e16bdb1ec5a8482667312391/rba-dataset.csv"
+  },
+  "lanl": {
+    "start": 9014578034,
+    "stop": 10332751559,
+    "sha256": "7fd3f011b138cd74f0fedd32ba2370a8d7ed1236ba42b0b31ba3b16c42b58517",
+    "url": "https://huggingface.co/datasets/Taqui/lanl-cyber-datasets/resolve/26b44e74f7ee7fd76acd37c1bef97064a423c977/lanl-2015/auth.txt"
+  }
+}

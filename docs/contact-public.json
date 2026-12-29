@@ -1,0 +1,486 @@
+{
+  "directory": {
+    "prior_device_records": 57,
+    "prior_first": 3,
+    "behavior": {
+      "all": {
+        "n": 60050,
+        "scored": 60050,
+        "flags": 9972,
+        "marked": 50,
+        "tp": 45,
+        "recall": 0.9,
+        "precision": 0.004512635379061372,
+        "background_per_100k": 16545.0,
+        "ap": 0.01873838084855503,
+        "recall95": [
+          0.7863950966521162,
+          0.956524876008429
+        ]
+      },
+      "first": {
+        "n": 5000,
+        "scored": 5000,
+        "flags": 0,
+        "marked": 3,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.0004806791106670878,
+        "recall95": [
+          0.0,
+          0.5615060804490177
+        ]
+      }
+    },
+    "proxy": {
+      "all": {
+        "n": 60050,
+        "scored": 60050,
+        "flags": 35665,
+        "marked": 50,
+        "tp": 50,
+        "recall": 1.0,
+        "precision": 0.0014019346698443853,
+        "background_per_100k": 59358.333333333336,
+        "ap": 0.0014019346698443853,
+        "recall95": [
+          0.9286499658256813,
+          1.0
+        ]
+      },
+      "first": {
+        "n": 5000,
+        "scored": 5000,
+        "flags": 287,
+        "marked": 3,
+        "tp": 3,
+        "recall": 1.0,
+        "precision": 0.010452961672473868,
+        "background_per_100k": 5683.410046027617,
+        "ap": 0.010452961672473868,
+        "recall95": [
+          0.43849391955098227,
+          1.0
+        ]
+      }
+    },
+    "diagnostic_recent": {
+      "all": {
+        "n": 60050,
+        "scored": 57,
+        "flags": 50,
+        "marked": 50,
+        "tp": 50,
+        "recall": 1.0,
+        "precision": 1.0,
+        "background_per_100k": 0.0,
+        "ap": 1.0,
+        "recall95": [
+          0.9286499658256813,
+          1.0
+        ]
+      },
+      "first": {
+        "n": 5000,
+        "scored": 3,
+        "flags": 3,
+        "marked": 3,
+        "tp": 3,
+        "recall": 1.0,
+        "precision": 1.0,
+        "background_per_100k": 0.0,
+        "ap": null,
+        "recall95": [
+          0.43849391955098227,
+          1.0
+        ]
+      }
+    },
+    "diagnostic_reuse": {
+      "all": {
+        "n": 60050,
+        "scored": 60050,
+        "flags": 35615,
+        "marked": 50,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "background_per_100k": 59358.333333333336,
+        "ap": 0.0008326394671107411,
+        "recall95": [
+          0.0,
+          0.07135003417431873
+        ]
+      },
+      "first": {
+        "n": 5000,
+        "scored": 5000,
+        "flags": 284,
+        "marked": 3,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "background_per_100k": 5683.410046027617,
+        "ap": 0.0006,
+        "recall95": [
+          0.0,
+          0.5615060804490177
+        ]
+      }
+    }
+  },
+  "investigator": {
+    "prior_device_records": 0,
+    "prior_first": 0,
+    "behavior": {
+      "all": {
+        "n": 936,
+        "scored": 936,
+        "flags": 8,
+        "marked": 164,
+        "tp": 5,
+        "recall": 0.03048780487804878,
+        "precision": 0.625,
+        "background_per_100k": 388.60103626943004,
+        "ap": 0.18293869570817056,
+        "recall95": [
+          0.013091251114609851,
+          0.06937698083742111
+        ]
+      },
+      "first": {
+        "n": 80,
+        "scored": 80,
+        "flags": 0,
+        "marked": 12,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.19193115965174468,
+        "recall95": [
+          0.0,
+          0.2425007574992425
+        ]
+      }
+    },
+    "proxy": {
+      "all": {
+        "n": 936,
+        "scored": 936,
+        "flags": 0,
+        "marked": 164,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.1752136752136752,
+        "recall95": [
+          0.0,
+          0.022888247013851153
+        ]
+      },
+      "first": {
+        "n": 80,
+        "scored": 80,
+        "flags": 0,
+        "marked": 12,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.15,
+        "recall95": [
+          0.0,
+          0.2425007574992425
+        ]
+      }
+    },
+    "diagnostic_recent": {
+      "all": {
+        "n": 936,
+        "scored": 0,
+        "flags": 0,
+        "marked": 164,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null,
+        "recall95": [
+          0.0,
+          0.022888247013851153
+        ]
+      },
+      "first": {
+        "n": 80,
+        "scored": 0,
+        "flags": 0,
+        "marked": 12,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null,
+        "recall95": [
+          0.0,
+          0.2425007574992425
+        ]
+      }
+    },
+    "diagnostic_reuse": {
+      "all": {
+        "n": 936,
+        "scored": 936,
+        "flags": 0,
+        "marked": 164,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.1752136752136752,
+        "recall95": [
+          0.0,
+          0.022888247013851153
+        ]
+      },
+      "first": {
+        "n": 80,
+        "scored": 80,
+        "flags": 0,
+        "marked": 12,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.15,
+        "recall95": [
+          0.0,
+          0.2425007574992425
+        ]
+      }
+    }
+  },
+  "manager": {
+    "prior_device_records": 0,
+    "prior_first": 0,
+    "behavior": {
+      "all": {
+        "n": 2000,
+        "scored": 2000,
+        "flags": 401,
+        "marked": 800,
+        "tp": 283,
+        "recall": 0.35375,
+        "precision": 0.7057356608478803,
+        "background_per_100k": 9833.333333333334,
+        "ap": 0.5878934470846321,
+        "recall95": [
+          0.3213879041519419,
+          0.38750996826471334
+        ]
+      },
+      "first": {
+        "n": 599,
+        "scored": 599,
+        "flags": 0,
+        "marked": 68,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.0742294689034381,
+        "recall95": [
+          0.0,
+          0.05347319658804926
+        ]
+      }
+    },
+    "proxy": {
+      "all": {
+        "n": 2000,
+        "scored": 0,
+        "flags": 0,
+        "marked": 800,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null,
+        "recall95": [
+          0.0,
+          0.004779050997111869
+        ]
+      },
+      "first": {
+        "n": 599,
+        "scored": 0,
+        "flags": 0,
+        "marked": 68,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null,
+        "recall95": [
+          0.0,
+          0.05347319658804926
+        ]
+      }
+    },
+    "diagnostic_recent": {
+      "all": {
+        "n": 2000,
+        "scored": 0,
+        "flags": 0,
+        "marked": 800,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null,
+        "recall95": [
+          0.0,
+          0.004779050997111869
+        ]
+      },
+      "first": {
+        "n": 599,
+        "scored": 0,
+        "flags": 0,
+        "marked": 68,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null,
+        "recall95": [
+          0.0,
+          0.05347319658804926
+        ]
+      }
+    },
+    "diagnostic_reuse": {
+      "all": {
+        "n": 2000,
+        "scored": 0,
+        "flags": 0,
+        "marked": 800,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null,
+        "recall95": [
+          0.0,
+          0.004779050997111869
+        ]
+      },
+      "first": {
+        "n": 599,
+        "scored": 0,
+        "flags": 0,
+        "marked": 68,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": null,
+        "recall95": [
+          0.0,
+          0.05347319658804926
+        ]
+      }
+    }
+  },
+  "ehr": {
+    "proxy": {
+      "all": {
+        "n": 3757,
+        "scored": 1946,
+        "flags": 0,
+        "marked": 473,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.11921891058581706,
+        "recall95": [
+          0.0,
+          0.008056344077362377
+        ]
+      },
+      "first": {
+        "n": 150,
+        "scored": 77,
+        "flags": 0,
+        "marked": 9,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.06493506493506493,
+        "recall95": [
+          0.0,
+          0.2991527535509594
+        ]
+      }
+    }
+  },
+  "pay": {
+    "proxy": {
+      "all": {
+        "n": 99887,
+        "scored": 99887,
+        "flags": 0,
+        "marked": 1983,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.019852433249572015,
+        "recall95": [
+          0.0,
+          0.0019335210215046836
+        ]
+      },
+      "first": {
+        "n": 36701,
+        "scored": 36701,
+        "flags": 0,
+        "marked": 725,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.01975423012996921,
+        "recall95": [
+          0.0,
+          0.0052708297660287225
+        ]
+      }
+    }
+  },
+  "baf": {
+    "proxy": {
+      "all": {
+        "n": 1000000,
+        "scored": 999641,
+        "flags": 0,
+        "marked": 11029,
+        "tp": 0,
+        "recall": 0.0,
+        "precision": null,
+        "background_per_100k": 0.0,
+        "ap": 0.011028959396423316,
+        "recall95": [
+          0.0,
+          0.00034819678730817633
+        ]
+      },
+      "maximum_emails": 2
+    }
+  }
+}

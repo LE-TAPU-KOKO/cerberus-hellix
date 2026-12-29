@@ -1,0 +1,37 @@
+{
+  "web.zip": {
+    "url": "https://archive.ics.uci.edu/static/public/327/phishing+websites.zip",
+    "bytes": 1011184,
+    "sha256": "514f582cb44cba17251baf1d59f64cddff16efa2b644d091ce8d2a1e8d492940"
+  },
+  "phi.zip": {
+    "url": "https://archive.ics.uci.edu/static/public/967/phiusiil+phishing+url+dataset.zip",
+    "bytes": 15376007,
+    "sha256": "0a639fd03aea6308c5b1c10c92aa23c2ce1505447a9137271865cd0badc9a59a"
+  },
+  "birds.yaml": {
+    "url": "https://raw.githubusercontent.com/welinder/cubam/fe5ba700f1adbb489c69af311558d64370d73d36/demo/bluebirds/labels.yaml",
+    "bytes": 58941,
+    "sha256": "8b1b28e4b869b19bb03beac476c7073149cef784f9524ebe17380a1292a6126c"
+  },
+  "truth.yaml": {
+    "url": "https://raw.githubusercontent.com/welinder/cubam/fe5ba700f1adbb489c69af311558d64370d73d36/demo/bluebirds/gt.yaml",
+    "bytes": 1533,
+    "sha256": "c9eb769c845ca99495a07b5c28c4290c78436fd8eac65c0747736c4ef8126340"
+  },
+  "workers.txt": {
+    "url": "https://raw.githubusercontent.com/ipeirotis/Get-Another-Label/9fe6c56a7a157dba1a12018f696bad56806125b7/data/HITspam-UsingCrowdflower/labels.txt",
+    "bytes": 3247714,
+    "sha256": "90f1b56b7599516c1ec08c6afe48f20f8220e1e526ad9b83c3fc661534069236"
+  },
+  "gold.txt": {
+    "url": "https://raw.githubusercontent.com/ipeirotis/Get-Another-Label/9fe6c56a7a157dba1a12018f696bad56806125b7/data/HITspam-UsingCrowdflower/gold.txt",
+    "bytes": 6909,
+    "sha256": "c95dfdd5cb011acf94de90464914aad7df7aecd73b837ee0ebcf3a7812efb515"
+  },
+  "holdout.zip": {
+    "url": "https://archive.ics.uci.edu/static/public/379/website+phishing.zip",
+    "bytes": 33767,
+    "sha256": "fa029c3b079b6bfb4f0833c0ec94a778a20522161b028273e81ac3b93ee8bfee"
+  }
+}

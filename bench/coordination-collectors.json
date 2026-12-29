@@ -1,0 +1,110 @@
+{
+  "FC-Provenance": {
+    "source": "Provenance",
+    "service": "meridian.demo",
+    "domain": "FC-Provenance",
+    "public_key": "TPw+Bq6fx8JMyT5RZgfWo7ep5W+4TszF/xsbDeQ6P5I="
+  },
+  "FC-Enrollment": {
+    "source": "Enrollment",
+    "service": "meridian.demo",
+    "domain": "FC-Enrollment",
+    "public_key": "MsW5n7ZHzRhDRbhUTtzupXo+A5uOqy6OezPKRqLedzg="
+  },
+  "FC-Relationships": {
+    "source": "Relationships",
+    "service": "meridian.demo",
+    "domain": "FC-Relationships",
+    "public_key": "UZujmDj99C5AewZjXh4IyJ/+TrFJHFQhnd0dFY2G/2M="
+  },
+  "FC-Authorization": {
+    "source": "Authorization",
+    "service": "meridian.demo",
+    "domain": "FC-Authorization",
+    "public_key": "FBIaEp/Dl/F0kTBD1aesBVVFYuiSqMbEbYMYsKQdRA0="
+  },
+  "FC-Continuity": {
+    "source": "Continuity",
+    "domain": "FC-Continuity",
+    "service": "meridian.demo",
+    "public_key": "D+T6PYKSmV7UapC3KIbBjYc2vZx3k7wGaGSP0E1QACA="
+  },
+  "FC-Confirmation": {
+    "source": "Confirmation",
+    "domain": "FC-Confirmation",
+    "service": "meridian.demo",
+    "public_key": "DLrWsS9vRJyvfAukYYce/LZeYieQ1kjebZbqE3qGy3k="
+  },
+  "FC-Permission": {
+    "source": "Permission",
+    "domain": "FC-Permission",
+    "service": "meridian.demo",
+    "public_key": "7BYfVt9tyPXj3slJ6GWiCKnOIAsV7DIhbOyuvooDK4E="
+  },
+  "FC-Audit": {
+    "source": "Audit",
+    "domain": "FC-Audit",
+    "service": "meridian.demo",
+    "public_key": "WnOiLjG1ewPiGQSW/lrBcEMArOKUKCeFNsM2G11C7yY="
+  },
+  "FC-Mandates": {
+    "source": "Mandates",
+    "domain": "FC-Mandates",
+    "service": "meridian.demo",
+    "public_key": "0aPIG+DPCMQF+QGURUrrUH+tC4uy0ozT5jeekx1bEmI="
+  },
+  "FC-Payee": {
+    "source": "Payee",
+    "domain": "FC-Payee",
+    "service": "meridian.demo",
+    "public_key": "+z6gT3/AwMQFG7MmpG5rld9UTJ4Bc+sjrfKOFnCvlCo="
+  },
+  "FC-Demand": {
+    "source": "Demand",
+    "domain": "FC-Demand",
+    "service": "meridian.demo",
+    "public_key": "NxK25xtbWr7F0kmWaTO/VqYSVar1I3zflp3E2aKn0CA="
+  },
+  "FC-Standing": {
+    "source": "Standing",
+    "domain": "FC-Standing",
+    "service": "meridian.demo",
+    "public_key": "PRaH/rT3sGtMH/U7lRFGfB1fEyQu5aWLVzfEb9zL7IM="
+  },
+  "FC-Callback": {
+    "source": "Callback",
+    "domain": "FC-Callback",
+    "service": "meridian.demo",
+    "public_key": "k/q0UwTwLKuyFRxVXJR2GthewgCPrtmkjI1ghlGEvCo="
+  },
+  "FC-Communication": {
+    "source": "Communication",
+    "domain": "FC-Communication",
+    "service": "meridian.demo",
+    "public_key": "6Vn+CDtLhB6TZKd9x9tTNDk85UDbt15AHg5hhsIBuLc="
+  },
+  "FC-Organization": {
+    "source": "Organization",
+    "domain": "FC-Organization",
+    "service": "meridian.demo",
+    "public_key": "C0Uo2XGVe8DdPDMIWgd+nOHylznUMylaPyuKpIIMBXk="
+  },
+  "FC-AuditA": {
+    "source": "Assurance",
+    "domain": "FC-AuditA",
+    "service": "meridian.demo",
+    "public_key": "LHAq7tpo3iAsPCjqXfhzSFKkjy2RdWgozadc++ECcfA="
+  },
+  "FC-AuditB": {
+    "source": "Assurance",
+    "domain": "FC-AuditB",
+    "service": "meridian.demo",
+    "public_key": "dIZekP/aAfVfyBhQnzX6kOIibFWGYN9VuTzIZ4tIHYI="
+  },
+  "FC-AuditC": {
+    "source": "Assurance",
+    "domain": "FC-AuditC",
+    "service": "meridian.demo",
+    "public_key": "sUxukFWfa2+iJ6wHXREEvaymMHsZEdhefGoEfCaXoMU="
+  }
+}

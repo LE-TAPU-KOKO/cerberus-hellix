@@ -1,0 +1,155 @@
+{
+  "FC-Provenance": {
+    "source": "Provenance",
+    "service": "atlas.demo",
+    "domain": "FC-Provenance",
+    "public_key": "cUoWSFtSs6PwyzEityZz+1wOisBDUyL81ITkcBeRaIk="
+  },
+  "FC-Enrollment": {
+    "source": "Enrollment",
+    "service": "atlas.demo",
+    "domain": "FC-Enrollment",
+    "public_key": "NBFAGOWJL9kksdPCwreMTRasbM5cU03msYuEn02h8uI="
+  },
+  "FC-Relationships": {
+    "source": "Relationships",
+    "service": "atlas.demo",
+    "domain": "FC-Relationships",
+    "public_key": "7pyxUpneQ0i3c2gijyhQrJdnf3S27KBEVkspj6yHXGw="
+  },
+  "FC-Authorization": {
+    "source": "Authorization",
+    "service": "atlas.demo",
+    "domain": "FC-Authorization",
+    "public_key": "KGzpRRnfl8MHQnVAfLXceCKwACbZtpm9msfREX3EoVo="
+  },
+  "FC-Continuity": {
+    "source": "Continuity",
+    "domain": "FC-Continuity",
+    "service": "atlas.demo",
+    "public_key": "/buk1FahTYFpTUpMM/+kXFpN4wILK/T4301fjV1sBls="
+  },
+  "FC-Confirmation": {
+    "source": "Confirmation",
+    "domain": "FC-Confirmation",
+    "service": "atlas.demo",
+    "public_key": "I4YXi+Xfiswzwmln9IycFzfyn4wRwI6w2xheXMlI0AM="
+  },
+  "FC-Permission": {
+    "source": "Permission",
+    "domain": "FC-Permission",
+    "service": "atlas.demo",
+    "public_key": "Is1bFqNbteKXeVVyuxAQDrn5HQ6A7FYc3h4E5v8sQBw="
+  },
+  "FC-Audit": {
+    "source": "Audit",
+    "domain": "FC-Audit",
+    "service": "atlas.demo",
+    "public_key": "lQ7vpSU/AaalGh+gynNv/pcl1+hJNJIDNWTOwljZmYk="
+  },
+  "FC-Mandates": {
+    "source": "Mandates",
+    "domain": "FC-Mandates",
+    "service": "atlas.demo",
+    "public_key": "ZUW/qzwWZe8fXvFYLezwFoMVpbpyeSoA9WdZF45pOAE="
+  },
+  "FC-Payee": {
+    "source": "Payee",
+    "domain": "FC-Payee",
+    "service": "atlas.demo",
+    "public_key": "hAokerlQibiOB1Rpl4mknxhAurfoxx89oCtFcpexF0M="
+  },
+  "FC-Demand": {
+    "source": "Demand",
+    "domain": "FC-Demand",
+    "service": "atlas.demo",
+    "public_key": "CF7hxV1JkKXOwuwJBKSiV6o80jx8bn66hLaNffd4ubw="
+  },
+  "FC-Standing": {
+    "source": "Standing",
+    "domain": "FC-Standing",
+    "service": "atlas.demo",
+    "public_key": "S9HnEwZJHNQU7pOVJTbHYgPuwbShv6tkS1UeJvewIrg="
+  },
+  "FC-Callback": {
+    "source": "Callback",
+    "domain": "FC-Callback",
+    "service": "atlas.demo",
+    "public_key": "tG5U4kAaiP2V6nJgkCW36fanHC4fqZ1n1O5cPv5PA7s="
+  },
+  "FC-Communication": {
+    "source": "Communication",
+    "domain": "FC-Communication",
+    "service": "atlas.demo",
+    "public_key": "rFiFzaxWo/5vTmkAVIX2t1qlWSrE57N8u/6sqtywbUc="
+  },
+  "FC-Organization": {
+    "source": "Organization",
+    "domain": "FC-Organization",
+    "service": "atlas.demo",
+    "public_key": "7CKfhZ/7eXYQ5T9IbsjHqXUnPR+MxqusOBHG3rfX6Fg="
+  },
+  "FC-AuditA": {
+    "source": "Assurance",
+    "domain": "FC-AuditA",
+    "service": "atlas.demo",
+    "public_key": "ktPxl57XKluiQoUUrZNNUrj4z7BrlVTgX5Aw/wBePbE="
+  },
+  "FC-AuditB": {
+    "source": "Assurance",
+    "domain": "FC-AuditB",
+    "service": "atlas.demo",
+    "public_key": "q1Lt4vQAyJKTwUozFErAUOHpT+wWPQtlwkpfpvfapy4="
+  },
+  "FC-AuditC": {
+    "source": "Assurance",
+    "domain": "FC-AuditC",
+    "service": "atlas.demo",
+    "public_key": "9oV3lg0U6CywR5iXlN7jQAKK5bA8eeWoA14vzwOX7Ow="
+  },
+  "registry-A": {
+    "domain": "registry-A",
+    "source": "Lineage",
+    "roots": [
+      "origin-0"
+    ],
+    "service": "atlas.demo",
+    "public_key": "YMZYa2mTH2S9wznrLkbNL5u6Ia28MIYsbUG0rbcO/qU="
+  },
+  "registry-B": {
+    "domain": "registry-B",
+    "source": "Lineage",
+    "roots": [
+      "origin-1"
+    ],
+    "service": "atlas.demo",
+    "public_key": "Xt9nx4yNokt/AN/rbhsT806lkioI1cY1ygVpL6kEuhU="
+  },
+  "registry-C": {
+    "domain": "registry-C",
+    "source": "Lineage",
+    "roots": [
+      "origin-2"
+    ],
+    "service": "atlas.demo",
+    "public_key": "wU0f9Yd+4AcfGpMKCoqN3P6LN2OqXA7Q9QB9HRhNNa0="
+  },
+  "registry-D": {
+    "domain": "registry-D",
+    "source": "Lineage",
+    "roots": [
+      "origin-3"
+    ],
+    "service": "atlas.demo",
+    "public_key": "YfSCne1pMElEolwxsfPOKH/N1KYcI30uJ3awHsSvtrM="
+  },
+  "registry-E": {
+    "domain": "registry-E",
+    "source": "Lineage",
+    "roots": [
+      "origin-4"
+    ],
+    "service": "atlas.demo",
+    "public_key": "Y2vgn2aVkV5PW1T2XYJ/9OZj857StBbQfhjk+Q5f6o0="
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "enterprise": {
+    "graph": {
+      "marked": 0,
+      "background": 498,
+      "budget": 4,
+      "scorable_marks": 0,
+      "reachable": 0,
+      "recall_ceiling": null
+    },
+    "continual": {
+      "marked": 0,
+      "background": 498,
+      "budget": 4,
+      "scorable_marks": 0,
+      "reachable": 0,
+      "recall_ceiling": null
+    }
+  },
+  "linux": {
+    "graph": {
+      "marked": 6,
+      "background": 11239,
+      "budget": 112,
+      "scorable_marks": 1,
+      "reachable": 1,
+      "recall_ceiling": 0.16666666666666666
+    },
+    "continual": {
+      "marked": 6,
+      "background": 11239,
+      "budget": 112,
+      "scorable_marks": 1,
+      "reachable": 1,
+      "recall_ceiling": 0.16666666666666666
+    }
+  },
+  "sessions": {
+    "backoff": {
+      "marked": 4977,
+      "background": 45023,
+      "budget": 450,
+      "scorable_marks": 4976,
+      "reachable": 46,
+      "recall_ceiling": 0.009242515571629495
+    },
+    "continual_backoff": {
+      "marked": 4977,
+      "background": 45023,
+      "budget": 450,
+      "scorable_marks": 4976,
+      "reachable": 38,
+      "recall_ceiling": 0.007635121559172192
+    },
+    "population": {
+      "marked": 4977,
+      "background": 45023,
+      "budget": 450,
+      "scorable_marks": 4977,
+      "reachable": 59,
+      "recall_ceiling": 0.011854530841872614
+    }
+  },
+  "cloud": {
+    "backoff": {
+      "marked": 76,
+      "background": 371,
+      "budget": 3,
+      "scorable_marks": 74,
+      "reachable": 0,
+      "recall_ceiling": 0.0
+    },
+    "continual_backoff": {
+      "marked": 76,
+      "background": 371,
+      "budget": 3,
+      "scorable_marks": 74,
+      "reachable": 0,
+      "recall_ceiling": 0.0
+    },
+    "population": {
+      "marked": 76,
+      "background": 371,
+      "budget": 3,
+      "scorable_marks": 76,
+      "reachable": 1,
+      "recall_ceiling": 0.013157894736842105
+    }
+  }
+}

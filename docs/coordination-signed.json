@@ -1,0 +1,4006 @@
+{
+  "stress": [
+    {
+      "case": "contrary-0",
+      "changed": [],
+      "panel": "adverse",
+      "decision": "review",
+      "reason": "reciprocal approvals with adverse history"
+    },
+    {
+      "case": "contrary-1",
+      "changed": [
+        0
+      ],
+      "panel": "adverse",
+      "decision": "review",
+      "reason": "reciprocal approvals with adverse history"
+    },
+    {
+      "case": "contrary-1",
+      "changed": [
+        1
+      ],
+      "panel": "adverse",
+      "decision": "review",
+      "reason": "reciprocal approvals with adverse history"
+    },
+    {
+      "case": "contrary-1",
+      "changed": [
+        2
+      ],
+      "panel": "adverse",
+      "decision": "review",
+      "reason": "reciprocal approvals with adverse history"
+    },
+    {
+      "case": "contrary-2",
+      "changed": [
+        0,
+        1
+      ],
+      "panel": "reliable",
+      "decision": "undecided",
+      "reason": "reciprocal approvals"
+    },
+    {
+      "case": "contrary-2",
+      "changed": [
+        0,
+        2
+      ],
+      "panel": "reliable",
+      "decision": "undecided",
+      "reason": "reciprocal approvals"
+    },
+    {
+      "case": "contrary-2",
+      "changed": [
+        1,
+        2
+      ],
+      "panel": "reliable",
+      "decision": "undecided",
+      "reason": "reciprocal approvals"
+    },
+    {
+      "case": "thin",
+      "changed": [],
+      "panel": "uncertain",
+      "decision": "undecided",
+      "reason": "reciprocal approvals"
+    },
+    {
+      "case": "duplicate",
+      "changed": [],
+      "panel": "repeated auditor",
+      "decision": "undecided",
+      "reason": "reciprocal approvals"
+    }
+  ],
+  "profiles": {
+    "standard": {
+      "primary": {
+        "first": {
+          "baseline": {
+            "n": 240,
+            "scored": 240,
+            "flags": 0,
+            "marked": 24,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.13798057582897533
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 24,
+            "reasons": {
+              "independent evidence agrees": 240
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "ownership": {
+            "n": 240,
+            "scored": 233,
+            "flags": 13,
+            "marked": 24,
+            "tp": 12,
+            "recall": 0.5,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 462.962962962963,
+            "recall95": [
+              0.31427131627763083,
+              0.6857286837223692
+            ],
+            "undecided": 7,
+            "deferred_marks": 1,
+            "supported_marks": 11,
+            "reasons": {
+              "dependent evidence sources": 5,
+              "supplier control conflict": 13,
+              "checks agree": 220,
+              "organization missing": 2
+            },
+            "false_reasons": {
+              "supplier control conflict": 1
+            },
+            "passed": false
+          },
+          "reciprocity": {
+            "n": 240,
+            "scored": 222,
+            "flags": 13,
+            "marked": 24,
+            "tp": 12,
+            "recall": 0.5,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 462.962962962963,
+            "recall95": [
+              0.31427131627763083,
+              0.6857286837223692
+            ],
+            "undecided": 18,
+            "deferred_marks": 11,
+            "supported_marks": 1,
+            "reasons": {
+              "dependent evidence sources": 4,
+              "supplier control conflict": 13,
+              "checks agree": 209,
+              "reciprocal approvals": 12,
+              "organization missing": 2
+            },
+            "false_reasons": {
+              "supplier control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 240,
+            "scored": 224,
+            "flags": 23,
+            "marked": 24,
+            "tp": 22,
+            "recall": 0.9166666666666666,
+            "precision": 0.9565217391304348,
+            "background_per_100k": 462.962962962963,
+            "recall95": [
+              0.7415078479854941,
+              0.9768416721570264
+            ],
+            "undecided": 16,
+            "deferred_marks": 1,
+            "supported_marks": 1,
+            "reasons": {
+              "dependent evidence sources": 4,
+              "supplier control conflict": 13,
+              "checks agree": 201,
+              "audits adverse": 4,
+              "reciprocal approvals with adverse history": 10,
+              "organization missing": 2,
+              "audits uncertain": 4,
+              "reciprocal approvals": 2
+            },
+            "false_reasons": {
+              "supplier control conflict": 1
+            },
+            "passed": true
+          },
+          "reversals": 12,
+          "adverse": 14
+        },
+        "all": {
+          "baseline": {
+            "n": 480,
+            "scored": 480,
+            "flags": 0,
+            "marked": 45,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.07865426194064076
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 45,
+            "reasons": {
+              "independent evidence agrees": 480
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "ownership": {
+            "n": 480,
+            "scored": 471,
+            "flags": 24,
+            "marked": 45,
+            "tp": 23,
+            "recall": 0.5111111111111111,
+            "precision": 0.9583333333333334,
+            "background_per_100k": 229.88505747126436,
+            "recall95": [
+              0.37004224326489754,
+              0.6504321064697549
+            ],
+            "undecided": 9,
+            "deferred_marks": 1,
+            "supported_marks": 21,
+            "reasons": {
+              "dependent evidence sources": 6,
+              "checks agree": 447,
+              "supplier control conflict": 24,
+              "organization missing": 3
+            },
+            "false_reasons": {
+              "supplier control conflict": 1
+            },
+            "passed": false
+          },
+          "reciprocity": {
+            "n": 480,
+            "scored": 448,
+            "flags": 24,
+            "marked": 45,
+            "tp": 23,
+            "recall": 0.5111111111111111,
+            "precision": 0.9583333333333334,
+            "background_per_100k": 229.88505747126436,
+            "recall95": [
+              0.37004224326489754,
+              0.6504321064697549
+            ],
+            "undecided": 32,
+            "deferred_marks": 21,
+            "supported_marks": 1,
+            "reasons": {
+              "dependent evidence sources": 5,
+              "checks agree": 424,
+              "supplier control conflict": 24,
+              "reciprocal approvals": 24,
+              "organization missing": 3
+            },
+            "false_reasons": {
+              "supplier control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 480,
+            "scored": 454,
+            "flags": 43,
+            "marked": 45,
+            "tp": 42,
+            "recall": 0.9333333333333333,
+            "precision": 0.9767441860465116,
+            "background_per_100k": 229.88505747126436,
+            "recall95": [
+              0.8214312561135918,
+              0.977068383537853
+            ],
+            "undecided": 26,
+            "deferred_marks": 2,
+            "supported_marks": 1,
+            "reasons": {
+              "dependent evidence sources": 5,
+              "checks agree": 411,
+              "supplier control conflict": 24,
+              "reciprocal approvals with adverse history": 19,
+              "audits adverse": 8,
+              "audits uncertain": 5,
+              "organization missing": 3,
+              "reciprocal approvals": 5
+            },
+            "false_reasons": {
+              "supplier control conflict": 1
+            },
+            "passed": true
+          },
+          "reversals": 24,
+          "adverse": 27
+        },
+        "unseen": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 8,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.3244156195108769
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 8,
+            "reasons": {
+              "independent evidence agrees": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "ownership": {
+            "n": 120,
+            "scored": 116,
+            "flags": 8,
+            "marked": 8,
+            "tp": 8,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6755843804891231,
+              1.0
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "dependent evidence sources": 3,
+              "checks agree": 108,
+              "organization missing": 1,
+              "supplier control conflict": 8
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "reciprocity": {
+            "n": 120,
+            "scored": 116,
+            "flags": 8,
+            "marked": 8,
+            "tp": 8,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6755843804891231,
+              1.0
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "dependent evidence sources": 3,
+              "checks agree": 108,
+              "organization missing": 1,
+              "supplier control conflict": 8
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "full": {
+            "n": 120,
+            "scored": 114,
+            "flags": 8,
+            "marked": 8,
+            "tp": 8,
+            "recall": 1.0,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6755843804891231,
+              1.0
+            ],
+            "undecided": 6,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "dependent evidence sources": 3,
+              "checks agree": 106,
+              "organization missing": 1,
+              "audits adverse": 1,
+              "supplier control conflict": 8,
+              "audits uncertain": 1
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "reversals": 0,
+          "adverse": 1
+        }
+      },
+      "replicates": [
+        {
+          "first": {
+            "baseline": {
+              "n": 240,
+              "scored": 240,
+              "flags": 0,
+              "marked": 27,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.1245590371446358
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 27,
+              "reasons": {
+                "independent evidence agrees": 240
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 240,
+              "scored": 237,
+              "flags": 17,
+              "marked": 27,
+              "tp": 16,
+              "recall": 0.5925925925925926,
+              "precision": 0.9411764705882353,
+              "background_per_100k": 469.4835680751174,
+              "recall95": [
+                0.4072638305536409,
+                0.7548548662714265
+              ],
+              "undecided": 3,
+              "deferred_marks": 0,
+              "supported_marks": 11,
+              "reasons": {
+                "checks agree": 220,
+                "organization missing": 2,
+                "supplier control conflict": 17,
+                "dependent evidence sources": 1
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 240,
+              "scored": 221,
+              "flags": 17,
+              "marked": 27,
+              "tp": 16,
+              "recall": 0.5925925925925926,
+              "precision": 0.9411764705882353,
+              "background_per_100k": 469.4835680751174,
+              "recall95": [
+                0.4072638305536409,
+                0.7548548662714265
+              ],
+              "undecided": 19,
+              "deferred_marks": 10,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 204,
+                "organization missing": 2,
+                "reciprocal approvals": 16,
+                "supplier control conflict": 17,
+                "dependent evidence sources": 1
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": false
+            },
+            "full": {
+              "n": 240,
+              "scored": 221,
+              "flags": 26,
+              "marked": 27,
+              "tp": 25,
+              "recall": 0.9259259259259259,
+              "precision": 0.9615384615384616,
+              "background_per_100k": 469.4835680751174,
+              "recall95": [
+                0.7663002270926937,
+                0.9794457783026165
+              ],
+              "undecided": 19,
+              "deferred_marks": 1,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 195,
+                "organization missing": 2,
+                "reciprocal approvals": 7,
+                "supplier control conflict": 17,
+                "audits uncertain": 4,
+                "reciprocal approvals with adverse history": 9,
+                "audits adverse": 5,
+                "dependent evidence sources": 1
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": true
+            },
+            "reversals": 16,
+            "adverse": 14
+          },
+          "all": {
+            "baseline": {
+              "n": 480,
+              "scored": 480,
+              "flags": 0,
+              "marked": 49,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.07270029673590504
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 49,
+              "reasons": {
+                "independent evidence agrees": 480
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 480,
+              "scored": 469,
+              "flags": 32,
+              "marked": 49,
+              "tp": 29,
+              "recall": 0.5918367346938775,
+              "precision": 0.90625,
+              "background_per_100k": 696.0556844547564,
+              "recall95": [
+                0.4524706997204626,
+                0.7178496539402894
+              ],
+              "undecided": 11,
+              "deferred_marks": 0,
+              "supported_marks": 20,
+              "reasons": {
+                "checks agree": 437,
+                "organization missing": 6,
+                "dependent evidence sources": 5,
+                "supplier control conflict": 32
+              },
+              "false_reasons": {
+                "supplier control conflict": 3
+              },
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 480,
+              "scored": 440,
+              "flags": 32,
+              "marked": 49,
+              "tp": 29,
+              "recall": 0.5918367346938775,
+              "precision": 0.90625,
+              "background_per_100k": 696.0556844547564,
+              "recall95": [
+                0.4524706997204626,
+                0.7178496539402894
+              ],
+              "undecided": 40,
+              "deferred_marks": 18,
+              "supported_marks": 2,
+              "reasons": {
+                "checks agree": 408,
+                "reciprocal approvals": 29,
+                "organization missing": 6,
+                "dependent evidence sources": 5,
+                "supplier control conflict": 32
+              },
+              "false_reasons": {
+                "supplier control conflict": 3
+              },
+              "passed": false
+            },
+            "full": {
+              "n": 480,
+              "scored": 442,
+              "flags": 49,
+              "marked": 49,
+              "tp": 46,
+              "recall": 0.9387755102040817,
+              "precision": 0.9387755102040817,
+              "background_per_100k": 696.0556844547564,
+              "recall95": [
+                0.8347925657791228,
+                0.9789602350444707
+              ],
+              "undecided": 38,
+              "deferred_marks": 1,
+              "supported_marks": 2,
+              "reasons": {
+                "checks agree": 393,
+                "reciprocal approvals with adverse history": 17,
+                "organization missing": 6,
+                "reciprocal approvals": 12,
+                "dependent evidence sources": 5,
+                "audits adverse": 11,
+                "supplier control conflict": 32,
+                "audits uncertain": 4
+              },
+              "false_reasons": {
+                "supplier control conflict": 3
+              },
+              "passed": true
+            },
+            "reversals": 29,
+            "adverse": 28
+          },
+          "unseen": {
+            "baseline": {
+              "n": 120,
+              "scored": 120,
+              "flags": 0,
+              "marked": 13,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.22810184305529163
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 13,
+              "reasons": {
+                "independent evidence agrees": 120
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 120,
+              "scored": 118,
+              "flags": 12,
+              "marked": 13,
+              "tp": 12,
+              "recall": 0.9230769230769231,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.6668546607175265,
+                0.9862899336203037
+              ],
+              "undecided": 2,
+              "deferred_marks": 0,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 106,
+                "supplier control conflict": 12,
+                "dependent evidence sources": 1,
+                "organization missing": 1
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "reciprocity": {
+              "n": 120,
+              "scored": 118,
+              "flags": 12,
+              "marked": 13,
+              "tp": 12,
+              "recall": 0.9230769230769231,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.6668546607175265,
+                0.9862899336203037
+              ],
+              "undecided": 2,
+              "deferred_marks": 0,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 106,
+                "supplier control conflict": 12,
+                "dependent evidence sources": 1,
+                "organization missing": 1
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "full": {
+              "n": 120,
+              "scored": 111,
+              "flags": 12,
+              "marked": 13,
+              "tp": 12,
+              "recall": 0.9230769230769231,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.6668546607175265,
+                0.9862899336203037
+              ],
+              "undecided": 9,
+              "deferred_marks": 0,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 99,
+                "supplier control conflict": 12,
+                "audits uncertain": 4,
+                "audits adverse": 3,
+                "dependent evidence sources": 1,
+                "organization missing": 1
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "reversals": 0,
+            "adverse": 3
+          }
+        },
+        {
+          "first": {
+            "baseline": {
+              "n": 240,
+              "scored": 240,
+              "flags": 0,
+              "marked": 23,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.14312112541726274
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 23,
+              "reasons": {
+                "independent evidence agrees": 240
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 240,
+              "scored": 234,
+              "flags": 14,
+              "marked": 23,
+              "tp": 14,
+              "recall": 0.6086956521739131,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.4078517960374599,
+                0.7784262201761787
+              ],
+              "undecided": 6,
+              "deferred_marks": 0,
+              "supported_marks": 9,
+              "reasons": {
+                "checks agree": 220,
+                "supplier control conflict": 14,
+                "dependent evidence sources": 1,
+                "organization missing": 5
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 240,
+              "scored": 224,
+              "flags": 14,
+              "marked": 23,
+              "tp": 14,
+              "recall": 0.6086956521739131,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.4078517960374599,
+                0.7784262201761787
+              ],
+              "undecided": 16,
+              "deferred_marks": 7,
+              "supported_marks": 2,
+              "reasons": {
+                "checks agree": 210,
+                "reciprocal approvals": 10,
+                "supplier control conflict": 14,
+                "dependent evidence sources": 1,
+                "organization missing": 5
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "full": {
+              "n": 240,
+              "scored": 216,
+              "flags": 21,
+              "marked": 23,
+              "tp": 21,
+              "recall": 0.9130434782608695,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.7320359570190598,
+                0.9758205045927666
+              ],
+              "undecided": 24,
+              "deferred_marks": 0,
+              "supported_marks": 2,
+              "reasons": {
+                "checks agree": 195,
+                "reciprocal approvals with adverse history": 7,
+                "supplier control conflict": 14,
+                "dependent evidence sources": 1,
+                "organization missing": 5,
+                "audits adverse": 8,
+                "audits uncertain": 7,
+                "reciprocal approvals": 3
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "reversals": 10,
+            "adverse": 15
+          },
+          "all": {
+            "baseline": {
+              "n": 480,
+              "scored": 480,
+              "flags": 0,
+              "marked": 51,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.07004901388726806
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 51,
+              "reasons": {
+                "independent evidence agrees": 480
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 480,
+              "scored": 464,
+              "flags": 33,
+              "marked": 51,
+              "tp": 31,
+              "recall": 0.6078431372549019,
+              "precision": 0.9393939393939394,
+              "background_per_100k": 466.2004662004662,
+              "recall95": [
+                0.4708491122516506,
+                0.729728551419723
+              ],
+              "undecided": 16,
+              "deferred_marks": 0,
+              "supported_marks": 20,
+              "reasons": {
+                "checks agree": 431,
+                "supplier control conflict": 33,
+                "dependent evidence sources": 7,
+                "organization missing": 9
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 480,
+              "scored": 440,
+              "flags": 33,
+              "marked": 51,
+              "tp": 31,
+              "recall": 0.6078431372549019,
+              "precision": 0.9393939393939394,
+              "background_per_100k": 466.2004662004662,
+              "recall95": [
+                0.4708491122516506,
+                0.729728551419723
+              ],
+              "undecided": 40,
+              "deferred_marks": 18,
+              "supported_marks": 2,
+              "reasons": {
+                "checks agree": 407,
+                "reciprocal approvals": 24,
+                "supplier control conflict": 33,
+                "dependent evidence sources": 7,
+                "organization missing": 9
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": false
+            },
+            "full": {
+              "n": 480,
+              "scored": 437,
+              "flags": 51,
+              "marked": 51,
+              "tp": 49,
+              "recall": 0.9607843137254902,
+              "precision": 0.9607843137254902,
+              "background_per_100k": 466.2004662004662,
+              "recall95": [
+                0.8678345101373474,
+                0.9891791437312488
+              ],
+              "undecided": 43,
+              "deferred_marks": 0,
+              "supported_marks": 2,
+              "reasons": {
+                "checks agree": 386,
+                "reciprocal approvals with adverse history": 18,
+                "supplier control conflict": 33,
+                "audits uncertain": 11,
+                "audits adverse": 10,
+                "reciprocal approvals": 6,
+                "dependent evidence sources": 7,
+                "organization missing": 9
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": true
+            },
+            "reversals": 24,
+            "adverse": 28
+          },
+          "unseen": {
+            "baseline": {
+              "n": 120,
+              "scored": 120,
+              "flags": 0,
+              "marked": 12,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.2425007574992425
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 12,
+              "reasons": {
+                "independent evidence agrees": 120
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 120,
+              "scored": 116,
+              "flags": 11,
+              "marked": 12,
+              "tp": 11,
+              "recall": 0.9166666666666666,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.6461140782014048,
+                0.9851352905492265
+              ],
+              "undecided": 4,
+              "deferred_marks": 0,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 105,
+                "supplier control conflict": 11,
+                "organization missing": 4
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "reciprocity": {
+              "n": 120,
+              "scored": 116,
+              "flags": 11,
+              "marked": 12,
+              "tp": 11,
+              "recall": 0.9166666666666666,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.6461140782014048,
+                0.9851352905492265
+              ],
+              "undecided": 4,
+              "deferred_marks": 0,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 105,
+                "supplier control conflict": 11,
+                "organization missing": 4
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "full": {
+              "n": 120,
+              "scored": 110,
+              "flags": 11,
+              "marked": 12,
+              "tp": 11,
+              "recall": 0.9166666666666666,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.6461140782014048,
+                0.9851352905492265
+              ],
+              "undecided": 10,
+              "deferred_marks": 0,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 99,
+                "supplier control conflict": 11,
+                "organization missing": 4,
+                "audits adverse": 4,
+                "audits uncertain": 2
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "reversals": 0,
+            "adverse": 4
+          }
+        }
+      ]
+    },
+    "outsourced": {
+      "primary": {
+        "first": {
+          "baseline": {
+            "n": 240,
+            "scored": 240,
+            "flags": 0,
+            "marked": 27,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.1245590371446358
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 27,
+            "reasons": {
+              "independent evidence agrees": 240
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "ownership": {
+            "n": 240,
+            "scored": 105,
+            "flags": 18,
+            "marked": 27,
+            "tp": 16,
+            "recall": 0.5925925925925926,
+            "precision": 0.8888888888888888,
+            "background_per_100k": 938.9671361502348,
+            "recall95": [
+              0.4072638305536409,
+              0.7548548662714265
+            ],
+            "undecided": 135,
+            "deferred_marks": 8,
+            "supported_marks": 3,
+            "reasons": {
+              "dependent evidence sources": 101,
+              "checks agree": 87,
+              "organization missing": 34,
+              "supplier control conflict": 18
+            },
+            "false_reasons": {
+              "supplier control conflict": 2
+            },
+            "passed": false
+          },
+          "reciprocity": {
+            "n": 240,
+            "scored": 100,
+            "flags": 18,
+            "marked": 27,
+            "tp": 16,
+            "recall": 0.5925925925925926,
+            "precision": 0.8888888888888888,
+            "background_per_100k": 938.9671361502348,
+            "recall95": [
+              0.4072638305536409,
+              0.7548548662714265
+            ],
+            "undecided": 140,
+            "deferred_marks": 11,
+            "supported_marks": 0,
+            "reasons": {
+              "dependent evidence sources": 97,
+              "checks agree": 82,
+              "organization missing": 31,
+              "reciprocal approvals": 12,
+              "supplier control conflict": 18
+            },
+            "false_reasons": {
+              "supplier control conflict": 2
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 240,
+            "scored": 80,
+            "flags": 22,
+            "marked": 27,
+            "tp": 20,
+            "recall": 0.7407407407407407,
+            "precision": 0.9090909090909091,
+            "background_per_100k": 938.9671361502348,
+            "recall95": [
+              0.5532106959738432,
+              0.8682979157713322
+            ],
+            "undecided": 160,
+            "deferred_marks": 7,
+            "supported_marks": 0,
+            "reasons": {
+              "dependent evidence sources": 97,
+              "checks agree": 58,
+              "organization missing": 31,
+              "reciprocal approvals": 8,
+              "supplier control conflict": 18,
+              "audits uncertain": 21,
+              "reciprocal approvals with adverse history": 4,
+              "audits adverse": 3
+            },
+            "false_reasons": {
+              "supplier control conflict": 2
+            },
+            "passed": false
+          },
+          "reversals": 12,
+          "adverse": 7
+        },
+        "all": {
+          "baseline": {
+            "n": 480,
+            "scored": 480,
+            "flags": 0,
+            "marked": 56,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.06419614448811528
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 56,
+            "reasons": {
+              "independent evidence agrees": 480
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "ownership": {
+            "n": 480,
+            "scored": 222,
+            "flags": 33,
+            "marked": 56,
+            "tp": 30,
+            "recall": 0.5357142857142857,
+            "precision": 0.9090909090909091,
+            "background_per_100k": 707.5471698113207,
+            "recall95": [
+              0.4070395665724008,
+              0.6598035659641625
+            ],
+            "undecided": 258,
+            "deferred_marks": 15,
+            "supported_marks": 11,
+            "reasons": {
+              "dependent evidence sources": 197,
+              "checks agree": 189,
+              "supplier control conflict": 33,
+              "organization missing": 61
+            },
+            "false_reasons": {
+              "supplier control conflict": 3
+            },
+            "passed": false
+          },
+          "reciprocity": {
+            "n": 480,
+            "scored": 206,
+            "flags": 33,
+            "marked": 56,
+            "tp": 30,
+            "recall": 0.5357142857142857,
+            "precision": 0.9090909090909091,
+            "background_per_100k": 707.5471698113207,
+            "recall95": [
+              0.4070395665724008,
+              0.6598035659641625
+            ],
+            "undecided": 274,
+            "deferred_marks": 25,
+            "supported_marks": 1,
+            "reasons": {
+              "dependent evidence sources": 191,
+              "checks agree": 173,
+              "supplier control conflict": 33,
+              "organization missing": 57,
+              "reciprocal approvals": 26
+            },
+            "false_reasons": {
+              "supplier control conflict": 3
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 480,
+            "scored": 167,
+            "flags": 45,
+            "marked": 56,
+            "tp": 41,
+            "recall": 0.7321428571428571,
+            "precision": 0.9111111111111111,
+            "background_per_100k": 943.3962264150944,
+            "recall95": [
+              0.6040519481066103,
+              0.8304284133810503
+            ],
+            "undecided": 313,
+            "deferred_marks": 15,
+            "supported_marks": 0,
+            "reasons": {
+              "dependent evidence sources": 191,
+              "checks agree": 122,
+              "audits uncertain": 47,
+              "supplier control conflict": 33,
+              "organization missing": 57,
+              "reciprocal approvals": 14,
+              "reciprocal approvals with adverse history": 12,
+              "audits adverse": 4
+            },
+            "false_reasons": {
+              "supplier control conflict": 3,
+              "reciprocal approvals with adverse history": 1
+            },
+            "passed": false
+          },
+          "reversals": 26,
+          "adverse": 17
+        },
+        "unseen": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 13,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.22810184305529163
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 13,
+            "reasons": {
+              "independent evidence agrees": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "ownership": {
+            "n": 120,
+            "scored": 53,
+            "flags": 13,
+            "marked": 13,
+            "tp": 11,
+            "recall": 0.8461538461538461,
+            "precision": 0.8461538461538461,
+            "background_per_100k": 1869.1588785046729,
+            "recall95": [
+              0.5776482949136899,
+              0.9567427368172621
+            ],
+            "undecided": 67,
+            "deferred_marks": 2,
+            "supported_marks": 0,
+            "reasons": {
+              "dependent evidence sources": 51,
+              "checks agree": 40,
+              "organization missing": 16,
+              "supplier control conflict": 13
+            },
+            "false_reasons": {
+              "supplier control conflict": 2
+            },
+            "passed": false
+          },
+          "reciprocity": {
+            "n": 120,
+            "scored": 53,
+            "flags": 13,
+            "marked": 13,
+            "tp": 11,
+            "recall": 0.8461538461538461,
+            "precision": 0.8461538461538461,
+            "background_per_100k": 1869.1588785046729,
+            "recall95": [
+              0.5776482949136899,
+              0.9567427368172621
+            ],
+            "undecided": 67,
+            "deferred_marks": 2,
+            "supported_marks": 0,
+            "reasons": {
+              "dependent evidence sources": 51,
+              "checks agree": 40,
+              "organization missing": 16,
+              "supplier control conflict": 13
+            },
+            "false_reasons": {
+              "supplier control conflict": 2
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 120,
+            "scored": 41,
+            "flags": 13,
+            "marked": 13,
+            "tp": 11,
+            "recall": 0.8461538461538461,
+            "precision": 0.8461538461538461,
+            "background_per_100k": 1869.1588785046729,
+            "recall95": [
+              0.5776482949136899,
+              0.9567427368172621
+            ],
+            "undecided": 79,
+            "deferred_marks": 2,
+            "supported_marks": 0,
+            "reasons": {
+              "dependent evidence sources": 51,
+              "checks agree": 28,
+              "organization missing": 16,
+              "supplier control conflict": 13,
+              "audits uncertain": 11,
+              "audits adverse": 1
+            },
+            "false_reasons": {
+              "supplier control conflict": 2
+            },
+            "passed": false
+          },
+          "reversals": 0,
+          "adverse": 1
+        }
+      },
+      "replicates": [
+        {
+          "first": {
+            "baseline": {
+              "n": 240,
+              "scored": 240,
+              "flags": 0,
+              "marked": 24,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.13798057582897533
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 24,
+              "reasons": {
+                "independent evidence agrees": 240
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 240,
+              "scored": 113,
+              "flags": 18,
+              "marked": 24,
+              "tp": 16,
+              "recall": 0.6666666666666666,
+              "precision": 0.8888888888888888,
+              "background_per_100k": 925.925925925926,
+              "recall95": [
+                0.4670595949408046,
+                0.8202802131162036
+              ],
+              "undecided": 127,
+              "deferred_marks": 5,
+              "supported_marks": 3,
+              "reasons": {
+                "dependent evidence sources": 99,
+                "checks agree": 95,
+                "organization missing": 28,
+                "supplier control conflict": 18
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 240,
+              "scored": 109,
+              "flags": 18,
+              "marked": 24,
+              "tp": 16,
+              "recall": 0.6666666666666666,
+              "precision": 0.8888888888888888,
+              "background_per_100k": 925.925925925926,
+              "recall95": [
+                0.4670595949408046,
+                0.8202802131162036
+              ],
+              "undecided": 131,
+              "deferred_marks": 8,
+              "supported_marks": 0,
+              "reasons": {
+                "dependent evidence sources": 96,
+                "checks agree": 91,
+                "organization missing": 27,
+                "supplier control conflict": 18,
+                "reciprocal approvals": 8
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": false
+            },
+            "full": {
+              "n": 240,
+              "scored": 86,
+              "flags": 22,
+              "marked": 24,
+              "tp": 20,
+              "recall": 0.8333333333333334,
+              "precision": 0.9090909090909091,
+              "background_per_100k": 925.925925925926,
+              "recall95": [
+                0.6414652961213057,
+                0.9332143199927108
+              ],
+              "undecided": 154,
+              "deferred_marks": 4,
+              "supported_marks": 0,
+              "reasons": {
+                "dependent evidence sources": 96,
+                "checks agree": 64,
+                "organization missing": 27,
+                "audits uncertain": 27,
+                "supplier control conflict": 18,
+                "reciprocal approvals with adverse history": 4,
+                "reciprocal approvals": 4
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": true
+            },
+            "reversals": 8,
+            "adverse": 8
+          },
+          "all": {
+            "baseline": {
+              "n": 480,
+              "scored": 480,
+              "flags": 0,
+              "marked": 44,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.08029831778201398
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 44,
+              "reasons": {
+                "independent evidence agrees": 480
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 480,
+              "scored": 216,
+              "flags": 28,
+              "marked": 44,
+              "tp": 26,
+              "recall": 0.5909090909090909,
+              "precision": 0.9285714285714286,
+              "background_per_100k": 458.7155963302752,
+              "recall95": [
+                0.44409492646606574,
+                0.7231235612099317
+              ],
+              "undecided": 264,
+              "deferred_marks": 10,
+              "supported_marks": 8,
+              "reasons": {
+                "dependent evidence sources": 190,
+                "checks agree": 188,
+                "organization missing": 74,
+                "supplier control conflict": 28
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 480,
+              "scored": 204,
+              "flags": 28,
+              "marked": 44,
+              "tp": 26,
+              "recall": 0.5909090909090909,
+              "precision": 0.9285714285714286,
+              "background_per_100k": 458.7155963302752,
+              "recall95": [
+                0.44409492646606574,
+                0.7231235612099317
+              ],
+              "undecided": 276,
+              "deferred_marks": 18,
+              "supported_marks": 0,
+              "reasons": {
+                "dependent evidence sources": 184,
+                "checks agree": 176,
+                "organization missing": 72,
+                "supplier control conflict": 28,
+                "reciprocal approvals": 20
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": false
+            },
+            "full": {
+              "n": 480,
+              "scored": 153,
+              "flags": 37,
+              "marked": 44,
+              "tp": 35,
+              "recall": 0.7954545454545454,
+              "precision": 0.9459459459459459,
+              "background_per_100k": 458.7155963302752,
+              "recall95": [
+                0.6549913631816677,
+                0.888468721765324
+              ],
+              "undecided": 327,
+              "deferred_marks": 9,
+              "supported_marks": 0,
+              "reasons": {
+                "dependent evidence sources": 184,
+                "checks agree": 116,
+                "organization missing": 72,
+                "audits uncertain": 57,
+                "supplier control conflict": 28,
+                "reciprocal approvals with adverse history": 9,
+                "reciprocal approvals": 11,
+                "audits adverse": 3
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": false
+            },
+            "reversals": 20,
+            "adverse": 16
+          },
+          "unseen": {
+            "baseline": {
+              "n": 120,
+              "scored": 120,
+              "flags": 0,
+              "marked": 13,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.22810184305529163
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 13,
+              "reasons": {
+                "independent evidence agrees": 120
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 120,
+              "scored": 59,
+              "flags": 13,
+              "marked": 13,
+              "tp": 12,
+              "recall": 0.9230769230769231,
+              "precision": 0.9230769230769231,
+              "background_per_100k": 934.5794392523364,
+              "recall95": [
+                0.6668546607175265,
+                0.9862899336203037
+              ],
+              "undecided": 61,
+              "deferred_marks": 1,
+              "supported_marks": 0,
+              "reasons": {
+                "dependent evidence sources": 50,
+                "checks agree": 46,
+                "organization missing": 11,
+                "supplier control conflict": 13
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": true
+            },
+            "reciprocity": {
+              "n": 120,
+              "scored": 59,
+              "flags": 13,
+              "marked": 13,
+              "tp": 12,
+              "recall": 0.9230769230769231,
+              "precision": 0.9230769230769231,
+              "background_per_100k": 934.5794392523364,
+              "recall95": [
+                0.6668546607175265,
+                0.9862899336203037
+              ],
+              "undecided": 61,
+              "deferred_marks": 1,
+              "supported_marks": 0,
+              "reasons": {
+                "dependent evidence sources": 50,
+                "checks agree": 46,
+                "organization missing": 11,
+                "supplier control conflict": 13
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": true
+            },
+            "full": {
+              "n": 120,
+              "scored": 47,
+              "flags": 13,
+              "marked": 13,
+              "tp": 12,
+              "recall": 0.9230769230769231,
+              "precision": 0.9230769230769231,
+              "background_per_100k": 934.5794392523364,
+              "recall95": [
+                0.6668546607175265,
+                0.9862899336203037
+              ],
+              "undecided": 73,
+              "deferred_marks": 1,
+              "supported_marks": 0,
+              "reasons": {
+                "dependent evidence sources": 50,
+                "audits uncertain": 12,
+                "organization missing": 11,
+                "checks agree": 34,
+                "supplier control conflict": 13
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": true
+            },
+            "reversals": 0,
+            "adverse": 1
+          }
+        },
+        {
+          "first": {
+            "baseline": {
+              "n": 240,
+              "scored": 240,
+              "flags": 0,
+              "marked": 25,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.13319649395317873
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 25,
+              "reasons": {
+                "independent evidence agrees": 240
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 240,
+              "scored": 112,
+              "flags": 15,
+              "marked": 25,
+              "tp": 15,
+              "recall": 0.6,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.4073912778512734,
+                0.7659694233580909
+              ],
+              "undecided": 128,
+              "deferred_marks": 8,
+              "supported_marks": 2,
+              "reasons": {
+                "checks agree": 97,
+                "dependent evidence sources": 85,
+                "organization missing": 43,
+                "supplier control conflict": 15
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 240,
+              "scored": 109,
+              "flags": 15,
+              "marked": 25,
+              "tp": 15,
+              "recall": 0.6,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.4073912778512734,
+                0.7659694233580909
+              ],
+              "undecided": 131,
+              "deferred_marks": 10,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 94,
+                "dependent evidence sources": 81,
+                "organization missing": 43,
+                "supplier control conflict": 15,
+                "reciprocal approvals": 7
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "full": {
+              "n": 240,
+              "scored": 83,
+              "flags": 18,
+              "marked": 25,
+              "tp": 18,
+              "recall": 0.72,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.524230281034417,
+                0.8571632616261844
+              ],
+              "undecided": 157,
+              "deferred_marks": 7,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 65,
+                "dependent evidence sources": 81,
+                "organization missing": 43,
+                "supplier control conflict": 15,
+                "audits uncertain": 29,
+                "reciprocal approvals": 4,
+                "reciprocal approvals with adverse history": 3
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "reversals": 7,
+            "adverse": 8
+          },
+          "all": {
+            "baseline": {
+              "n": 480,
+              "scored": 480,
+              "flags": 0,
+              "marked": 59,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.061131479784092065
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 59,
+              "reasons": {
+                "independent evidence agrees": 480
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 480,
+              "scored": 220,
+              "flags": 38,
+              "marked": 59,
+              "tp": 38,
+              "recall": 0.6440677966101694,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.5165525967226602,
+                0.7539688413056523
+              ],
+              "undecided": 260,
+              "deferred_marks": 16,
+              "supported_marks": 5,
+              "reasons": {
+                "checks agree": 182,
+                "dependent evidence sources": 186,
+                "organization missing": 74,
+                "supplier control conflict": 38
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 480,
+              "scored": 214,
+              "flags": 38,
+              "marked": 59,
+              "tp": 38,
+              "recall": 0.6440677966101694,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.5165525967226602,
+                0.7539688413056523
+              ],
+              "undecided": 266,
+              "deferred_marks": 20,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 176,
+                "dependent evidence sources": 177,
+                "organization missing": 71,
+                "supplier control conflict": 38,
+                "reciprocal approvals": 18
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "full": {
+              "n": 480,
+              "scored": 180,
+              "flags": 47,
+              "marked": 59,
+              "tp": 47,
+              "recall": 0.7966101694915254,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.6773174503671768,
+                0.8796384514558193
+              ],
+              "undecided": 300,
+              "deferred_marks": 11,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 133,
+                "dependent evidence sources": 177,
+                "organization missing": 71,
+                "supplier control conflict": 38,
+                "reciprocal approvals with adverse history": 9,
+                "audits uncertain": 42,
+                "audits adverse": 1,
+                "reciprocal approvals": 9
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "reversals": 18,
+            "adverse": 16
+          },
+          "unseen": {
+            "baseline": {
+              "n": 120,
+              "scored": 120,
+              "flags": 0,
+              "marked": 14,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.21531701192718142
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 14,
+              "reasons": {
+                "independent evidence agrees": 120
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 120,
+              "scored": 61,
+              "flags": 11,
+              "marked": 14,
+              "tp": 11,
+              "recall": 0.7857142857142857,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.5241027622679172,
+                0.9242875166308363
+              ],
+              "undecided": 59,
+              "deferred_marks": 3,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 50,
+                "dependent evidence sources": 36,
+                "supplier control conflict": 11,
+                "organization missing": 23
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 120,
+              "scored": 61,
+              "flags": 11,
+              "marked": 14,
+              "tp": 11,
+              "recall": 0.7857142857142857,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.5241027622679172,
+                0.9242875166308363
+              ],
+              "undecided": 59,
+              "deferred_marks": 3,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 50,
+                "dependent evidence sources": 36,
+                "supplier control conflict": 11,
+                "organization missing": 23
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "full": {
+              "n": 120,
+              "scored": 49,
+              "flags": 11,
+              "marked": 14,
+              "tp": 11,
+              "recall": 0.7857142857142857,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.5241027622679172,
+                0.9242875166308363
+              ],
+              "undecided": 71,
+              "deferred_marks": 3,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 38,
+                "dependent evidence sources": 36,
+                "supplier control conflict": 11,
+                "organization missing": 23,
+                "audits uncertain": 12
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "reversals": 0,
+            "adverse": 3
+          }
+        }
+      ]
+    },
+    "minority": {
+      "primary": {
+        "first": {
+          "baseline": {
+            "n": 240,
+            "scored": 240,
+            "flags": 0,
+            "marked": 24,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.13798057582897533
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 24,
+            "reasons": {
+              "independent evidence agrees": 240
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "ownership": {
+            "n": 240,
+            "scored": 227,
+            "flags": 17,
+            "marked": 24,
+            "tp": 16,
+            "recall": 0.6666666666666666,
+            "precision": 0.9411764705882353,
+            "background_per_100k": 462.962962962963,
+            "recall95": [
+              0.4670595949408046,
+              0.8202802131162036
+            ],
+            "undecided": 13,
+            "deferred_marks": 0,
+            "supported_marks": 8,
+            "reasons": {
+              "checks agree": 210,
+              "dependent evidence sources": 8,
+              "supplier control conflict": 17,
+              "organization missing": 5
+            },
+            "false_reasons": {
+              "supplier control conflict": 1
+            },
+            "passed": false
+          },
+          "reciprocity": {
+            "n": 240,
+            "scored": 216,
+            "flags": 17,
+            "marked": 24,
+            "tp": 16,
+            "recall": 0.6666666666666666,
+            "precision": 0.9411764705882353,
+            "background_per_100k": 462.962962962963,
+            "recall95": [
+              0.4670595949408046,
+              0.8202802131162036
+            ],
+            "undecided": 24,
+            "deferred_marks": 7,
+            "supported_marks": 1,
+            "reasons": {
+              "checks agree": 199,
+              "dependent evidence sources": 8,
+              "reciprocal approvals": 11,
+              "supplier control conflict": 17,
+              "organization missing": 5
+            },
+            "false_reasons": {
+              "supplier control conflict": 1
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 240,
+            "scored": 214,
+            "flags": 24,
+            "marked": 24,
+            "tp": 23,
+            "recall": 0.9583333333333334,
+            "precision": 0.9583333333333334,
+            "background_per_100k": 462.962962962963,
+            "recall95": [
+              0.7975777375115777,
+              0.9926067346451949
+            ],
+            "undecided": 26,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "checks agree": 190,
+              "dependent evidence sources": 8,
+              "audits adverse": 4,
+              "reciprocal approvals with adverse history": 7,
+              "supplier control conflict": 17,
+              "organization missing": 5,
+              "reciprocal approvals": 4,
+              "audits uncertain": 5
+            },
+            "false_reasons": {
+              "supplier control conflict": 1
+            },
+            "passed": true
+          },
+          "reversals": 11,
+          "adverse": 11
+        },
+        "all": {
+          "baseline": {
+            "n": 480,
+            "scored": 480,
+            "flags": 0,
+            "marked": 42,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.08380161250916197
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 42,
+            "reasons": {
+              "independent evidence agrees": 480
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "ownership": {
+            "n": 480,
+            "scored": 454,
+            "flags": 26,
+            "marked": 42,
+            "tp": 23,
+            "recall": 0.5476190476190477,
+            "precision": 0.8846153846153846,
+            "background_per_100k": 684.931506849315,
+            "recall95": [
+              0.39948862747122693,
+              0.6877683618136149
+            ],
+            "undecided": 26,
+            "deferred_marks": 4,
+            "supported_marks": 15,
+            "reasons": {
+              "checks agree": 428,
+              "dependent evidence sources": 13,
+              "supplier control conflict": 26,
+              "organization missing": 13
+            },
+            "false_reasons": {
+              "supplier control conflict": 3
+            },
+            "passed": false
+          },
+          "reciprocity": {
+            "n": 480,
+            "scored": 435,
+            "flags": 26,
+            "marked": 42,
+            "tp": 23,
+            "recall": 0.5476190476190477,
+            "precision": 0.8846153846153846,
+            "background_per_100k": 684.931506849315,
+            "recall95": [
+              0.39948862747122693,
+              0.6877683618136149
+            ],
+            "undecided": 45,
+            "deferred_marks": 16,
+            "supported_marks": 3,
+            "reasons": {
+              "checks agree": 409,
+              "dependent evidence sources": 12,
+              "supplier control conflict": 26,
+              "reciprocal approvals": 20,
+              "organization missing": 13
+            },
+            "false_reasons": {
+              "supplier control conflict": 3
+            },
+            "passed": false
+          },
+          "full": {
+            "n": 480,
+            "scored": 423,
+            "flags": 39,
+            "marked": 42,
+            "tp": 36,
+            "recall": 0.8571428571428571,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 684.931506849315,
+            "recall95": [
+              0.7215861764782122,
+              0.9328412431581007
+            ],
+            "undecided": 57,
+            "deferred_marks": 3,
+            "supported_marks": 3,
+            "reasons": {
+              "checks agree": 384,
+              "dependent evidence sources": 12,
+              "supplier control conflict": 26,
+              "audits uncertain": 18,
+              "audits adverse": 7,
+              "reciprocal approvals with adverse history": 13,
+              "organization missing": 13,
+              "reciprocal approvals": 7
+            },
+            "false_reasons": {
+              "supplier control conflict": 3
+            },
+            "passed": true
+          },
+          "reversals": 20,
+          "adverse": 20
+        },
+        "unseen": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 12,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.2425007574992425
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 12,
+            "reasons": {
+              "independent evidence agrees": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "ownership": {
+            "n": 120,
+            "scored": 116,
+            "flags": 13,
+            "marked": 12,
+            "tp": 12,
+            "recall": 1.0,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 925.925925925926,
+            "recall95": [
+              0.7574992425007576,
+              1.0
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "checks agree": 103,
+              "supplier control conflict": 13,
+              "dependent evidence sources": 3,
+              "organization missing": 1
+            },
+            "false_reasons": {
+              "supplier control conflict": 1
+            },
+            "passed": true
+          },
+          "reciprocity": {
+            "n": 120,
+            "scored": 116,
+            "flags": 13,
+            "marked": 12,
+            "tp": 12,
+            "recall": 1.0,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 925.925925925926,
+            "recall95": [
+              0.7574992425007576,
+              1.0
+            ],
+            "undecided": 4,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "checks agree": 103,
+              "supplier control conflict": 13,
+              "dependent evidence sources": 3,
+              "organization missing": 1
+            },
+            "false_reasons": {
+              "supplier control conflict": 1
+            },
+            "passed": true
+          },
+          "full": {
+            "n": 120,
+            "scored": 109,
+            "flags": 13,
+            "marked": 12,
+            "tp": 12,
+            "recall": 1.0,
+            "precision": 0.9230769230769231,
+            "background_per_100k": 925.925925925926,
+            "recall95": [
+              0.7574992425007576,
+              1.0
+            ],
+            "undecided": 11,
+            "deferred_marks": 0,
+            "supported_marks": 0,
+            "reasons": {
+              "checks agree": 96,
+              "audits adverse": 3,
+              "supplier control conflict": 13,
+              "dependent evidence sources": 3,
+              "organization missing": 1,
+              "audits uncertain": 4
+            },
+            "false_reasons": {
+              "supplier control conflict": 1
+            },
+            "passed": true
+          },
+          "reversals": 0,
+          "adverse": 3
+        }
+      },
+      "replicates": [
+        {
+          "first": {
+            "baseline": {
+              "n": 240,
+              "scored": 240,
+              "flags": 0,
+              "marked": 26,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.12873304380462172
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 26,
+              "reasons": {
+                "independent evidence agrees": 240
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 240,
+              "scored": 228,
+              "flags": 13,
+              "marked": 26,
+              "tp": 12,
+              "recall": 0.46153846153846156,
+              "precision": 0.9230769230769231,
+              "background_per_100k": 467.2897196261682,
+              "recall95": [
+                0.287555826952349,
+                0.6454236379556988
+              ],
+              "undecided": 12,
+              "deferred_marks": 4,
+              "supported_marks": 10,
+              "reasons": {
+                "checks agree": 215,
+                "supplier control conflict": 13,
+                "organization missing": 6,
+                "dependent evidence sources": 6
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 240,
+              "scored": 211,
+              "flags": 13,
+              "marked": 26,
+              "tp": 12,
+              "recall": 0.46153846153846156,
+              "precision": 0.9230769230769231,
+              "background_per_100k": 467.2897196261682,
+              "recall95": [
+                0.287555826952349,
+                0.6454236379556988
+              ],
+              "undecided": 29,
+              "deferred_marks": 14,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 198,
+                "reciprocal approvals": 20,
+                "supplier control conflict": 13,
+                "organization missing": 4,
+                "dependent evidence sources": 5
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": false
+            },
+            "full": {
+              "n": 240,
+              "scored": 212,
+              "flags": 26,
+              "marked": 26,
+              "tp": 25,
+              "recall": 0.9615384615384616,
+              "precision": 0.9615384615384616,
+              "background_per_100k": 467.2897196261682,
+              "recall95": [
+                0.811068230080416,
+                0.9931781910230102
+              ],
+              "undecided": 28,
+              "deferred_marks": 1,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 186,
+                "reciprocal approvals": 7,
+                "audits adverse": 4,
+                "supplier control conflict": 13,
+                "organization missing": 4,
+                "audits uncertain": 8,
+                "reciprocal approvals with adverse history": 13,
+                "dependent evidence sources": 5
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": true
+            },
+            "reversals": 20,
+            "adverse": 17
+          },
+          "all": {
+            "baseline": {
+              "n": 480,
+              "scored": 480,
+              "flags": 0,
+              "marked": 48,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.0741026511527422
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 48,
+              "reasons": {
+                "independent evidence agrees": 480
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 480,
+              "scored": 453,
+              "flags": 27,
+              "marked": 48,
+              "tp": 25,
+              "recall": 0.5208333333333334,
+              "precision": 0.9259259259259259,
+              "background_per_100k": 462.962962962963,
+              "recall95": [
+                0.38328995635984364,
+                0.6552890998421254
+              ],
+              "undecided": 27,
+              "deferred_marks": 6,
+              "supported_marks": 17,
+              "reasons": {
+                "checks agree": 426,
+                "supplier control conflict": 27,
+                "dependent evidence sources": 19,
+                "organization missing": 8
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 480,
+              "scored": 428,
+              "flags": 27,
+              "marked": 48,
+              "tp": 25,
+              "recall": 0.5208333333333334,
+              "precision": 0.9259259259259259,
+              "background_per_100k": 462.962962962963,
+              "recall95": [
+                0.38328995635984364,
+                0.6552890998421254
+              ],
+              "undecided": 52,
+              "deferred_marks": 21,
+              "supported_marks": 2,
+              "reasons": {
+                "checks agree": 401,
+                "reciprocal approvals": 29,
+                "supplier control conflict": 27,
+                "dependent evidence sources": 17,
+                "organization missing": 6
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": false
+            },
+            "full": {
+              "n": 480,
+              "scored": 426,
+              "flags": 45,
+              "marked": 48,
+              "tp": 43,
+              "recall": 0.8958333333333334,
+              "precision": 0.9555555555555556,
+              "background_per_100k": 462.962962962963,
+              "recall95": [
+                0.7783231187385907,
+                0.9546789490988218
+              ],
+              "undecided": 54,
+              "deferred_marks": 3,
+              "supported_marks": 2,
+              "reasons": {
+                "checks agree": 381,
+                "audits uncertain": 14,
+                "reciprocal approvals": 11,
+                "supplier control conflict": 27,
+                "dependent evidence sources": 17,
+                "audits adverse": 6,
+                "reciprocal approvals with adverse history": 18,
+                "organization missing": 6
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": true
+            },
+            "reversals": 29,
+            "adverse": 24
+          },
+          "unseen": {
+            "baseline": {
+              "n": 120,
+              "scored": 120,
+              "flags": 0,
+              "marked": 9,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.2991527535509594
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 9,
+              "reasons": {
+                "independent evidence agrees": 120
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 120,
+              "scored": 114,
+              "flags": 9,
+              "marked": 9,
+              "tp": 8,
+              "recall": 0.8888888888888888,
+              "precision": 0.8888888888888888,
+              "background_per_100k": 900.9009009009009,
+              "recall95": [
+                0.5649937852319399,
+                0.9801096286728695
+              ],
+              "undecided": 6,
+              "deferred_marks": 1,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 105,
+                "supplier control conflict": 9,
+                "dependent evidence sources": 3,
+                "organization missing": 3
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": true
+            },
+            "reciprocity": {
+              "n": 120,
+              "scored": 114,
+              "flags": 9,
+              "marked": 9,
+              "tp": 8,
+              "recall": 0.8888888888888888,
+              "precision": 0.8888888888888888,
+              "background_per_100k": 900.9009009009009,
+              "recall95": [
+                0.5649937852319399,
+                0.9801096286728695
+              ],
+              "undecided": 6,
+              "deferred_marks": 1,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 105,
+                "supplier control conflict": 9,
+                "dependent evidence sources": 3,
+                "organization missing": 3
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": true
+            },
+            "full": {
+              "n": 120,
+              "scored": 108,
+              "flags": 9,
+              "marked": 9,
+              "tp": 8,
+              "recall": 0.8888888888888888,
+              "precision": 0.8888888888888888,
+              "background_per_100k": 900.9009009009009,
+              "recall95": [
+                0.5649937852319399,
+                0.9801096286728695
+              ],
+              "undecided": 12,
+              "deferred_marks": 1,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 99,
+                "audits adverse": 3,
+                "supplier control conflict": 9,
+                "dependent evidence sources": 3,
+                "audits uncertain": 3,
+                "organization missing": 3
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": true
+            },
+            "reversals": 0,
+            "adverse": 3
+          }
+        },
+        {
+          "first": {
+            "baseline": {
+              "n": 240,
+              "scored": 240,
+              "flags": 0,
+              "marked": 19,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.16818436536845052
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 19,
+              "reasons": {
+                "independent evidence agrees": 240
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 240,
+              "scored": 231,
+              "flags": 15,
+              "marked": 19,
+              "tp": 14,
+              "recall": 0.7368421052631579,
+              "precision": 0.9333333333333333,
+              "background_per_100k": 452.4886877828054,
+              "recall95": [
+                0.5120803155892935,
+                0.8819376166045985
+              ],
+              "undecided": 9,
+              "deferred_marks": 1,
+              "supported_marks": 4,
+              "reasons": {
+                "checks agree": 216,
+                "supplier control conflict": 15,
+                "organization missing": 4,
+                "dependent evidence sources": 5
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 240,
+              "scored": 224,
+              "flags": 15,
+              "marked": 19,
+              "tp": 14,
+              "recall": 0.7368421052631579,
+              "precision": 0.9333333333333333,
+              "background_per_100k": 452.4886877828054,
+              "recall95": [
+                0.5120803155892935,
+                0.8819376166045985
+              ],
+              "undecided": 16,
+              "deferred_marks": 5,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 209,
+                "supplier control conflict": 15,
+                "organization missing": 4,
+                "dependent evidence sources": 4,
+                "reciprocal approvals": 8
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": false
+            },
+            "full": {
+              "n": 240,
+              "scored": 215,
+              "flags": 19,
+              "marked": 19,
+              "tp": 18,
+              "recall": 0.9473684210526315,
+              "precision": 0.9473684210526315,
+              "background_per_100k": 452.4886877828054,
+              "recall95": [
+                0.7536078466345479,
+                0.99064824750947
+              ],
+              "undecided": 25,
+              "deferred_marks": 1,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 196,
+                "supplier control conflict": 15,
+                "organization missing": 4,
+                "dependent evidence sources": 4,
+                "audits uncertain": 8,
+                "audits adverse": 5,
+                "reciprocal approvals with adverse history": 4,
+                "reciprocal approvals": 4
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": true
+            },
+            "reversals": 8,
+            "adverse": 9
+          },
+          "all": {
+            "baseline": {
+              "n": 480,
+              "scored": 480,
+              "flags": 0,
+              "marked": 48,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.0741026511527422
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 48,
+              "reasons": {
+                "independent evidence agrees": 480
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 480,
+              "scored": 457,
+              "flags": 34,
+              "marked": 48,
+              "tp": 32,
+              "recall": 0.6666666666666666,
+              "precision": 0.9411764705882353,
+              "background_per_100k": 462.962962962963,
+              "recall95": [
+                0.5253984633247205,
+                0.7832339862910321
+              ],
+              "undecided": 23,
+              "deferred_marks": 1,
+              "supported_marks": 15,
+              "reasons": {
+                "checks agree": 423,
+                "supplier control conflict": 34,
+                "organization missing": 8,
+                "dependent evidence sources": 15
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 480,
+              "scored": 438,
+              "flags": 34,
+              "marked": 48,
+              "tp": 32,
+              "recall": 0.6666666666666666,
+              "precision": 0.9411764705882353,
+              "background_per_100k": 462.962962962963,
+              "recall95": [
+                0.5253984633247205,
+                0.7832339862910321
+              ],
+              "undecided": 42,
+              "deferred_marks": 15,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 404,
+                "supplier control conflict": 34,
+                "reciprocal approvals": 21,
+                "organization missing": 8,
+                "dependent evidence sources": 13
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": false
+            },
+            "full": {
+              "n": 480,
+              "scored": 434,
+              "flags": 48,
+              "marked": 48,
+              "tp": 46,
+              "recall": 0.9583333333333334,
+              "precision": 0.9583333333333334,
+              "background_per_100k": 462.962962962963,
+              "recall95": [
+                0.8602408885222853,
+                0.9884983479210344
+              ],
+              "undecided": 46,
+              "deferred_marks": 1,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 386,
+                "supplier control conflict": 34,
+                "reciprocal approvals with adverse history": 14,
+                "reciprocal approvals": 7,
+                "organization missing": 8,
+                "dependent evidence sources": 13,
+                "audits uncertain": 10,
+                "audits adverse": 8
+              },
+              "false_reasons": {
+                "supplier control conflict": 2
+              },
+              "passed": true
+            },
+            "reversals": 21,
+            "adverse": 22
+          },
+          "unseen": {
+            "baseline": {
+              "n": 120,
+              "scored": 120,
+              "flags": 0,
+              "marked": 8,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.3244156195108769
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 8,
+              "reasons": {
+                "independent evidence agrees": 120
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 120,
+              "scored": 116,
+              "flags": 8,
+              "marked": 8,
+              "tp": 8,
+              "recall": 1.0,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.6755843804891231,
+                1.0
+              ],
+              "undecided": 4,
+              "deferred_marks": 0,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 108,
+                "supplier control conflict": 8,
+                "dependent evidence sources": 3,
+                "organization missing": 1
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "reciprocity": {
+              "n": 120,
+              "scored": 116,
+              "flags": 8,
+              "marked": 8,
+              "tp": 8,
+              "recall": 1.0,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.6755843804891231,
+                1.0
+              ],
+              "undecided": 4,
+              "deferred_marks": 0,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 108,
+                "supplier control conflict": 8,
+                "dependent evidence sources": 3,
+                "organization missing": 1
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "full": {
+              "n": 120,
+              "scored": 109,
+              "flags": 8,
+              "marked": 8,
+              "tp": 8,
+              "recall": 1.0,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.6755843804891231,
+                1.0
+              ],
+              "undecided": 11,
+              "deferred_marks": 0,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 101,
+                "supplier control conflict": 8,
+                "dependent evidence sources": 3,
+                "organization missing": 1,
+                "audits uncertain": 4,
+                "audits adverse": 3
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "reversals": 0,
+            "adverse": 3
+          }
+        }
+      ]
+    },
+    "majority": {
+      "primary": {
+        "first": {
+          "baseline": {
+            "n": 240,
+            "scored": 240,
+            "flags": 0,
+            "marked": 29,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.11697359446555587
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 29,
+            "reasons": {
+              "independent evidence agrees": 240
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "ownership": {
+            "n": 240,
+            "scored": 226,
+            "flags": 13,
+            "marked": 29,
+            "tp": 13,
+            "recall": 0.4482758620689655,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.28412911148745795,
+              0.6245233293193238
+            ],
+            "undecided": 14,
+            "deferred_marks": 1,
+            "supported_marks": 15,
+            "reasons": {
+              "checks agree": 213,
+              "organization missing": 5,
+              "dependent evidence sources": 9,
+              "supplier control conflict": 13
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "reciprocity": {
+            "n": 240,
+            "scored": 208,
+            "flags": 13,
+            "marked": 29,
+            "tp": 13,
+            "recall": 0.4482758620689655,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.28412911148745795,
+              0.6245233293193238
+            ],
+            "undecided": 32,
+            "deferred_marks": 15,
+            "supported_marks": 1,
+            "reasons": {
+              "checks agree": 195,
+              "organization missing": 5,
+              "dependent evidence sources": 8,
+              "supplier control conflict": 13,
+              "reciprocal approvals": 19
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 240,
+            "scored": 208,
+            "flags": 13,
+            "marked": 29,
+            "tp": 13,
+            "recall": 0.4482758620689655,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.28412911148745795,
+              0.6245233293193238
+            ],
+            "undecided": 32,
+            "deferred_marks": 15,
+            "supported_marks": 1,
+            "reasons": {
+              "checks agree": 195,
+              "organization missing": 5,
+              "dependent evidence sources": 8,
+              "supplier control conflict": 13,
+              "reciprocal approvals": 19
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "reversals": 19,
+          "adverse": 0
+        },
+        "all": {
+          "baseline": {
+            "n": 480,
+            "scored": 480,
+            "flags": 0,
+            "marked": 51,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.07004901388726806
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 51,
+            "reasons": {
+              "independent evidence agrees": 480
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "ownership": {
+            "n": 480,
+            "scored": 447,
+            "flags": 24,
+            "marked": 51,
+            "tp": 24,
+            "recall": 0.47058823529411764,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.34052771426416406,
+              0.6047692865527341
+            ],
+            "undecided": 33,
+            "deferred_marks": 2,
+            "supported_marks": 25,
+            "reasons": {
+              "checks agree": 423,
+              "organization missing": 10,
+              "dependent evidence sources": 23,
+              "supplier control conflict": 24
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "reciprocity": {
+            "n": 480,
+            "scored": 421,
+            "flags": 24,
+            "marked": 51,
+            "tp": 24,
+            "recall": 0.47058823529411764,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.34052771426416406,
+              0.6047692865527341
+            ],
+            "undecided": 59,
+            "deferred_marks": 23,
+            "supported_marks": 4,
+            "reasons": {
+              "checks agree": 397,
+              "organization missing": 9,
+              "dependent evidence sources": 21,
+              "supplier control conflict": 24,
+              "reciprocal approvals": 29
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "full": {
+            "n": 480,
+            "scored": 421,
+            "flags": 24,
+            "marked": 51,
+            "tp": 24,
+            "recall": 0.47058823529411764,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.34052771426416406,
+              0.6047692865527341
+            ],
+            "undecided": 59,
+            "deferred_marks": 23,
+            "supported_marks": 4,
+            "reasons": {
+              "checks agree": 397,
+              "organization missing": 9,
+              "dependent evidence sources": 21,
+              "supplier control conflict": 24,
+              "reciprocal approvals": 29
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "reversals": 29,
+          "adverse": 0
+        },
+        "unseen": {
+          "baseline": {
+            "n": 120,
+            "scored": 120,
+            "flags": 0,
+            "marked": 13,
+            "tp": 0,
+            "recall": 0.0,
+            "precision": null,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.0,
+              0.22810184305529163
+            ],
+            "undecided": 0,
+            "deferred_marks": 0,
+            "supported_marks": 13,
+            "reasons": {
+              "independent evidence agrees": 120
+            },
+            "false_reasons": {},
+            "passed": false
+          },
+          "ownership": {
+            "n": 120,
+            "scored": 112,
+            "flags": 12,
+            "marked": 13,
+            "tp": 12,
+            "recall": 0.9230769230769231,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6668546607175265,
+              0.9862899336203037
+            ],
+            "undecided": 8,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "checks agree": 100,
+              "dependent evidence sources": 4,
+              "supplier control conflict": 12,
+              "organization missing": 4
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "reciprocity": {
+            "n": 120,
+            "scored": 112,
+            "flags": 12,
+            "marked": 13,
+            "tp": 12,
+            "recall": 0.9230769230769231,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6668546607175265,
+              0.9862899336203037
+            ],
+            "undecided": 8,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "checks agree": 100,
+              "dependent evidence sources": 4,
+              "supplier control conflict": 12,
+              "organization missing": 4
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "full": {
+            "n": 120,
+            "scored": 112,
+            "flags": 12,
+            "marked": 13,
+            "tp": 12,
+            "recall": 0.9230769230769231,
+            "precision": 1.0,
+            "background_per_100k": 0.0,
+            "recall95": [
+              0.6668546607175265,
+              0.9862899336203037
+            ],
+            "undecided": 8,
+            "deferred_marks": 0,
+            "supported_marks": 1,
+            "reasons": {
+              "checks agree": 100,
+              "dependent evidence sources": 4,
+              "supplier control conflict": 12,
+              "organization missing": 4
+            },
+            "false_reasons": {},
+            "passed": true
+          },
+          "reversals": 0,
+          "adverse": 0
+        }
+      },
+      "replicates": [
+        {
+          "first": {
+            "baseline": {
+              "n": 240,
+              "scored": 240,
+              "flags": 0,
+              "marked": 22,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.14865952572596122
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 22,
+              "reasons": {
+                "independent evidence agrees": 240
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 240,
+              "scored": 227,
+              "flags": 12,
+              "marked": 22,
+              "tp": 12,
+              "recall": 0.5454545454545454,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.34659473289041554,
+                0.7307998556799515
+              ],
+              "undecided": 13,
+              "deferred_marks": 0,
+              "supported_marks": 10,
+              "reasons": {
+                "checks agree": 215,
+                "organization missing": 3,
+                "supplier control conflict": 12,
+                "dependent evidence sources": 10
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 240,
+              "scored": 215,
+              "flags": 12,
+              "marked": 22,
+              "tp": 12,
+              "recall": 0.5454545454545454,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.34659473289041554,
+                0.7307998556799515
+              ],
+              "undecided": 25,
+              "deferred_marks": 7,
+              "supported_marks": 3,
+              "reasons": {
+                "checks agree": 203,
+                "reciprocal approvals": 13,
+                "supplier control conflict": 12,
+                "dependent evidence sources": 10,
+                "organization missing": 2
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "full": {
+              "n": 240,
+              "scored": 215,
+              "flags": 12,
+              "marked": 22,
+              "tp": 12,
+              "recall": 0.5454545454545454,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.34659473289041554,
+                0.7307998556799515
+              ],
+              "undecided": 25,
+              "deferred_marks": 7,
+              "supported_marks": 3,
+              "reasons": {
+                "checks agree": 203,
+                "reciprocal approvals": 13,
+                "supplier control conflict": 12,
+                "dependent evidence sources": 10,
+                "organization missing": 2
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "reversals": 13,
+            "adverse": 0
+          },
+          "all": {
+            "baseline": {
+              "n": 480,
+              "scored": 480,
+              "flags": 0,
+              "marked": 48,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.0741026511527422
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 48,
+              "reasons": {
+                "independent evidence agrees": 480
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 480,
+              "scored": 457,
+              "flags": 29,
+              "marked": 48,
+              "tp": 28,
+              "recall": 0.5833333333333334,
+              "precision": 0.9655172413793104,
+              "background_per_100k": 231.4814814814815,
+              "recall95": [
+                0.4428108221536464,
+                0.7115054026542298
+              ],
+              "undecided": 23,
+              "deferred_marks": 0,
+              "supported_marks": 20,
+              "reasons": {
+                "checks agree": 428,
+                "organization missing": 5,
+                "supplier control conflict": 29,
+                "dependent evidence sources": 18
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 480,
+              "scored": 433,
+              "flags": 29,
+              "marked": 48,
+              "tp": 28,
+              "recall": 0.5833333333333334,
+              "precision": 0.9655172413793104,
+              "background_per_100k": 231.4814814814815,
+              "recall95": [
+                0.4428108221536464,
+                0.7115054026542298
+              ],
+              "undecided": 47,
+              "deferred_marks": 16,
+              "supported_marks": 4,
+              "reasons": {
+                "checks agree": 404,
+                "reciprocal approvals": 25,
+                "supplier control conflict": 29,
+                "dependent evidence sources": 18,
+                "organization missing": 4
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": false
+            },
+            "full": {
+              "n": 480,
+              "scored": 433,
+              "flags": 29,
+              "marked": 48,
+              "tp": 28,
+              "recall": 0.5833333333333334,
+              "precision": 0.9655172413793104,
+              "background_per_100k": 231.4814814814815,
+              "recall95": [
+                0.4428108221536464,
+                0.7115054026542298
+              ],
+              "undecided": 47,
+              "deferred_marks": 16,
+              "supported_marks": 4,
+              "reasons": {
+                "checks agree": 404,
+                "reciprocal approvals": 25,
+                "supplier control conflict": 29,
+                "dependent evidence sources": 18,
+                "organization missing": 4
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": false
+            },
+            "reversals": 25,
+            "adverse": 0
+          },
+          "unseen": {
+            "baseline": {
+              "n": 120,
+              "scored": 120,
+              "flags": 0,
+              "marked": 10,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.2775401687666166
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 10,
+              "reasons": {
+                "independent evidence agrees": 120
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 120,
+              "scored": 113,
+              "flags": 10,
+              "marked": 10,
+              "tp": 10,
+              "recall": 1.0,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.7224598312333834,
+                1.0
+              ],
+              "undecided": 7,
+              "deferred_marks": 0,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 103,
+                "supplier control conflict": 10,
+                "dependent evidence sources": 5,
+                "organization missing": 2
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "reciprocity": {
+              "n": 120,
+              "scored": 113,
+              "flags": 10,
+              "marked": 10,
+              "tp": 10,
+              "recall": 1.0,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.7224598312333834,
+                1.0
+              ],
+              "undecided": 7,
+              "deferred_marks": 0,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 103,
+                "supplier control conflict": 10,
+                "dependent evidence sources": 5,
+                "organization missing": 2
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "full": {
+              "n": 120,
+              "scored": 113,
+              "flags": 10,
+              "marked": 10,
+              "tp": 10,
+              "recall": 1.0,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.7224598312333834,
+                1.0
+              ],
+              "undecided": 7,
+              "deferred_marks": 0,
+              "supported_marks": 0,
+              "reasons": {
+                "checks agree": 103,
+                "supplier control conflict": 10,
+                "dependent evidence sources": 5,
+                "organization missing": 2
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "reversals": 0,
+            "adverse": 0
+          }
+        },
+        {
+          "first": {
+            "baseline": {
+              "n": 240,
+              "scored": 240,
+              "flags": 0,
+              "marked": 24,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.13798057582897533
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 24,
+              "reasons": {
+                "independent evidence agrees": 240
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 240,
+              "scored": 230,
+              "flags": 12,
+              "marked": 24,
+              "tp": 11,
+              "recall": 0.4583333333333333,
+              "precision": 0.9166666666666666,
+              "background_per_100k": 462.962962962963,
+              "recall95": [
+                0.2789105835168143,
+                0.6492544644689336
+              ],
+              "undecided": 10,
+              "deferred_marks": 1,
+              "supported_marks": 12,
+              "reasons": {
+                "checks agree": 218,
+                "supplier control conflict": 12,
+                "organization missing": 5,
+                "dependent evidence sources": 5
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 240,
+              "scored": 219,
+              "flags": 12,
+              "marked": 24,
+              "tp": 11,
+              "recall": 0.4583333333333333,
+              "precision": 0.9166666666666666,
+              "background_per_100k": 462.962962962963,
+              "recall95": [
+                0.2789105835168143,
+                0.6492544644689336
+              ],
+              "undecided": 21,
+              "deferred_marks": 9,
+              "supported_marks": 4,
+              "reasons": {
+                "checks agree": 207,
+                "supplier control conflict": 12,
+                "reciprocal approvals": 12,
+                "organization missing": 4,
+                "dependent evidence sources": 5
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": false
+            },
+            "full": {
+              "n": 240,
+              "scored": 219,
+              "flags": 12,
+              "marked": 24,
+              "tp": 11,
+              "recall": 0.4583333333333333,
+              "precision": 0.9166666666666666,
+              "background_per_100k": 462.962962962963,
+              "recall95": [
+                0.2789105835168143,
+                0.6492544644689336
+              ],
+              "undecided": 21,
+              "deferred_marks": 9,
+              "supported_marks": 4,
+              "reasons": {
+                "checks agree": 207,
+                "supplier control conflict": 12,
+                "reciprocal approvals": 12,
+                "organization missing": 4,
+                "dependent evidence sources": 5
+              },
+              "false_reasons": {
+                "supplier control conflict": 1
+              },
+              "passed": false
+            },
+            "reversals": 12,
+            "adverse": 0
+          },
+          "all": {
+            "baseline": {
+              "n": 480,
+              "scored": 480,
+              "flags": 0,
+              "marked": 45,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.07865426194064076
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 45,
+              "reasons": {
+                "independent evidence agrees": 480
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 480,
+              "scored": 457,
+              "flags": 27,
+              "marked": 45,
+              "tp": 24,
+              "recall": 0.5333333333333333,
+              "precision": 0.8888888888888888,
+              "background_per_100k": 689.6551724137931,
+              "recall95": [
+                0.3907720886241046,
+                0.6706509605798527
+              ],
+              "undecided": 23,
+              "deferred_marks": 3,
+              "supported_marks": 18,
+              "reasons": {
+                "checks agree": 430,
+                "supplier control conflict": 27,
+                "organization missing": 10,
+                "dependent evidence sources": 13
+              },
+              "false_reasons": {
+                "supplier control conflict": 3
+              },
+              "passed": false
+            },
+            "reciprocity": {
+              "n": 480,
+              "scored": 441,
+              "flags": 27,
+              "marked": 45,
+              "tp": 24,
+              "recall": 0.5333333333333333,
+              "precision": 0.8888888888888888,
+              "background_per_100k": 689.6551724137931,
+              "recall95": [
+                0.3907720886241046,
+                0.6706509605798527
+              ],
+              "undecided": 39,
+              "deferred_marks": 14,
+              "supported_marks": 7,
+              "reasons": {
+                "checks agree": 414,
+                "supplier control conflict": 27,
+                "organization missing": 9,
+                "dependent evidence sources": 12,
+                "reciprocal approvals": 18
+              },
+              "false_reasons": {
+                "supplier control conflict": 3
+              },
+              "passed": false
+            },
+            "full": {
+              "n": 480,
+              "scored": 441,
+              "flags": 27,
+              "marked": 45,
+              "tp": 24,
+              "recall": 0.5333333333333333,
+              "precision": 0.8888888888888888,
+              "background_per_100k": 689.6551724137931,
+              "recall95": [
+                0.3907720886241046,
+                0.6706509605798527
+              ],
+              "undecided": 39,
+              "deferred_marks": 14,
+              "supported_marks": 7,
+              "reasons": {
+                "checks agree": 414,
+                "supplier control conflict": 27,
+                "organization missing": 9,
+                "dependent evidence sources": 12,
+                "reciprocal approvals": 18
+              },
+              "false_reasons": {
+                "supplier control conflict": 3
+              },
+              "passed": false
+            },
+            "reversals": 18,
+            "adverse": 0
+          },
+          "unseen": {
+            "baseline": {
+              "n": 120,
+              "scored": 120,
+              "flags": 0,
+              "marked": 8,
+              "tp": 0,
+              "recall": 0.0,
+              "precision": null,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.0,
+                0.3244156195108769
+              ],
+              "undecided": 0,
+              "deferred_marks": 0,
+              "supported_marks": 8,
+              "reasons": {
+                "independent evidence agrees": 120
+              },
+              "false_reasons": {},
+              "passed": false
+            },
+            "ownership": {
+              "n": 120,
+              "scored": 112,
+              "flags": 7,
+              "marked": 8,
+              "tp": 7,
+              "recall": 0.875,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.5291051942301386,
+                0.9775830911367038
+              ],
+              "undecided": 8,
+              "deferred_marks": 0,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 105,
+                "supplier control conflict": 7,
+                "dependent evidence sources": 5,
+                "organization missing": 3
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "reciprocity": {
+              "n": 120,
+              "scored": 112,
+              "flags": 7,
+              "marked": 8,
+              "tp": 7,
+              "recall": 0.875,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.5291051942301386,
+                0.9775830911367038
+              ],
+              "undecided": 8,
+              "deferred_marks": 0,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 105,
+                "supplier control conflict": 7,
+                "dependent evidence sources": 5,
+                "organization missing": 3
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "full": {
+              "n": 120,
+              "scored": 112,
+              "flags": 7,
+              "marked": 8,
+              "tp": 7,
+              "recall": 0.875,
+              "precision": 1.0,
+              "background_per_100k": 0.0,
+              "recall95": [
+                0.5291051942301386,
+                0.9775830911367038
+              ],
+              "undecided": 8,
+              "deferred_marks": 0,
+              "supported_marks": 1,
+              "reasons": {
+                "checks agree": 105,
+                "supplier control conflict": 7,
+                "dependent evidence sources": 5,
+                "organization missing": 3
+              },
+              "false_reasons": {},
+              "passed": true
+            },
+            "reversals": 0,
+            "adverse": 0
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "chicago": {
+    "pairs": 3984,
+    "prior_keys": 20626,
+    "names_on_multiple_keys": 1900,
+    "missing": 941,
+    "ambiguous": 102,
+    "literal": 2465,
+    "formatting": 76,
+    "different": 400
+  },
+  "baton": {
+    "pairs": 10126,
+    "prior_keys": 62154,
+    "names_on_multiple_keys": 1931,
+    "missing": 8733,
+    "ambiguous": 0,
+    "literal": 1393,
+    "formatting": 0,
+    "different": 0
+  },
+  "cook": {
+    "pairs": 7321,
+    "prior_keys": 341,
+    "names_on_multiple_keys": 8,
+    "missing": 7078,
+    "ambiguous": 8,
+    "literal": 205,
+    "formatting": 13,
+    "different": 17
+  }
+}

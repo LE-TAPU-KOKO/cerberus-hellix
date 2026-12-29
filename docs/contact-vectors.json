@@ -1,0 +1,26 @@
+{
+  "tpm": {
+    "verified": true,
+    "altered_hash_rejected": true,
+    "certificate_count": 2,
+    "type": "ATT_CA"
+  },
+  "fido-u2f": {
+    "verified": true,
+    "altered_hash_rejected": true,
+    "certificate_count": 1,
+    "type": "BASIC"
+  },
+  "packed": {
+    "verified": true,
+    "altered_hash_rejected": true,
+    "certificate_count": 1,
+    "type": "BASIC"
+  },
+  "apple": {
+    "verified": true,
+    "altered_hash_rejected": true,
+    "certificate_count": 2,
+    "type": "ANON_CA"
+  }
+}

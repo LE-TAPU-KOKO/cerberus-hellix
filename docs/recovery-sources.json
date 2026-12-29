@@ -1,0 +1,47 @@
+{
+  "oth22.zip": {
+    "url": "https://www.fec.gov/files/bulk-downloads/2022/oth22.zip",
+    "bytes": 146758311,
+    "sha256": "ee3d402d924cebb3d25629f01d9232a365e463abc274010466e717be087d5431"
+  },
+  "baton-rouge-payments.csv": {
+    "url": "https://huggingface.co/datasets/moteml/match-payment-bench/resolve/cb5dd5b28bef0dd93d2651b36f9651042798582c/baton-rouge/payments.csv",
+    "bytes": 106860,
+    "sha256": "840563429a3a355c5d6acf6a29c6cf32a21c5ee243315d6f3b49e4d197a2ddbb"
+  },
+  "baton-rouge-payments_bank.csv": {
+    "url": "https://huggingface.co/datasets/moteml/match-payment-bench/resolve/cb5dd5b28bef0dd93d2651b36f9651042798582c/baton-rouge/payments_bank.csv",
+    "bytes": 113819,
+    "sha256": "9fbadac7fc38b1b5b19c41859ef4bb33062ef380f497b7846d361d76283cbf81"
+  },
+  "baton-rouge-open_invoices.csv": {
+    "url": "https://huggingface.co/datasets/moteml/match-payment-bench/resolve/cb5dd5b28bef0dd93d2651b36f9651042798582c/baton-rouge/open_invoices.csv",
+    "bytes": 271343,
+    "sha256": "8190c7d8131f75f3ff4007484683f00693947b1a9e2c5a6e8be1472828c14798"
+  },
+  "baton-rouge-answer_key.csv": {
+    "url": "https://huggingface.co/datasets/moteml/match-payment-bench/resolve/cb5dd5b28bef0dd93d2651b36f9651042798582c/baton-rouge/answer_key.csv",
+    "bytes": 124888,
+    "sha256": "2c140a28df242b7512aea403b9880417ece69f90dde93fb94e15309bd7500fa1"
+  },
+  "urbana-payments.csv": {
+    "url": "https://huggingface.co/datasets/moteml/match-payment-bench/resolve/cb5dd5b28bef0dd93d2651b36f9651042798582c/urbana/payments.csv",
+    "bytes": 18782,
+    "sha256": "68e2bab16571f73a7562f8bfa88646ccc3576d066280a297fa69e0a3018be4df"
+  },
+  "urbana-payments_bank.csv": {
+    "url": "https://huggingface.co/datasets/moteml/match-payment-bench/resolve/cb5dd5b28bef0dd93d2651b36f9651042798582c/urbana/payments_bank.csv",
+    "bytes": 19712,
+    "sha256": "87a47a4b33508881f914913daba217ab730d71032a022cd611a9a8a33719c71c"
+  },
+  "urbana-open_invoices.csv": {
+    "url": "https://huggingface.co/datasets/moteml/match-payment-bench/resolve/cb5dd5b28bef0dd93d2651b36f9651042798582c/urbana/open_invoices.csv",
+    "bytes": 29452,
+    "sha256": "fa722f5aed94f5a16e9ae59d7d69304b0d865af58ab630f1d9a05fc658ef3c9b"
+  },
+  "urbana-answer_key.csv": {
+    "url": "https://huggingface.co/datasets/moteml/match-payment-bench/resolve/cb5dd5b28bef0dd93d2651b36f9651042798582c/urbana/answer_key.csv",
+    "bytes": 17279,
+    "sha256": "8e3db0ce7b21dd3562d9f6f46b3e6b98e5b8f85fc770c8ed355486daa68e7381"
+  }
+}

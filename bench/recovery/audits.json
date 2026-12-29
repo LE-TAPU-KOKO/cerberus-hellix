@@ -1,0 +1,587 @@
+{
+  "service": "harbor.demo",
+  "roster": "80baa090323fb5ff2374798a75d7af175e72c7b228bb44760419b0475429ef04",
+  "issued": "2026-11-30T23:00:00Z",
+  "records": [
+    {
+      "authorization": "H-0",
+      "scope": "00d06b8c4333c51c940b6fbf14a1e4d15519f018b2ab2fc48423006c80f1c527",
+      "observed": "2026-11-28T22:00:00Z",
+      "resolved": "2026-11-28T22:00:20Z",
+      "reports": [
+        true,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-1",
+      "scope": "f610114d82e6de4db381bb470f4f87fb651aadf27c91ef714030e997cd0f53bc",
+      "observed": "2026-11-28T23:00:00Z",
+      "resolved": "2026-11-28T23:00:20Z",
+      "reports": [
+        false,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-2",
+      "scope": "616eee0eb2e3bb133540a02357937b335ed5921be4619336ae7adcd438aa6a29",
+      "observed": "2026-11-29T00:00:00Z",
+      "resolved": "2026-11-29T00:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-3",
+      "scope": "4fe97387e958aa21376af7b4019a6d9812d6f0b33d520703efe579eb7ad3e35f",
+      "observed": "2026-11-29T01:00:00Z",
+      "resolved": "2026-11-29T01:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-4",
+      "scope": "1fe2b565da54fccb7a8e0da836a7331997ffcbfc2f719cacf23b313cdb742919",
+      "observed": "2026-11-29T02:00:00Z",
+      "resolved": "2026-11-29T02:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-5",
+      "scope": "e2805f95d4fce392c7fa468f7875f9c829fc51bd7536d50a250e842e30efd532",
+      "observed": "2026-11-29T03:00:00Z",
+      "resolved": "2026-11-29T03:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-6",
+      "scope": "49e53e53b9db2e8c9c9085588bad8d83e5e1ba9637e5d3fcaacb0645ad0c5693",
+      "observed": "2026-11-29T04:00:00Z",
+      "resolved": "2026-11-29T04:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-7",
+      "scope": "4b30b9096475951fa8f5e88af25ea4c3147523f15d6bb6111a19ed48dd62774a",
+      "observed": "2026-11-29T05:00:00Z",
+      "resolved": "2026-11-29T05:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-8",
+      "scope": "14487624948e4efeb05dd62bf1321caca23dc9691fa9c13a14ecde3cb6be6a9a",
+      "observed": "2026-11-29T06:00:00Z",
+      "resolved": "2026-11-29T06:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-9",
+      "scope": "90c134afe81a25370b7409cdc85859e9a5475d2512ae44996f0d08303142c48b",
+      "observed": "2026-11-29T07:00:00Z",
+      "resolved": "2026-11-29T07:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-10",
+      "scope": "66445586062261fab6389b0f1f59718700dcf5e2520f1ab4e6a5b425f4580096",
+      "observed": "2026-11-29T08:00:00Z",
+      "resolved": "2026-11-29T08:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-11",
+      "scope": "21cf19890b1ec8e2cf9e56505032d9912ad9acfd6c46bf2b67d7ad4604a94d8c",
+      "observed": "2026-11-29T09:00:00Z",
+      "resolved": "2026-11-29T09:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-12",
+      "scope": "48a6159c094ad41dd7fa7092565236442c10a697a16a7a7cf3ea9cd6559dad67",
+      "observed": "2026-11-29T10:00:00Z",
+      "resolved": "2026-11-29T10:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-13",
+      "scope": "fcb6c99191fbdbbd703bab281a5a37d41a884eab7eeacef12fa8aabb0bba46f3",
+      "observed": "2026-11-29T11:00:00Z",
+      "resolved": "2026-11-29T11:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-14",
+      "scope": "898bd148479a8539c7acc9f7f59452fe2901e2f05ee86cd73d1071383bd9c2b6",
+      "observed": "2026-11-29T12:00:00Z",
+      "resolved": "2026-11-29T12:00:20Z",
+      "reports": [
+        true,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-15",
+      "scope": "f0209efe08f1ae0d25b7259a683f5632793e7fc1d6db9bdc1c514ad9e8793c39",
+      "observed": "2026-11-29T13:00:00Z",
+      "resolved": "2026-11-29T13:00:20Z",
+      "reports": [
+        false,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-16",
+      "scope": "a28054ec08958f10a43d3caf06c421103e72700e9409411d7e9d113a8b3a2a50",
+      "observed": "2026-11-29T14:00:00Z",
+      "resolved": "2026-11-29T14:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-17",
+      "scope": "ddd20319c2cc827ca16715a2185c0b818dd316af6cf31f18356efeedbb3df2d8",
+      "observed": "2026-11-29T15:00:00Z",
+      "resolved": "2026-11-29T15:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-18",
+      "scope": "d47d457a97d8bd6d31ff2255e499236dcfb8bc51c5f864fb9a34d389c57ef2d1",
+      "observed": "2026-11-29T16:00:00Z",
+      "resolved": "2026-11-29T16:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-19",
+      "scope": "d7469b26b988c4507e70532ba1c3c88b4eb8e582acc6fc8f768804a1ca7ca268",
+      "observed": "2026-11-29T17:00:00Z",
+      "resolved": "2026-11-29T17:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-20",
+      "scope": "e55552def82f7e6222348ebd53b4284b99855385ebbcba5ddda0ca0141788713",
+      "observed": "2026-11-29T18:00:00Z",
+      "resolved": "2026-11-29T18:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-21",
+      "scope": "ab22af2c9b2a0aad73a43e5a5b289248e8b21e4650b695df90a4f48313c30c5b",
+      "observed": "2026-11-29T19:00:00Z",
+      "resolved": "2026-11-29T19:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-22",
+      "scope": "dcaf208a9016f4817d37d11e93614d69ba88f6323df795e376b7893de38fbe84",
+      "observed": "2026-11-29T20:00:00Z",
+      "resolved": "2026-11-29T20:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-23",
+      "scope": "12da339d3d5f05c2597718a849e81877c5e50c5faf07c299dac3643360d42def",
+      "observed": "2026-11-29T21:00:00Z",
+      "resolved": "2026-11-29T21:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-24",
+      "scope": "fa184fa234675b42148d8ce33995da0e6d88cb8a097f107d79ddabc1dee553db",
+      "observed": "2026-11-29T22:00:00Z",
+      "resolved": "2026-11-29T22:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-25",
+      "scope": "fab8f215cc47ad8b667b4ec9036fdd2c94f37358b4e0939c59d10d68bfbe96a8",
+      "observed": "2026-11-29T23:00:00Z",
+      "resolved": "2026-11-29T23:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-26",
+      "scope": "643c825168c88accf6801039382a2e5d27ad1ccf29a5c0c115d6ae5f10efeab0",
+      "observed": "2026-11-30T00:00:00Z",
+      "resolved": "2026-11-30T00:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-27",
+      "scope": "91160a7f8b7b853d80dfe0679214f7568f6a47a520f3aefd5c5a637b677b9618",
+      "observed": "2026-11-30T01:00:00Z",
+      "resolved": "2026-11-30T01:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-28",
+      "scope": "3723b007ac937d795c21df6ea7ea1fa28aded5240721702a05e9cc08fc589eff",
+      "observed": "2026-11-30T02:00:00Z",
+      "resolved": "2026-11-30T02:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-29",
+      "scope": "9d93ccc1b3e671c03301378d5eb35487bbdef56106180f37461b57469c4bc655",
+      "observed": "2026-11-30T03:00:00Z",
+      "resolved": "2026-11-30T03:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-30",
+      "scope": "96db20fccd4b267b0e482fe9d55aba48c960e7577cdcb086308856617cccb32e",
+      "observed": "2026-11-30T04:00:00Z",
+      "resolved": "2026-11-30T04:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-31",
+      "scope": "ff50022ae49fb8d153ab38e80995ef793beb871cb19c72db42250ecc6633215c",
+      "observed": "2026-11-30T05:00:00Z",
+      "resolved": "2026-11-30T05:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-32",
+      "scope": "88a8e3ccf81c37c7bfddf366b7b8bbc01b023e2d16fc8a6252ea5969be63022c",
+      "observed": "2026-11-30T06:00:00Z",
+      "resolved": "2026-11-30T06:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-33",
+      "scope": "e3ea50605d3025e16763cb6810e65deddb7e7eb0137208648204b997375541af",
+      "observed": "2026-11-30T07:00:00Z",
+      "resolved": "2026-11-30T07:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-34",
+      "scope": "4db87b5406b2b0a5581d2e14137c09870c155bd00054f10423661047fb64d954",
+      "observed": "2026-11-30T08:00:00Z",
+      "resolved": "2026-11-30T08:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-35",
+      "scope": "bb44945753c224ddd2ed83d7295ebb7e3a9790ed59914cfd50534343ed215a3f",
+      "observed": "2026-11-30T09:00:00Z",
+      "resolved": "2026-11-30T09:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-36",
+      "scope": "60cbde1aa801e71cfc20fcc96658a8813c6de0b9077fc537d554d23b393460d3",
+      "observed": "2026-11-30T10:00:00Z",
+      "resolved": "2026-11-30T10:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-37",
+      "scope": "05656aface47a9f756ea908f1d55ffac50c07d8788ea756cd13784ed30f3a297",
+      "observed": "2026-11-30T11:00:00Z",
+      "resolved": "2026-11-30T11:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-38",
+      "scope": "a05f5c516126b47f6e88b6fd6beb65494ffafc5930c8c715b24fa7366a30c42d",
+      "observed": "2026-11-30T12:00:00Z",
+      "resolved": "2026-11-30T12:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-39",
+      "scope": "470b9e0f4bebb29fcac33def1ce9788deaa7a74b3e280a826bac307528cc9c47",
+      "observed": "2026-11-30T13:00:00Z",
+      "resolved": "2026-11-30T13:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-40",
+      "scope": "c08c1437f2dbe9fa5de763fb68b9c1fb94c3d42071675fab8050bad3d11388a4",
+      "observed": "2026-11-30T14:00:00Z",
+      "resolved": "2026-11-30T14:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-41",
+      "scope": "fce3f6f0730ca256d0a1609f6ccd586f148475a1a6c2f2c10bac6640fb9c8e35",
+      "observed": "2026-11-30T15:00:00Z",
+      "resolved": "2026-11-30T15:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-42",
+      "scope": "12d835b048a9c9f1fe6973c33d18d3ccdf00fa372dbef5a99e5922db994ac814",
+      "observed": "2026-11-30T16:00:00Z",
+      "resolved": "2026-11-30T16:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-43",
+      "scope": "c9349a0a67647ee37e39e4a1f9b82687645fdce917cef4f6302cbde400794848",
+      "observed": "2026-11-30T17:00:00Z",
+      "resolved": "2026-11-30T17:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-44",
+      "scope": "321d827b8c8bb167da11972d8f24f4df0b8476f8fb7700bd7d4745ceabb3c416",
+      "observed": "2026-11-30T18:00:00Z",
+      "resolved": "2026-11-30T18:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-45",
+      "scope": "3adf160e2a953b1f7012cd026ca1742366f93a967d50d7d9c773ed477de15cb4",
+      "observed": "2026-11-30T19:00:00Z",
+      "resolved": "2026-11-30T19:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    },
+    {
+      "authorization": "H-46",
+      "scope": "99c3f09cb780429c54484d17a23f30bb23021863cbb286d9ecf0600bb4af2fe8",
+      "observed": "2026-11-30T20:00:00Z",
+      "resolved": "2026-11-30T20:00:20Z",
+      "reports": [
+        false,
+        false,
+        false
+      ],
+      "conflict": false
+    },
+    {
+      "authorization": "H-47",
+      "scope": "fa4b5f3d3d2243398d3c8d7c8679cd6f1ed880500fdc0173cef9f241568a8138",
+      "observed": "2026-11-30T21:00:00Z",
+      "resolved": "2026-11-30T21:00:20Z",
+      "reports": [
+        true,
+        true,
+        true
+      ],
+      "conflict": true
+    }
+  ],
+  "seals": [
+    "1gJYphOabW+LVBPV+eoYaXh3/xCF/DEjLh5NC17IrXrP+KEGUzCgyvGDV3K9GOppV+lqXiDnzpX/vVCZ6hbNDw==",
+    "O+Udcei0I8//9Ez4jVui4qYkMAtOsOrWy9sKVFmSQQ2sAQUKmZQ/yh6CH2dfjBuSRzQFriUv+QhwzN8udLrQBQ=="
+  ]
+}

@@ -1,0 +1,21 @@
+# 0.10 action study | protocol before outcome analysis
+
+Keep all legacy case decisions unchanged. Test a frozen deterministic rule. Evaluate pre-action evidence separately from later receipts. The first eligible authorization per principal and service is the cold-start slice. All actions remain in the denominator even if evidence is missing. Require at least 80% recall and at most 1% ordinary actions flagged at every site, both for first actions and all actions. Report abstention, erroneous support and linked but changed effects separately. This is a local protocol without external preregistration.
+
+## Previously unused public sources
+
+Schema and event names were inspected. No public input will be signed or presented as a native approval. Use the four publications in intent-sources.json. These have different labels and collection processes. No pooled accuracy or compromise claims.
+
+* Amazon employee access. On train.csv, predict historical denials using a frozen prior-only baseline and logistic regression on categorical job fields with and without resource ID. Split by SHA-256 of manager ID modulo five. Buckets 0–2 train, 3 calibrates, 4 evaluates. Fit preprocessing on train only, strict cutoff at the higher 99th percentile among calibration approvals. Report average precision, missed denials and background burden on all held-out managers and on resources absent from both training and calibration. No employee identifier or reliable time, so manager-disjoint evaluation does not establish a first employee login.
+* BPI Challenge 2017. For each offer acceptance, resolve its offer ID to a unique strictly earlier creation in the application. Never use Accepted or Selected on creation. Count disagreements with the latest prior offer heuristic and differences between requested and accepted amounts. Refused and cancelled offers must not be treated as active. Do not infer fraud from renegotiation.
+* BPI Challenge 2019. Replay the first invoice clearance on each purchase item requiring three-way matching with goods receipts. Check for earlier order, invoice and goods evidence, exact monetary equality and changes since original scope. Withhold on ambiguous ties or unsupported splits and reversals. Preserve missing and ambiguous counts. Subsidiaries belong to the same organization.
+* Olist. Reconcile order items plus shipping against all payments in integer minor units at order level. Compare single-payment and split-payment flows and an intentionally incomplete first-payment baseline. Report first observed orders using the stable customer token and strictly earlier purchase times. Payment rows lack decision timestamps, so this is a retrospective check only.
+
+## Controlled signed tests
+
+Exercise new services with fresh keys, verified 0.9 devices, enrollment and active grants. Compare possession and grants only, exact confirmation, policy and confirmation together, then continuous checks with session invalidation, replay and aggregate limits. Simulate managed payments, delegated exports, degraded evidence and cases where the user explicitly confirms the wrong transaction. Include post-authorization changes only as a separate receipt target. Fresh synthetic services share a simulator. Repetitions use different seeds. Neither the public records nor these simulations establish real attack accuracy.
+
+
+## Native scenarios before generating signed outcomes
+
+Six hundred sessions per environment and four actions each. Use seeds 1010–1013 with two additional runs at offsets 100 and 200. Every login has a supported direct or team grant. A session has a 32% chance of one marked action at a uniformly selected position. Mix recipient, quantity and purpose discrepancies, explicit refusal, policy errors, replay, cumulative overspend, invalidation and unwitting confirmation. Some legitimate changes generate similar discrepancies. Fraudulent intent is the simulated label and may be indistinguishable from legitimate intent. Sample separate receipt changes without using receipt evidence as pre-action input. Score every first action and all actions. The rule uses a ten-minute session, one-minute checkpoint freshness, five-minute claim expiry bound by observation age, per-action maximum and per-session aggregate quantity by verb and unit.
